@@ -5,6 +5,8 @@
 import http from 'http';
 import fs from 'fs';
 import path from 'path';
+import os from 'os';
+import crypto from 'crypto';
 import { fileURLToPath } from 'url';
 
 const __filename = fileURLToPath(import.meta.url);
@@ -32,6 +34,82 @@ const MIME_TYPES = {
   '.txt': 'text/plain; charset=utf-8'
 };
 
+// ==============================================================================
+// استقبال تعديلات الترجمة السورانية من صفحة sorani-khuffayn.html
+// الحفظ في مجلد مؤقت داخل الحاوية: يبقى حتى النشر التالي، لذلك تُسحب التعديلات
+// قبل أي دفع جديد. نسخة المترجم تبقى في متصفحه ولا تُمحى بالإرسال.
+// ==============================================================================
+const EDITS_PATHS = new Set(['/api/sorani-edits', '/map/api/sorani-edits']);
+const EDITS_DOC = '0eb9cd1f4e9b';
+const EDITS_DIR = process.env.EDITS_DIR || path.join(os.tmpdir(), 'sorani-edits');
+const EDITS_READ_HASH = 'eae171cef02f3744fffd89f4136772d0b3a71bc88fd11db0174873ebc65c8cb4';
+const EDITS_MAX_BYTES = 400 * 1024;
+const EDITS_MAX_FILES = 300;
+
+function sendJson(req, res, status, body, startTime) {
+  res.writeHead(status, { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' });
+  res.end(JSON.stringify(body));
+  logRequest(req, status, startTime);
+}
+
+function validEdits(data) {
+  if (!data || data.doc !== EDITS_DOC || !data.edits || typeof data.edits !== 'object') return false;
+  const entries = Object.entries(data.edits);
+  return entries.length > 0 && entries.length <= 500 &&
+    entries.every(([id, text]) => /^\d{1,4}$/.test(id) && typeof text === 'string' && text.length <= 8000);
+}
+
+function handleEdits(req, res, startTime) {
+  if (req.method === 'GET') {
+    const given = crypto.createHash('sha256').update(String(req.headers['x-read-key'] || '')).digest('hex');
+    if (given !== EDITS_READ_HASH) return sendJson(req, res, 403, { ok: false }, startTime);
+    try {
+      const names = fs.existsSync(EDITS_DIR) ? fs.readdirSync(EDITS_DIR).sort() : [];
+      const items = names.map((n) => JSON.parse(fs.readFileSync(path.join(EDITS_DIR, n), 'utf8')));
+      return sendJson(req, res, 200, { ok: true, items }, startTime);
+    } catch (err) {
+      console.error('Edits read error:', err);
+      return sendJson(req, res, 500, { ok: false }, startTime);
+    }
+  }
+  if (req.method !== 'POST') return sendJson(req, res, 405, { ok: false }, startTime);
+
+  const chunks = [];
+  let size = 0;
+  let refused = false;
+  req.on('data', (chunk) => {
+    size += chunk.length;
+    if (size > EDITS_MAX_BYTES) {
+      if (!refused) sendJson(req, res, 413, { ok: false }, startTime);
+      refused = true;
+      return;
+    }
+    chunks.push(chunk);
+  });
+  req.on('end', () => {
+    if (refused) return;
+    let data;
+    try {
+      data = JSON.parse(Buffer.concat(chunks).toString('utf8'));
+    } catch (err) {
+      return sendJson(req, res, 400, { ok: false }, startTime);
+    }
+    if (!validEdits(data)) return sendJson(req, res, 400, { ok: false }, startTime);
+    try {
+      fs.mkdirSync(EDITS_DIR, { recursive: true });
+      if (fs.readdirSync(EDITS_DIR).length >= EDITS_MAX_FILES) return sendJson(req, res, 507, { ok: false }, startTime);
+      const record = { at: new Date().toISOString(), doc: data.doc, edits: data.edits };
+      const file = path.join(EDITS_DIR, `${Date.now()}-${crypto.randomBytes(4).toString('hex')}.json`);
+      fs.writeFileSync(file, JSON.stringify(record));
+      console.log(`SORANI_EDITS ${JSON.stringify(record)}`); // نسخة ثانية في سجل الخادم
+      return sendJson(req, res, 200, { ok: true, count: Object.keys(data.edits).length, at: record.at }, startTime);
+    } catch (err) {
+      console.error('Edits write error:', err);
+      return sendJson(req, res, 500, { ok: false }, startTime);
+    }
+  });
+}
+
 const server = http.createServer((req, res) => {
   const startTime = Date.now();
 
@@ -54,6 +132,11 @@ const server = http.createServer((req, res) => {
       environment: process.env.NODE_ENV || 'production'
     }));
     logRequest(req, 200, startTime);
+    return;
+  }
+
+  if (EDITS_PATHS.has(String(req.url).split('?')[0])) {
+    handleEdits(req, res, startTime);
     return;
   }
 

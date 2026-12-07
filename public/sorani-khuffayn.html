@@ -21,9 +21,9 @@ textarea{width:100%;box-sizing:border-box;font:21px/2 "Segoe UI",Tahoma,"Noto Na
 </style>
 </head>
 <body>
-<header><h1>الترجمة السورانية: المسح على الخفين والجوربين</h1><span id="st"></span><button id="save">حفظ نسخة بعد التعديل</button></header>
+<header><h1>الترجمة السورانية: المسح على الخفين والجوربين</h1><span id="st"></span><button id="send" style="background:#c9781f">أرسل تعديلاتي</button><button id="save">حفظ نسخة بعد التعديل</button></header>
 <main>
-<p class="note">فوق كل مربع النص العربي (لا يُعدَّل)، وفي المربع الترجمة السورانية. عدّل في المربع. التعديل يبقى محفوظًا في هذا المتصفح على هذا الجهاز فقط. بعد الانتهاء اضغط «حفظ نسخة بعد التعديل» وأرسل الملف الذي ينزل.</p>
+<p class="note">فوق كل مربع النص العربي (لا يُعدَّل)، وفي المربع الترجمة السورانية. عدّل في المربع. التعديل يبقى محفوظًا في هذا المتصفح. <b>بعد الانتهاء اضغط «أرسل تعديلاتي»</b> وانتظر عبارة «وصلت». تعديلاتك السابقة تُرسل معها، ويمكنك الإرسال أكثر من مرة.</p>
 <section class="card"><h2>1  ·  0:00</h2><p class="src">السلام عليكم ورحمة الله وبركاته سنتكلم بإذن الله سبحانه وتعالى عن مسألة المسح على الخفين ونطبق عملياً بإذن الله تعالى وهناك عدد من المسائل</p><textarea lang="ckb" dir="rtl" data-id="1">السلام علیکم ورحمة الله وبرکاته.
  ئینشائەڵڵا باسی مەسەلەی مەسحکردن لەسەر خوف دەکەین و، بە یارمەتی خوا بە کردەوەش جێبەجێی دەکەین. چەند مەسەلەیەکیش هەن</textarea></section>
 <section class="card"><h2>2  ·  0:10</h2><p class="src">المتعلقة بهذا سنطبقها عملياً أولاً المسح على الخفين مسألة مجمع عليها وردت في حديث النبي صلى الله عليه وسلم في حديث</p><textarea lang="ckb" dir="rtl" data-id="2">کە پەیوەندییان بەمەوە هەیە، بە کردەوە نیشانیان دەدەین. یەکەم: مەسحکردن لەسەر خوف مەسەلەیەکە ئیجماعی لەسەرە، لە فەرموودەی پێغەمبەردا ﷺ هاتووە، لە فەرموودەی</textarea></section>
@@ -175,6 +175,24 @@ textarea{width:100%;box-sizing:border-box;font:21px/2 "Segoe UI",Tahoma,"Noto Na
     copy.setAttribute("data-key", "0eb9cd1f4e9b-" + Date.now());
     return "<!doctype html>\n" + copy.outerHTML;
   };
+  var send = document.getElementById("send");
+  send.addEventListener("click", function(){
+    var count = Object.keys(draft).length;
+    if (!count) { st.textContent = "⚠ لا تعديلات محفوظة في هذا المتصفح. افتح الرابط من الجهاز والمتصفح اللذين عدّلت منهما"; return; }
+    send.disabled = true;
+    st.textContent = "جارٍ الإرسال…";
+    fetch("api/sorani-edits", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ doc: "0eb9cd1f4e9b", edits: draft }) })
+      .then(function(r){ return r.json(); })
+      .then(function(r){
+        if (!r || r.ok !== true || r.count !== count) throw new Error("refused");
+        st.textContent = "✓ وصلت (" + r.count + " تعديلا)";
+        send.disabled = false;
+      })
+      .catch(function(){
+        st.textContent = "⚠ لم تصل. تعديلاتك محفوظة؛ أعد المحاولة أو اضغط «حفظ نسخة» وأرسل الملف";
+        send.disabled = false;
+      });
+  });
   document.getElementById("save").addEventListener("click", function(){
     var a = document.createElement("a");
     a.href = URL.createObjectURL(new Blob([window.buildCopy()], {type: "text/html;charset=utf-8"}));
