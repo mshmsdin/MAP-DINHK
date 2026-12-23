@@ -1,8 +1,9 @@
 /**
  * وحدة التوجيه البرمجي وتحسين محركات البحث الديناميكية (Dynamic SEO & SPA Deep Linking)
- * تتيح توليد روابط برمجية فريدة لكل موضع من الـ 625 موضعاً مع تحديث كامل لبيانات الـ SEO والميتاتاج
+ * تتيح توليد روابط برمجية فريدة لكل موضع من الـ 598 موضعاً مع تحديث كامل لبيانات الـ SEO والميتاتاج
  */
 import { places } from '../data/places.js';
+import { placeAliases } from '../data/placeAliases.js';
 import { scholars } from '../data/scholars.js';
 
 const CANONICAL_BASE = 'https://din.hk/map';
@@ -196,17 +197,21 @@ export function clearPlaceURL() {
 /**
  * استخراج معرف الموضع من رابط الصفحة عند التحميل (query param أو hash)
  */
+function resolveAlias(id) {
+  return placeAliases[id.toLowerCase()] || id;
+}
+
 export function getInitialPlaceId() {
   try {
     const searchParams = new URLSearchParams(window.location.search);
     const placeFromSearch = searchParams.get('place');
-    if (placeFromSearch) return placeFromSearch.trim();
+    if (placeFromSearch) return resolveAlias(placeFromSearch.trim());
 
     // فحص المسار في الهاش إذا كان من نمط #/place/id أو #place/id
     const hash = window.location.hash || '';
     const hashMatch = hash.match(/#\/?place\/([a-zA-Z0-9_\-]+)/);
     if (hashMatch && hashMatch[1]) {
-      return hashMatch[1].trim();
+      return resolveAlias(hashMatch[1].trim());
     }
   } catch (e) {
     console.warn('Error reading URL params:', e);

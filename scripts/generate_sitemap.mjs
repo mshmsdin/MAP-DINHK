@@ -1,8 +1,8 @@
 import fs from 'fs';
 
 async function generate() {
-  const placesModule = await import('file:///e:/موقع البلدان/src/data/places.js');
-  const scholarsModule = await import('file:///e:/موقع البلدان/src/data/scholars.js');
+  const placesModule = await import('../src/data/places.js');
+  const scholarsModule = await import('../src/data/scholars.js');
 
   const places = placesModule.places;
   const scholars = scholarsModule.scholars;
@@ -87,7 +87,7 @@ async function generate() {
     <priority>0.70</priority>
   </url>
 
-  <!-- فهرس روابط البلدان والحواضر التاريخية الـ 625 (برمجية وتفاعلية) -->
+  <!-- فهرس روابط البلدان والحواضر التاريخية الـ 598 (برمجية وتفاعلية) -->
 `;
 
   // Major historical capitals get priority 0.90
@@ -114,7 +114,7 @@ async function generate() {
 
   xml += `</urlset>\n`;
 
-  fs.writeFileSync('e:/موقع البلدان/public/sitemap.xml', xml, 'utf8');
+  fs.writeFileSync(new URL('../public/sitemap.xml', import.meta.url), xml, 'utf8');
   console.log(`Generated public/sitemap.xml with ${places.length} places + 8 core pages!`);
 
   // 2. Generate robots.txt
@@ -127,17 +127,17 @@ Allow: /
 Allow: /map/
 Allow: /map/*
 
-# Comprehensive XML Sitemap including all 625 historical places
+# Comprehensive XML Sitemap including all 598 historical places
 Sitemap: ${BASE_URL}/sitemap.xml
 `;
-  fs.writeFileSync('e:/موقع البلدان/public/robots.txt', robots, 'utf8');
+  fs.writeFileSync(new URL('../public/robots.txt', import.meta.url), robots, 'utf8');
   console.log('Updated public/robots.txt!');
 
   // 3. Update index.html with crawlable semantic SEO directory
-  let html = fs.readFileSync('e:/موقع البلدان/index.html', 'utf8');
+  let html = fs.readFileSync(new URL('../index.html', import.meta.url), 'utf8');
   
-  let directoryHtml = `  <!-- فهرس برمجيات الأرشفة لمحركات البحث لجميع الـ 625 موضعاً تاريخياً (Crawlable SEO Directory) -->\n`;
-  directoryHtml += `  <section id="seo-places-directory" class="sr-only" aria-label="فهرس الحواضر والبلدان والمواضع التاريخية (625 موضعاً)">\n`;
+  let directoryHtml = `  <!-- فهرس برمجيات الأرشفة لمحركات البحث لجميع الـ 598 موضعاً تاريخياً (Crawlable SEO Directory) -->\n`;
+  directoryHtml += `  <section id="seo-places-directory" class="sr-only" aria-label="فهرس الحواضر والبلدان والمواضع التاريخية (598 موضعاً)">\n`;
   directoryHtml += `    <h2>فهرس البلدان والحواضر التاريخية وأعلامها في موسوعة البلدان والكنى</h2>\n`;
   directoryHtml += `    <nav aria-label="روابط مواضع البلدان التاريخية">\n`;
   directoryHtml += `      <ul>\n`;
@@ -159,7 +159,7 @@ Sitemap: ${BASE_URL}/sitemap.xml
     html = html.replace('<div id="app"></div>', `${directoryHtml}  <div id="app"></div>`);
   }
 
-  fs.writeFileSync('e:/موقع البلدان/index.html', html, 'utf8');
+  fs.writeFileSync(new URL('../index.html', import.meta.url), html, 'utf8');
   console.log('Injected crawlable semantic SEO directory into index.html!');
 }
 

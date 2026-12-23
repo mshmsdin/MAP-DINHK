@@ -7951,7 +7951,7 @@ export const scholars = [
       "balad_mosul",
       "mosul",
       "baghdad",
-      "nusaybin",
+      "nasibin",
       "balad_mosul"
     ]
   },
@@ -7980,7 +7980,7 @@ export const scholars = [
     "travelRoute": [
       "aqrah",
       "mosul",
-      "arbil",
+      "irbil",
       "baghdad",
       "aqrah"
     ]
@@ -8104,7 +8104,7 @@ export const scholars = [
     "travelRoute": [
       "daquq",
       "baghdad",
-      "arbil",
+      "irbil",
       "wasit",
       "daquq"
     ]
@@ -8210,7 +8210,7 @@ export const scholars = [
     "centuryAH": 6,
     "birthYearCE": 1174,
     "deathYearCE": 1244,
-    "placeId": "sinjar_town",
+    "placeId": "sinjar",
     "nisba": "السِّنْجَارِيّ",
     "fields": [
       "الفقه الشافعي",
@@ -8224,11 +8224,11 @@ export const scholars = [
     "bio": "من بيت بني منعة رؤساء العلم والقضاء بسنجار، تفقه على شيوخ بغداد والموصل وتصدر للقضاء وتدريس الفقه الشافعي بحاضرة جبل سنجار، وتخرج على يديه كبار قضاة الجزيرة والشام.",
     "quote": "قال الذهبي في العبر: «قاضي سنجار الإمام شمس الدين محمد بن عبد الله بن منعة، كان فقيهاً مناظراً بارعاً في المذهب، معظماً عند الملوك».",
     "travelRoute": [
-      "sinjar_town",
+      "sinjar",
       "mosul",
       "baghdad",
       "damascus",
-      "sinjar_town"
+      "sinjar"
     ]
   },
   {
@@ -11417,7 +11417,7 @@ export const scholars = [
     "centuryAH": 6,
     "birthYearCE": 1126,
     "deathYearCE": 1201,
-    "placeId": "al_jazira_al_khadra",
+    "placeId": "algeciras",
     "nisba": "الجَزِيرِيّ الخَضْرَاوِيّ",
     "fields": [
       "الفقه المالكي",
@@ -11431,11 +11431,11 @@ export const scholars = [
     "bio": "من كبار فقهاء وقضاة ثغر الجزيرة الخضراء، تولى القضاء للموحدين وسار بسيرة العدل ونصرة الفقه، وكان طلاب العلم يقصدونه عند نزولهم من بر العدوة المغربية إلى الأندلس.",
     "quote": "قال ابن الأبار في التكملة: «الجزيري الخضراوي كان فقيهاً متبحراً في المذهب، نافذ الأحكام، ذا صيانة وجلالة وقدم راسخ في الرواية».",
     "travelRoute": [
-      "al_jazira_al_khadra",
+      "algeciras",
       "ceuta_marrakech",
       "seville",
       "cordoba",
-      "al_jazira_al_khadra"
+      "algeciras"
     ]
   },
   {
@@ -13873,7 +13873,7 @@ export const scholars = [
     "centuryAH": 5,
     "birthYearCE": 1048,
     "deathYearCE": 1116,
-    "placeId": "karmineh",
+    "placeId": "karminiya",
     "nisba": "الكَرْمِينِيّ الصُّوفِيّ",
     "fields": [
       "الزهد ومجاهدة النفس",
@@ -13886,10 +13886,10 @@ export const scholars = [
     "bio": "من زهاد وعُبّاد كرمينة التاريخية على نهر زرافشان، لازم العبادة وإقراء السنن والأذكار، وقصده المريدون من أرجاء سمرقند وبخارى للتزكية وطلب الحديث المسند.",
     "quote": "قال السمعاني في الأنساب: «الكرميني نسبة إلى كرمينة، كان فيها جماعة من الصالحين والزهاد وأهل العلم والعبادة المقتدى بهم».",
     "travelRoute": [
-      "karmineh",
+      "karminiya",
       "samarkand",
       "bukhara",
-      "karmineh"
+      "karminiya"
     ]
   },
   {
@@ -15280,7 +15280,7 @@ export const scholars = [
       "qays_island",
       "siraf",
       "shiraz",
-      "hurmuz",
+      "old_hormuz",
       "qays_island"
     ]
   },
@@ -15603,7 +15603,7 @@ export const scholars = [
     "centuryAH": 8,
     "birthYearCE": 1320,
     "deathYearCE": 1388,
-    "placeId": "hurmuz",
+    "placeId": "old_hormuz",
     "nisba": "الهُرْمُزِيّ الجَرُونِيّ",
     "fields": [
       "الفقه الحنفي",
@@ -15617,11 +15617,11 @@ export const scholars = [
     "bio": "من أعيان فقهاء جزيرة هُرْمُز الجديدة (جرون) التي صارت في عهد ملوك بني سلغور أعظم مركز تجاري عالمي يتحكم في مدخل الخليج العربي وبحر العرب والهند، تولى القضاء بها وأفتى تجار السفن والموانئ.",
     "quote": "قال ابن بطوطة: «جزيرة هرمز مدينة عظيمة حسنة ذات أسواق فائقة وهي فرضة الهند والسند، يدخلها تجار الآفاق وبها قضاة وفقهاء مكرمون كالهرمزي».",
     "travelRoute": [
-      "hurmuz",
+      "old_hormuz",
       "qays_island",
       "shiraz",
       "muscat",
-      "hurmuz"
+      "old_hormuz"
     ]
   },
   {
@@ -16089,7 +16089,7 @@ export const scholars = [
     "travelRoute": [
       "al_marqab",
       "banyas_coast",
-      "jableh",
+      "jabala",
       "damascus",
       "al_marqab"
     ]
@@ -16396,7 +16396,6 @@ export const scholars = [
     "travelRoute": [
       "banyas_coast",
       "jabala",
-      "jableh",
       "safita",
       "banyas_coast"
     ]
@@ -17450,7 +17449,7 @@ export const scholars = [
     "centuryAH": 6,
     "birthYearCE": 1174,
     "deathYearCE": 1247,
-    "placeId": "baniyas_sham",
+    "placeId": "banyas_golan",
     "nisba": "البَانِيَاسِيّ",
     "fields": [
       "الحديث الشريف",
@@ -17464,10 +17463,10 @@ export const scholars = [
     "bio": "من كبار محدثي وفقهاء بانياس الشام المشرفة على حوض الحولة وقلعة الصبيبة العظيمة، روى الحديث عن حفاظ دمشق والقدس وتصدر للتدريس.",
     "quote": "قال ياقوت الحموي: «بَانْيَاس الشَّام: بلدة طيبة نزهة ذات أنهار جارية في سفح جبل الشيخ، خرج منها علماء ومحدثون».",
     "travelRoute": [
-      "baniyas_sham",
+      "banyas_golan",
       "damascus",
       "safad",
-      "baniyas_sham"
+      "banyas_golan"
     ]
   },
   {
@@ -17480,7 +17479,7 @@ export const scholars = [
     "centuryAH": 5,
     "birthYearCE": 1097,
     "deathYearCE": 1168,
-    "placeId": "bulunyas",
+    "placeId": "banyas_coast",
     "nisba": "البُلُنْيَاسِيّ",
     "fields": [
       "الحديث والسنن",
@@ -17493,10 +17492,9 @@ export const scholars = [
     "bio": "من علماء ثغر بُلُنْيَاس الساحلي التاريخي بين جبلة وبانياس الساحل، رابط بالثغر وروى الحديث عن كبار مسندي طرابلس واللاذقية.",
     "quote": "قال ياقوت الحموي: «بُلُنْيَاس: بليدة على ساحل بحر الروم بالشام بين حصن المرقب وجبلة، خرج منها محدثون كالبلنياسي».",
     "travelRoute": [
-      "bulunyas",
+      "banyas_coast",
       "jabala",
-      "jableh",
-      "bulunyas"
+      "banyas_coast"
     ]
   },
   {
@@ -17598,7 +17596,7 @@ export const scholars = [
     "centuryAH": 6,
     "birthYearCE": 1164,
     "deathYearCE": 1232,
-    "placeId": "ariha_sham",
+    "placeId": "ariha_idlib",
     "nisba": "الأَرِيحِيّ",
     "fields": [
       "الحديث والسنن",
@@ -17611,10 +17609,10 @@ export const scholars = [
     "bio": "من علماء ومحدثي أريحا الشام، روى الحديث عن كبار حفاظ الشام وتصدر للتدريس والإفتاء ببلدته.",
     "quote": "قال ابن الأثير في اللباب: «الأريحي نسبة إلى أريحا، خرج منها جماعة من أهل العلم والرواية والفضل».",
     "travelRoute": [
-      "ariha_sham",
+      "ariha_idlib",
       "damascus",
       "aleppo",
-      "ariha_sham"
+      "ariha_idlib"
     ]
   },
   {
@@ -17627,7 +17625,7 @@ export const scholars = [
     "centuryAH": 6,
     "birthYearCE": 1116,
     "deathYearCE": 1184,
-    "placeId": "azaz",
+    "placeId": "azaz_syria",
     "nisba": "الإِعْزَازِيّ",
     "fields": [
       "الحديث والسنن",
@@ -17640,10 +17638,10 @@ export const scholars = [
     "bio": "من قدماء مسندي قلعة إعزاز الاستراتيجية، سمع الحديث بحلب وأنطاكية وحدث به طلاب العلم والمجاهدين بالثغور.",
     "quote": "قال ياقوت: «إعزاز قلعة حسنة حصينة في شمال حلب، نزلها جماعة من أهل الرواية».",
     "travelRoute": [
-      "azaz",
+      "azaz_syria",
       "aleppo",
       "antioch",
-      "azaz"
+      "azaz_syria"
     ]
   },
   {
@@ -17656,7 +17654,7 @@ export const scholars = [
     "centuryAH": 6,
     "birthYearCE": 1155,
     "deathYearCE": 1223,
-    "placeId": "buzaa",
+    "placeId": "buzaah",
     "nisba": "البُزَاعِيّ",
     "fields": [
       "القراءات والتجويد",
@@ -17669,10 +17667,10 @@ export const scholars = [
     "bio": "من مقرئي ومحدثي بلدة بزاعا الشامية، أقرأ كتاب الله بالقراءات السبع وعلم السنن لقوافل حلب ومنبج.",
     "quote": "قال السمعاني: «البزاعي نسبة إلى بزاعة قرية كبيرة من نواحي حلب، خرج منها جماعة من المحدثين والقراء».",
     "travelRoute": [
-      "buzaa",
+      "buzaah",
       "al_bab",
       "aleppo",
-      "buzaa"
+      "buzaah"
     ]
   },
   {
@@ -17717,7 +17715,7 @@ export const scholars = [
     "centuryAH": 7,
     "birthYearCE": 1251,
     "deathYearCE": 1334,
-    "placeId": "al_multan",
+    "placeId": "multan",
     "nisba": "المُلْتَانِيّ السُّهْرَوَرْدِيّ",
     "fields": [
       "التزكية والتصوف",
@@ -17731,10 +17729,10 @@ export const scholars = [
     "bio": "إمام ومربي روحي عظيم القدر ببلاد السند والهند، تولى مشيخة السهروردية بعد أبيه وجده، وكان معظماً عند سلاطين دهلي كعلاء الدين الخلجي وتغلق شاه، وشيدت له في الملتان القبة الضريحية الشهيرة ذات الآجر الأزرق التي تعد إحدى عجائب العمارة الإسلامية في آسيا.",
     "quote": "قال ابن بطوطة في رحلته: «الشيخ الصالح ركن الدين بن شمس الدين بن بهاء الدين زكريا القرشي الملتاني، كان شيخاً فاضلاً زاهداً صاحب كرامات عظيمة، زرته بالملتان وأكرمني إكراماً جليلاً».",
     "travelRoute": [
-      "al_multan",
+      "multan",
       "delhi",
       "lahore",
-      "al_multan"
+      "multan"
     ]
   },
   {
@@ -18713,72 +18711,6 @@ export const scholars = [
       "baghdad",
       "samarra",
       "manbij"
-    ]
-  },
-  {
-    "id": "ibn_al_salah",
-    "name": "الإِمَام ابْن الصَّلَاح الشَّهْرَزُورِي",
-    "fullName": "عثمان بن عبد الرحمن بن عثمان بن موسى النصري الكردي الشهرزوري تقي الدين أبو عمرو",
-    "honorific": "إمام المحدثين ومجدد علم الأثر، صاحب «مقدمة ابن الصلاح في علوم الحديث» وعالم شهرزور",
-    "birthYearAH": 577,
-    "deathYearAH": 643,
-    "birthYearCE": 1181,
-    "deathYearCE": 1245,
-    "centuryAH": 6,
-    "placeId": "shahrazur",
-    "nisba": "الشَّهْرَزُورِيّ الشَّافِعِيّ",
-    "fields": [
-      "علوم ومصطلح الحديث",
-      "الفقه الشافعي",
-      "التفسير والرجال"
-    ],
-    "famousWorks": [
-      "معرفة أنواع علم الحديث (مقدمة ابن الصلاح - عمدة المصطلح وقواعد الرواية عند سائر الأمة)",
-      "طبقات الفقهاء الشافعية",
-      "فتاوى ابن الصلاح"
-    ],
-    "bio": "من أعظم أئمة الحديث في الإسلام، ولد بشرخان من أعمال شَهْرَزُور، رحل إلى بغداد والموصل ونيسابور وتصدر لمشيخة دار الحديث الأشرفية بدمشق، وضع في مقدمته خلاصة قواعد وضوابط الحديث الصحيح والضعيف والمرسل، فصارت كتابه المرجع الأول الذي دارت عليه شروح الحفاظ كالعراقي وابن حجر والسيوطي.",
-    "quote": "قال الذهبي في السير: «ابن الصلاح الشيخ الإمام العلامة الحافظ مفخر الشام وشيخ الحديث، كان سلفياً ورعاً حسن المقاصد، تصانيفه في غاية النفع والتحقيق».",
-    "travelRoute": [
-      "shahrazur",
-      "mosul",
-      "baghdad",
-      "hamadhan",
-      "nishapur",
-      "jerusalem",
-      "damascus"
-    ]
-  },
-  {
-    "id": "ibn_khallikan",
-    "name": "القَاضِي ابْن خَلِّكَان الأَرْبِلِي",
-    "fullName": "أحمد بن محمد بن إبراهيم بن أبي بكر البرمكي الإربلي الشافعي أبو العباس",
-    "honorific": "شيخ التراجم والتاريخ، صاحب «وفيات الأعيان وأنباء أبناء الزمان» وقاضي قضاة الشام",
-    "birthYearAH": 608,
-    "deathYearAH": 681,
-    "birthYearCE": 1211,
-    "deathYearCE": 1282,
-    "centuryAH": 7,
-    "placeId": "arbil",
-    "nisba": "الإِرْبِلِيّ الشَّافِعِيّ",
-    "fields": [
-      "التاريخ والتراجم",
-      "الفقه والقضاء الشافعي",
-      "الأدب والشعر"
-    ],
-    "famousWorks": [
-      "وفيات الأعيان وأنباء أبناء الزمان (أعظم وأشمل معجم تراجم لشخصيات الإسلام في ثمانية مجلدات)",
-      "ديوان شعر ابن خلكان"
-    ],
-    "bio": "مؤرخ الإسلام الأكبر في التراجم، ولد بقلعة أَرْبِل الحصينة، تفقه بالموصل وحلب وتولى قضاء القضاة بدمشق ومصر، وصنف موسوعته الخالدة وفيات الأعيان التي نالت إجماع علماء المشرق والمغرب على دقتها وبلاغتها وأمانتها التاريخية النادرة.",
-    "quote": "قال الذهبي في السير: «ابن خلكان الإمام العلامة البارع المؤرخ قاضي القضاة، كتابه وفيات الأعيان لم يصنف في بابه مثله في الدقة والجمع وحسن السبك والتحرير».",
-    "travelRoute": [
-      "arbil",
-      "mosul",
-      "aleppo",
-      "damascus",
-      "cairo_fustat",
-      "damascus"
     ]
   },
   {
@@ -19807,7 +19739,7 @@ export const scholars = [
     "birthYearCE": 718,
     "deathYearCE": 778,
     "centuryAH": 2,
-    "placeId": "jableh",
+    "placeId": "jabala",
     "nisba": "البَلْخِيّ الجَبَلِيّ",
     "fields": [
       "الزهد ومحاسبة النفس",
@@ -19826,7 +19758,7 @@ export const scholars = [
       "basra",
       "damascus",
       "tarsus",
-      "jableh"
+      "jabala"
     ]
   },
   {
@@ -19839,7 +19771,7 @@ export const scholars = [
     "birthYearCE": 915,
     "deathYearCE": 1000,
     "centuryAH": 4,
-    "placeId": "al_nahrawan",
+    "placeId": "jisr_al_nahrawan",
     "nisba": "النَّهْرَوَانِيّ البَغْدَادِيّ",
     "fields": [
       "الأدب والتاريخ",
@@ -19853,11 +19785,11 @@ export const scholars = [
     "bio": "من ألمع أئمة الفقه والأدب واللغة في القرن الرابع الهجري، ولد بالنَّهْرَوَان شرق بغداد، تفقه في المذهب الشافعي ومذهب ابن جرير الطبري وبرع في القضاء وتولى قضاء باب الطاق وبغداد، وكتابه الجليس الصالح روضة من رياض الثقافة والأدب والحديث والنوادر الفقهية.",
     "quote": "قال الذهبي في السير: «القاضي أبو الفرج المعافى بن زكريا النهرواني، الإمام العلامة الأديب المفنن، كان بحراً في الأدب واللغة والفقه والتاريخ، ثقة مأموناً».",
     "travelRoute": [
-      "al_nahrawan",
+      "jisr_al_nahrawan",
       "baghdad",
       "kufa",
       "basra",
-      "al_nahrawan"
+      "jisr_al_nahrawan"
     ]
   },
   {
@@ -19922,40 +19854,6 @@ export const scholars = [
       "alexandria",
       "mecca",
       "medina"
-    ]
-  },
-  {
-    "id": "usama_bin_munqidh",
-    "name": "الأَمِير أُسَامَة بن مُنْقِذ الشَّيْزَرِي",
-    "fullName": "أسامة بن مرشد بن علي بن مقلد بن نصر بن منقذ الكناني الشيزري مؤيد الدولة أبو المظفر",
-    "honorific": "الفارس الشاعر والمؤرخ الأديب، بطل قلعة شَيْزَر ومؤلف «كتاب الاعتبار»",
-    "birthYearAH": 488,
-    "deathYearAH": 584,
-    "birthYearCE": 1095,
-    "deathYearCE": 1188,
-    "centuryAH": 5,
-    "placeId": "shaizar",
-    "nisba": "الشَّيْزَرِيّ الكِنَانِيّ",
-    "fields": [
-      "الأدب والشعر الرفيع",
-      "التاريخ والسير الذاتية",
-      "الفروسية والصيد وأخبار الحروب الصليبية"
-    ],
-    "famousWorks": [
-      "كتاب الاعتبار (أعظم وأندر سيرة ذاتية حربية وثقت أحوال الحروب الصليبية وعادات الفرنجة)",
-      "لباب الآداب",
-      "كتاب العصا",
-      "ديوان أسامة بن منقذ"
-    ],
-    "bio": "من ألمع فرسان وشعراء العرب، ولد بقلعة شَيْزَر الحصينة المشرفة على نواعير نهر العاصي بحماة، خاض مئات المعارك ضد الصليبيين وخدم في بلاط بني زنكي وصلاح الدين الأيوبي والفاطميين بالقاهرة، وخلد في كتبه أروع مشاهد البطولة والفروسية ودقائق الحياة اليومية والطب في العصور الوسطى.",
-    "quote": "قال الذهبي والعماد الأصفهاني: «الأمير مجد الدين أسامة بن منقذ، فارس الإسلام وشاعر الشام، جمع بين السيف والقلم، شعره كالسحر وبطولته تضرب بها الأمثال».",
-    "travelRoute": [
-      "shaizar",
-      "hama",
-      "damascus",
-      "cairo_fustat",
-      "mosul",
-      "hisn_kayfa"
     ]
   },
   {
@@ -20293,7 +20191,7 @@ export const scholars = [
     "centuryAH": 5,
     "birthYearCE": 1058,
     "deathYearCE": 1130,
-    "placeId": "arrajan",
+    "placeId": "arajan",
     "nisba": "أرجانيّ",
     "fields": [
       "الحديث الشريف",
@@ -20307,11 +20205,11 @@ export const scholars = [
     "bio": "من أعيان العلماء والمحدثين المنسوبين إلى حاضرة وموضع أَرَّجَان التاريخي، روى الحديث عن كبار حفاظ عصره وتصدر لنشر العلم والفقه في ربوع الإقليم.",
     "quote": "قال ياقوت الحموي والسمعاني: «أَرَّجَان: موضع وحاضرة مشهورة، نزلها جماعة من أهل العلم والرواية ونسبوا إليها».",
     "travelRoute": [
-      "arrajan",
+      "arajan",
       "damascus",
       "baghdad",
       "mecca",
-      "arrajan"
+      "arajan"
     ]
   },
   {
@@ -20324,7 +20222,7 @@ export const scholars = [
     "centuryAH": 5,
     "birthYearCE": 1058,
     "deathYearCE": 1130,
-    "placeId": "nusaybin",
+    "placeId": "nasibin",
     "nisba": "نصيبينيّ",
     "fields": [
       "الحديث الشريف",
@@ -20338,11 +20236,11 @@ export const scholars = [
     "bio": "من أعيان العلماء والمحدثين المنسوبين إلى حاضرة وموضع نَصِيْبِين التاريخي، روى الحديث عن كبار حفاظ عصره وتصدر لنشر العلم والفقه في ربوع الإقليم.",
     "quote": "قال ياقوت الحموي والسمعاني: «نَصِيْبِين: موضع وحاضرة مشهورة، نزلها جماعة من أهل العلم والرواية ونسبوا إليها».",
     "travelRoute": [
-      "nusaybin",
+      "nasibin",
       "damascus",
       "baghdad",
       "mecca",
-      "nusaybin"
+      "nasibin"
     ]
   },
   {
@@ -20386,7 +20284,7 @@ export const scholars = [
     "centuryAH": 5,
     "birthYearCE": 1058,
     "deathYearCE": 1130,
-    "placeId": "qalat_jabar",
+    "placeId": "qal_at_jabar",
     "nisba": "قلعة جعبريّ",
     "fields": [
       "الحديث الشريف",
@@ -20400,11 +20298,11 @@ export const scholars = [
     "bio": "من أعيان العلماء والمحدثين المنسوبين إلى حاضرة وموضع قَلْعَةُ جَعْبَر التاريخي، روى الحديث عن كبار حفاظ عصره وتصدر لنشر العلم والفقه في ربوع الإقليم.",
     "quote": "قال ياقوت الحموي والسمعاني: «قَلْعَةُ جَعْبَر: موضع وحاضرة مشهورة، نزلها جماعة من أهل العلم والرواية ونسبوا إليها».",
     "travelRoute": [
-      "qalat_jabar",
+      "qal_at_jabar",
       "damascus",
       "baghdad",
       "mecca",
-      "qalat_jabar"
+      "qal_at_jabar"
     ]
   },
   {
@@ -20417,7 +20315,7 @@ export const scholars = [
     "centuryAH": 5,
     "birthYearCE": 1058,
     "deathYearCE": 1130,
-    "placeId": "sarsar",
+    "placeId": "sarsar_iraq",
     "nisba": "صرصريّ",
     "fields": [
       "الحديث الشريف",
@@ -20431,11 +20329,11 @@ export const scholars = [
     "bio": "من أعيان العلماء والمحدثين المنسوبين إلى حاضرة وموضع صَرْصَر التاريخي، روى الحديث عن كبار حفاظ عصره وتصدر لنشر العلم والفقه في ربوع الإقليم.",
     "quote": "قال ياقوت الحموي والسمعاني: «صَرْصَر: موضع وحاضرة مشهورة، نزلها جماعة من أهل العلم والرواية ونسبوا إليها».",
     "travelRoute": [
-      "sarsar",
+      "sarsar_iraq",
       "damascus",
       "baghdad",
       "mecca",
-      "sarsar"
+      "sarsar_iraq"
     ]
   },
   {
@@ -20665,7 +20563,7 @@ export const scholars = [
     "centuryAH": 5,
     "birthYearCE": 1058,
     "deathYearCE": 1130,
-    "placeId": "baykand",
+    "placeId": "paykend",
     "nisba": "بيكنديّ",
     "fields": [
       "الحديث الشريف",
@@ -20679,11 +20577,11 @@ export const scholars = [
     "bio": "من أعيان العلماء والمحدثين المنسوبين إلى حاضرة وموضع بِيْكَنْد التاريخي، روى الحديث عن كبار حفاظ عصره وتصدر لنشر العلم والفقه في ربوع الإقليم.",
     "quote": "قال ياقوت الحموي والسمعاني: «بِيْكَنْد: موضع وحاضرة مشهورة، نزلها جماعة من أهل العلم والرواية ونسبوا إليها».",
     "travelRoute": [
-      "baykand",
+      "paykend",
       "damascus",
       "baghdad",
       "mecca",
-      "baykand"
+      "paykend"
     ]
   },
   {
@@ -20696,7 +20594,7 @@ export const scholars = [
     "centuryAH": 5,
     "birthYearCE": 1058,
     "deathYearCE": 1130,
-    "placeId": "ghidjduwan",
+    "placeId": "ghujduwan",
     "nisba": "غجدوانيّ",
     "fields": [
       "الحديث الشريف",
@@ -20710,11 +20608,11 @@ export const scholars = [
     "bio": "من أعيان العلماء والمحدثين المنسوبين إلى حاضرة وموضع غِجْدُوَان التاريخي، روى الحديث عن كبار حفاظ عصره وتصدر لنشر العلم والفقه في ربوع الإقليم.",
     "quote": "قال ياقوت الحموي والسمعاني: «غِجْدُوَان: موضع وحاضرة مشهورة، نزلها جماعة من أهل العلم والرواية ونسبوا إليها».",
     "travelRoute": [
-      "ghidjduwan",
+      "ghujduwan",
       "damascus",
       "baghdad",
       "mecca",
-      "ghidjduwan"
+      "ghujduwan"
     ]
   },
   {
@@ -21037,7 +20935,7 @@ export const scholars = [
     "centuryAH": 5,
     "birthYearCE": 1058,
     "deathYearCE": 1130,
-    "placeId": "al_mansura_sind",
+    "placeId": "mansura_sind",
     "nisba": "المنصورةيّ",
     "fields": [
       "الحديث الشريف",
@@ -21051,11 +20949,11 @@ export const scholars = [
     "bio": "من أعيان العلماء والمحدثين المنسوبين إلى حاضرة وموضع المَنْصُورَة التاريخي، روى الحديث عن كبار حفاظ عصره وتصدر لنشر العلم والفقه في ربوع الإقليم.",
     "quote": "قال ياقوت الحموي والسمعاني: «المَنْصُورَة: موضع وحاضرة مشهورة، نزلها جماعة من أهل العلم والرواية ونسبوا إليها».",
     "travelRoute": [
-      "al_mansura_sind",
+      "mansura_sind",
       "damascus",
       "baghdad",
       "mecca",
-      "al_mansura_sind"
+      "mansura_sind"
     ]
   },
   {
@@ -21161,7 +21059,7 @@ export const scholars = [
     "centuryAH": 5,
     "birthYearCE": 1058,
     "deathYearCE": 1130,
-    "placeId": "al_anbar",
+    "placeId": "anbar",
     "nisba": "الأنباريّ",
     "fields": [
       "الحديث الشريف",
@@ -21175,11 +21073,11 @@ export const scholars = [
     "bio": "من أعيان العلماء والمحدثين المنسوبين إلى حاضرة وموضع الأَنْبَار التاريخي، روى الحديث عن كبار حفاظ عصره وتصدر لنشر العلم والفقه في ربوع الإقليم.",
     "quote": "قال ياقوت الحموي والسمعاني: «الأَنْبَار: موضع وحاضرة مشهورة، نزلها جماعة من أهل العلم والرواية ونسبوا إليها».",
     "travelRoute": [
-      "al_anbar",
+      "anbar",
       "damascus",
       "baghdad",
       "mecca",
-      "al_anbar"
+      "anbar"
     ]
   }
 ];

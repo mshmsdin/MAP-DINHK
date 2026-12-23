@@ -7,5 +7,5 @@ Allow: /
 Allow: /map/
 Allow: /map/*
 
-# Comprehensive XML Sitemap including all 625 historical places
+# Comprehensive XML Sitemap including all 598 historical places
 Sitemap: https://din.hk/map/sitemap.xml
