@@ -35,8 +35,7 @@ export const places = [
     "summary": "مدينة تاريخية عريقة على ضفة نهر جيحون (آمو داريا) الفاصل اليوم بين أوزبكستان وأفغانستان. تُعد مهد الإمام الحافظ أبي عيسى الترمذي والحكيم الترمذي، وكانت معبراً رئيساً لقوافل التجارة والعلم بين خراسان وبلاد ما وراء النهر.",
     "scholarIds": [
       "abu_isa_tirmidhi",
-      "al_hakim_tirmidhi",
-      "ahmad_asim_tirmidhi"
+      "al_hakim_tirmidhi"
     ]
   },
   {
@@ -2459,8 +2458,7 @@ export const places = [
     },
     "summary": "حاضرة تاريخية عريقة على ساحل البحر الأبيض المتوسط، مهد الإمام المطلبي محمد بن إدريس الشافعي، ومرقد جد النبي ﷺ هاشم بن عبد مناف، وعقدة المواصلات والتجارة بين الشام ومصر ومعدن الحفاظ والمحدثين.",
     "scholarIds": [
-      "al_shafii_ghazi",
-      "ibn_khalaf_al_ghazzi"
+      "al_shafii_ghazi"
     ]
   },
   {
@@ -2498,9 +2496,7 @@ export const places = [
       "entryId": "s_5300"
     },
     "summary": "ميناء فلسطين الخالد وعروس البحر الأبيض المتوسط، بوابة الحجاج والرحالة وقوافل العلم إلى القدس الشريف، اشتهرت ببيارات البرتقال وعراقة أحيائها القديمة وتاريخها التجاري والجهادي.",
-    "scholarIds": [
-      "muhammad_bin_maymun_al_yafi"
-    ]
+    "scholarIds": []
   },
   {
     "id": "acre",
@@ -2537,9 +2533,7 @@ export const places = [
       "entryId": "s_2792"
     },
     "summary": "قلعة فلسطين البحرية الشامخة التي تحطمت على أسوارها أعتى الحصارات الصليبية واندحرت أمامها حملة نابليون، أخرجت جماعة من المحدثين والفقهاء والزهاد الذين لازموا ثغورها.",
-    "scholarIds": [
-      "ahmad_bin_sabur_al_akki"
-    ]
+    "scholarIds": []
   },
   {
     "id": "haifa",
@@ -2568,9 +2562,7 @@ export const places = [
       "entryId": "y_3875"
     },
     "summary": "مدينة ساحلية فائقة الجمال تقع عند سفح جبل الكرمل، مركز فلسطين الصناعي والبحري العريق ودار الفداء والمقاومة.",
-    "scholarIds": [
-      "al_hayfawi_faqih"
-    ]
+    "scholarIds": []
   },
   {
     "id": "hebron",
@@ -2602,7 +2594,6 @@ export const places = [
     },
     "summary": "إحدى أقدم مدن العالم ومقصد الحجاج والعلماء للتبرك بزيارة الحرم الإبراهيمي الشريف، اشتهرت بصناعة الزجاج والخزف وكروم العنب ومعالمها المملوكية والإسلامية الباقية.",
     "scholarIds": [
-      "al_burhan_al_khalili",
       "ali_al_bakka_khalili"
     ]
   },
@@ -2785,9 +2776,7 @@ export const places = [
       "entryId": "y_502"
     },
     "summary": "أقدم مدينة تاريخية مأهولة في العالم (أكثر من 10,000 سنة)، واحة خضراء في عمق وادي الأردن، تشتهر بقصر الخليفة الأموي هشام بن عبد الملك ولوحة الفسيفساء الأثرية الخالدة «شجرة الحياة».",
-    "scholarIds": [
-      "al_arihi_muhaddith"
-    ]
+    "scholarIds": []
   },
   {
     "id": "beersheba",
@@ -2818,9 +2807,7 @@ export const places = [
       "entryId": "y_5749"
     },
     "summary": "أكبر حواضر جنوب فلسطين وبوابة النقب الصحراوي الفسيح، ارتبطت برحلات أبي الأنبياء إبراهيم وإسحاق عليهما السلام، وعُرفت تاريخياً بأسواق الإبل والخيول العربية ومحطة القوافل بين القدس ومصر والحجاز.",
-    "scholarIds": [
-      "al_bi_r_sab_i_muhaddith"
-    ]
+    "scholarIds": []
   },
   {
     "id": "lod",
@@ -2978,8 +2965,7 @@ export const places = [
     },
     "summary": "مدينة تاريخية عريقة على ضفة الفرات، اتخذها أول خلفاء بني العباس أبو العباس السفاح داراً لخلافته قبل بناء بغداد، وعُرفت تاريخياً ببيوتات العلم والأدب كآل الأنباري أئمة النحو واللغة القرآنية.",
     "scholarIds": [
-      "ibn_al_anbari_lughawi",
-      "scholar_al_anbar"
+      "ibn_al_anbari_lughawi"
     ]
   },
   {
@@ -3093,9 +3079,7 @@ export const places = [
       "entryId": "s_1807"
     },
     "summary": "حاضرة كبرى على ضفة الفرات بالجزيرة الفراتية، أحبها الخليفة هارون الرشيد فاتخذها عاصمة لإقامته وقيادة غزواته وثغوره، وشكلت ملتقى طرق التجارة والعلم بين العراق وبلاد الشام.",
-    "scholarIds": [
-      "abu_yala_al_raqqi"
-    ]
+    "scholarIds": []
   },
   {
     "id": "ruha",
@@ -3172,10 +3156,7 @@ export const places = [
       "entryId": "s_5016"
     },
     "summary": "حاضرة ديار ربيعة الكبرى بالجزيرة الفراتية، اشتُهرت بكثرة أنهارها الجارية وبساتين النرجس العطرة وموقعها التجاري المتقدم على دروب قوافل الحرير والتجارة.",
-    "scholarIds": [
-      "uthman_al_nasibini_faqih",
-      "scholar_nusaybin"
-    ]
+    "scholarIds": []
   },
   {
     "id": "mardin",
@@ -3249,8 +3230,7 @@ export const places = [
     },
     "summary": "مدينة تاريخية عريقة عند سفح جبل سنجار الشامخ غرب الموصل، عُرفت بخصوبة بساتينها ومياهها العذبة وأخرجت نخبة من قضاة الشريعة وأئمة الحديث والرواة.",
     "scholarIds": [
-      "kamal_al_din_ibn_yunus_sinjari",
-      "shams_al_din_al_sinjari_qadi"
+      "kamal_al_din_ibn_yunus_sinjari"
     ]
   },
   {
@@ -3442,9 +3422,7 @@ export const places = [
       "entryId": "s_2515"
     },
     "summary": "ثغر بحري تاريخي عريق جنوب لبنان يتميز بقلعته البحرية الشهيرة وأسواقه التاريخية وكروم الفواكه والزيتون، ارتبط بحركة الرباط البحري وحماية سواحل الشام.",
-    "scholarIds": [
-      "al_saydawi_muhaddith"
-    ]
+    "scholarIds": []
   },
   {
     "id": "tyre",
@@ -3558,9 +3536,7 @@ export const places = [
       "entryId": "s_696"
     },
     "summary": "واحة بادية الشام الخالدة التي تتوسط المسافة بين الفرات والبحر المتوسط، تبرز بأعمدتها وأقواسها الحجرية المهيبة وتاريخها التجاري والجهادي في الفتوحات الإسلامية.",
-    "scholarIds": [
-      "al_tadmuri_muhaddith"
-    ]
+    "scholarIds": []
   },
   {
     "id": "bosra",
@@ -3662,9 +3638,7 @@ export const places = [
       "entryId": "s_2809"
     },
     "summary": "قصبة البلقاء التاريخية ببلاد الشام، ورد ذكرها في الأحاديث النبوية الشريفة في سعة حوض النبي ﷺ، وتألقت في العهد الأموي بقصرها وقلاعها ومدرجها الحجري.",
-    "scholarIds": [
-      "al_balqawi_amman"
-    ]
+    "scholarIds": []
   },
   {
     "id": "taif",
@@ -3701,9 +3675,7 @@ export const places = [
       "entryId": "s_2556"
     },
     "summary": "حاضرة جبلية نضرة في أعالي جبال السراة بالحجاز، اشتهرت بكروم العنب والرمان وبساتين الورد الطائفي وعذوبة مائها، وتحتضن مسجد ومقام ترجمان القرآن عبد الله بن عباس.",
-    "scholarIds": [
-      "scholar_taif"
-    ]
+    "scholarIds": []
   },
   {
     "id": "jeddah",
@@ -3740,9 +3712,7 @@ export const places = [
       "entryId": "s_845"
     },
     "summary": "الميناء التاريخي الأعظم لمكة المكرمة على البحر الأحمر، اختارها الخليفة الراشد عثمان بن عفان رضي الله عنه سنة 26هـ لتكون بوابة حجاج بيت الله الحرام، ونقطة التقاء تجارة المحيط الهندي وإفريقيا.",
-    "scholarIds": [
-      "al_juddi_muhaddith"
-    ]
+    "scholarIds": []
   },
   {
     "id": "najran",
@@ -3777,9 +3747,7 @@ export const places = [
       "entryId": "s_4075"
     },
     "summary": "واحة تاريخية كبرى خصبة جنوب الجزيرة العربية، خلد القرآن الكريم ثبات مؤمنيها في قصة أصحاب الأخدود، وشكلت محطة القوافل الرئيسة في درب البخور والتجارة بين اليمن ومكة.",
-    "scholarIds": [
-      "al_najrani_faqih"
-    ]
+    "scholarIds": []
   },
   {
     "id": "tarim",
@@ -3961,9 +3929,7 @@ export const places = [
       "entryId": "y_7558"
     },
     "summary": "حاضرة بحرية وتاريخية فريدة على بحر العرب جنوب سلطنة عمان، احتكرت عبر آلاف السنين تصدير أجود أنواع اللبان العربي إلى فراعنة مصر وأباطرة روما وخلفاء بغداد.",
-    "scholarIds": [
-      "al_dhofari_muhaddith"
-    ]
+    "scholarIds": []
   },
   {
     "id": "damietta",
@@ -4075,9 +4041,7 @@ export const places = [
       "entryId": "s_162"
     },
     "summary": "بوابة مصر الجنوبية الخالدة عند الشلال الأول لنهر النيل، تميزت بمقابر الصحابة والتابعين (الجبانة الفاطمية) وحصونها العسكرية التي أمنت حدود مصر مع الممالك النوبية والإفريقية.",
-    "scholarIds": [
-      "al_aswani_muhaddith_faqih"
-    ]
+    "scholarIds": []
   },
   {
     "id": "faiyum",
@@ -4677,9 +4641,7 @@ export const places = [
       "entryId": "y_10108"
     },
     "summary": "حاضرة تاريخية أندلسية كبرى عند ملتقى نهر التاجو بالمحيط الأطلسي (عاصمة البرتغال الحالية)، اشتهرت بريادتها البحرية وخروج الفتية المغامرين المسلمين منها لاستكشاف مجاهيل المحيط الأطلسي.",
-    "scholarIds": [
-      "al_ushbuni_muqri_muhaddith"
-    ]
+    "scholarIds": []
   },
   {
     "id": "tabriz",
@@ -4827,9 +4789,7 @@ export const places = [
       "entryId": "s_306"
     },
     "summary": "أعظم ثغور الرباط الإسلامي في أعالي جبال القوقاز وبحر الخزر (بحر قزوين)، تميزت بأسوارها الحجرية الجبارة التي سدت الممر بين جبال القوقاز والبحر لقرون طويلة.",
-    "scholarIds": [
-      "abu_bakr_al_darbandi"
-    ]
+    "scholarIds": []
   },
   {
     "id": "tbilisi",
@@ -4865,9 +4825,7 @@ export const places = [
       "entryId": "s_726"
     },
     "summary": "حاضرة القوقاز التاريخية في وادي نهر كورا، عاشت إمارة إسلامية مزدهرة لنحو أربعة قرون عُرفت بحماماتها الكبريتية الطبيعية وقلاعها، وأنجبت علماء كالطبيب اللغوي حبيش التفليسي.",
-    "scholarIds": [
-      "habash_al_hasib_tbilisi"
-    ]
+    "scholarIds": []
   },
   {
     "id": "konya",
@@ -5223,9 +5181,7 @@ export const places = [
       "entryId": "s_3355"
     },
     "summary": "مفتاح التجارة والفتوحات بين آسيا الوسطى والهند في وادي محاط بقمم الهندوكوش الثلجية، شيدت بها قلاع تاريخية كبرى ومثوى الإمبراطور بابر مؤسس دولة المغول المسلمين.",
-    "scholarIds": [
-      "al_kabuli_muhaddith_thiqah"
-    ]
+    "scholarIds": []
   },
   {
     "id": "fergana",
@@ -5413,10 +5369,7 @@ export const places = [
       "entryId": "s_3959"
     },
     "summary": "العاصمة الإسلامية الرائدة لبلاد السند، شيدها المسلمون بعد فتح محمد بن القاسم الثقفي سنة 93هـ لتكون قاعدة الحكم ونشر الإسلام والتجارة في شبه القارة الهندية وحوض نهر السند.",
-    "scholarIds": [
-      "al_mansuri_al_sindi_muhaddith",
-      "scholar_al_mansura_sind"
-    ]
+    "scholarIds": []
   },
   {
     "id": "daybul",
@@ -5617,9 +5570,7 @@ export const places = [
       "entryId": "y_3304"
     },
     "summary": "حاضرة تاريخية وقلعة بالغة المنعة في جبال بني عليم شمال غرب إدلب، كانت بوابة الدخول بين حلب وأنطاكية وشهيرة ببساتين الزيتون ومياهها الجارية وفتوحات نور الدين زنكي.",
-    "scholarIds": [
-      "al_harimi_muhaddith_sham"
-    ]
+    "scholarIds": []
   },
   {
     "id": "sarmin",
@@ -5646,9 +5597,7 @@ export const places = [
       "entryId": "y_5894"
     },
     "summary": "بلدة عريقة في شمال الشام اشتهرت في كتب البلدانيين بأسواقها وصناعة الصابون المعطر ونسب إليها عدد وافر من الرواة والفقهاء.",
-    "scholarIds": [
-      "al_sarmini_muhaddith"
-    ]
+    "scholarIds": []
   },
   {
     "id": "afamiya",
@@ -5683,9 +5632,7 @@ export const places = [
       "entryId": "s_2984"
     },
     "summary": "إحدى أعظم حواضر وادي العاصي تاريخياً والمشرفة على سهل الغاب وقلعة المضيق، فتحها أبو عبيدة بن الجراح رضي الله عنه وشهدت ازدهاراً حضارياً وعلمياً ممتداً.",
-    "scholarIds": [
-      "al_afami_muhaddith_faqih"
-    ]
+    "scholarIds": []
   },
   {
     "id": "azaz_syria",
@@ -5721,10 +5668,7 @@ export const places = [
       "entryId": "s_2752"
     },
     "summary": "حاضرة تاريخية شمال حلب شيدت على تل اثري مرتفع يضم قلعتها الحصينة، ومثلت خط الدفاع المتقدم لعواصم الشمال الشامي.",
-    "scholarIds": [
-      "al_azazi_faqih_adib",
-      "al_azazi_al_kabir_muhaddith"
-    ]
+    "scholarIds": []
   },
   {
     "id": "tall_bashir",
@@ -5752,9 +5696,7 @@ export const places = [
       "entryId": "y_2429"
     },
     "summary": "من أعظم قلاع حلب والعواصم الشمالية وأمنعها، شكلت معقلاً استراتيجياً بارزاً في عصر الحروب الصليبية والزنكيين.",
-    "scholarIds": [
-      "al_tall_bashiri_muhaddith"
-    ]
+    "scholarIds": []
   },
   {
     "id": "al_rahba",
@@ -5822,8 +5764,7 @@ export const places = [
     },
     "summary": "درة قلاع الفرات المشرفة على النهر العظيم، شهدت فصولاً تاريخية كبرى ومحاصرات بطولية للأتابكة الزنكيين والأيوبيين.",
     "scholarIds": [
-      "al_jabari_muqri_muhaddith",
-      "scholar_qalat_jabar"
+      "al_jabari_muqri_muhaddith"
     ]
   },
   {
@@ -5858,9 +5799,7 @@ export const places = [
       "entryId": "s_1782"
     },
     "summary": "مدينة تاريخية غناء في الجزيرة الفراتية عند مناهل نهر الخابور، اشتُهرت بكثرة عيونها وبساتينها العذبة وتخريجها للفقهاء والقضاة.",
-    "scholarIds": [
-      "al_rasayni_allama"
-    ]
+    "scholarIds": []
   },
   {
     "id": "dara_fort",
@@ -5888,9 +5827,7 @@ export const places = [
       "entryId": "y_4379"
     },
     "summary": "حصن أثري وعسكري عملاق قرب ماردين ونصيبين بنته الدول القديمة في بطن الصخر، وورثه المسلمون في فتوح الجزيرة الفراتية وثبتوا فيه رباطاً علمياً.",
-    "scholarIds": [
-      "al_dari_muhaddith_jazira"
-    ]
+    "scholarIds": []
   },
   {
     "id": "anah",
@@ -5925,9 +5862,7 @@ export const places = [
       "entryId": "s_2656"
     },
     "summary": "مدينة فراتية تاريخية عريقة قائمة على جزيرة وسط مجرى الفرات الأوسط بالأنبار، عُرفت بجمال طبيعتها وموقعها التجاري البارز والفقهاء العانيين.",
-    "scholarIds": [
-      "al_ani_muhaddith_iraq"
-    ]
+    "scholarIds": []
   },
   {
     "id": "haditha_al_nura",
@@ -5961,9 +5896,7 @@ export const places = [
       "entryId": "s_1103"
     },
     "summary": "حاضرة تاريخية على مجرى الفرات الأوسط غرب العراق، كانت مركزاً علمياً ومحطة حصينة للمسافرين وتخرج منها فقهاء ومحدثون.",
-    "scholarIds": [
-      "al_hadithi_faqih_faradi"
-    ]
+    "scholarIds": []
   },
   {
     "id": "hit",
@@ -5996,9 +5929,7 @@ export const places = [
       "entryId": "s_5276"
     },
     "summary": "إحدى أقدم مدن وادي الفرات بالعراق، اشتُهرت بعيون القير والنفط الطبيعية وبموقعها الحاكم على درب الشام والبادية.",
-    "scholarIds": [
-      "al_hiti_hafiz_zohid"
-    ]
+    "scholarIds": []
   },
   {
     "id": "safita",
@@ -6021,9 +5952,7 @@ export const places = [
     "lng": 36.1172,
     "importance": "برج الحصن الأبيض العملاق المشرف على ساحل وجبال الشام",
     "summary": "مدينة جبلية ذات برج تاريخي شهير يُعرف بالبرج الأبيض، بنيت على موقع دفاعي حاكم بين جبال الساحل وسهل عكار.",
-    "scholarIds": [
-      "al_safiti_zohid_muhaddith"
-    ]
+    "scholarIds": []
   },
   {
     "id": "al_marqab",
@@ -6052,9 +5981,7 @@ export const places = [
       "entryId": "y_10637"
     },
     "summary": "أضخم قلعة من الحجر البازلتي الأسود على الساحل السوري تطل من شاهق على البحر المتوسط وتعد معجزة عسكرية إسلامية.",
-    "scholarIds": [
-      "al_marqabi_murabit_hafiz"
-    ]
+    "scholarIds": []
   },
   {
     "id": "banyas_golan",
@@ -6086,10 +6013,7 @@ export const places = [
       "entryId": "s_363"
     },
     "summary": "حاضرة الجولان العريقة ومجمع ينابيع جبل الشيخ التي تغذي نهر الأردن وبحيرة الحولة، احتضنت قلعة الصبيبة الشهيرة التي صدت جحافل الصليبيين.",
-    "scholarIds": [
-      "al_banyasi_al_jawlani_muhaddith",
-      "al_banyasi_al_muallim_sham"
-    ]
+    "scholarIds": []
   },
   {
     "id": "masyaf",
@@ -6184,9 +6108,7 @@ export const places = [
       "entryId": "y_6054"
     },
     "summary": "واحة وحاضرة عريقة تقع عند التقاء بادية الشام بالسهول الخصبة، عمرها الهاشميون في العصر العباسي وشهدت ازدهاراً معمارياً وزراعياً وثقافياً.",
-    "scholarIds": [
-      "al_salamiyyi_muhaddith_shafii"
-    ]
+    "scholarIds": []
   },
   {
     "id": "qara",
@@ -6213,9 +6135,7 @@ export const places = [
       "entryId": "y_8854"
     },
     "summary": "بلدة تاريخية وارفة في جبال القلمون شكلت أهم محطات الدرب السلطاني الواصل بين دمشق وحمص وحلب.",
-    "scholarIds": [
-      "al_qarawi_muhaddith_dimashqi"
-    ]
+    "scholarIds": []
   },
   {
     "id": "al_nabk",
@@ -6242,9 +6162,7 @@ export const places = [
       "entryId": "y_11386"
     },
     "summary": "قصبة من قصبات القلمون المشهورة بين دمشق وحمص، اشتُهرت بعينها النضاخة ومزارعها وهوائها العليل ومحطتها الشهيرة.",
-    "scholarIds": [
-      "al_nabki_muhaddith_faqih"
-    ]
+    "scholarIds": []
   },
   {
     "id": "yabrud",
@@ -6271,9 +6189,7 @@ export const places = [
       "entryId": "y_12223"
     },
     "summary": "من أعرق مدن القلمون السوري، تميزت بموقعها الجبلي المنيع وينابيعها الغزيرة وعمارتها الحجرية الأثرية.",
-    "scholarIds": [
-      "al_yabrudi_muqri_muhaddith"
-    ]
+    "scholarIds": []
   },
   {
     "id": "maaloula",
@@ -6300,9 +6216,7 @@ export const places = [
       "entryId": "y_10891"
     },
     "summary": "بلدة أثرية فريدة معلقة في لحف صخور جبال القلمون اشتهرت بفجها الصخري وحفظها للغة الآرامية السريانية القديمة عبر العصور.",
-    "scholarIds": [
-      "al_maaluli_muhaddith_zohid"
-    ]
+    "scholarIds": []
   },
   {
     "id": "al_zabadani",
@@ -6330,9 +6244,7 @@ export const places = [
       "entryId": "y_5433"
     },
     "summary": "حاضرة وادي بردى الغناء ومصدر مياه دمشق التاريخية، اشتُهرت بجداولها وبساتين الفواكه وبموقعها بين سلسلة جبال لبنان الشرقية والغربية.",
-    "scholarIds": [
-      "al_zabadani_faqih_adib"
-    ]
+    "scholarIds": []
   },
   {
     "id": "jabala",
@@ -6404,10 +6316,7 @@ export const places = [
       "entryId": "y_1992"
     },
     "summary": "ثغر بحري سوري متميز يقع عند مصب نهر السن وتحت ظلال قلعة المرقب، اشتهر ببساتينه وعمارته وتجارة البحر المتوسط.",
-    "scholarIds": [
-      "al_banyasi_al_sahili_muhaddith",
-      "al_bulunyasi_muhaddith_sahil"
-    ]
+    "scholarIds": []
   },
   {
     "id": "arqa",
@@ -6441,9 +6350,7 @@ export const places = [
       "entryId": "s_2740"
     },
     "summary": "مدينة تاريخية عريقة وحصن مهيب في سهل عكار شمال لبنان، اشتهرت في الحروب الصليبية وتخريج عدد من رواة الحديث.",
-    "scholarIds": [
-      "al_arqi_lughawi_shair"
-    ]
+    "scholarIds": []
   },
   {
     "id": "jubayl",
@@ -6478,9 +6385,7 @@ export const places = [
       "entryId": "s_826"
     },
     "summary": "حاضرة بحرية موغلة في العراقة التاريخية على الساحل اللبناني، جمعت بين الحصن الساحلي والفرضة التجارية الهامة.",
-    "scholarIds": [
-      "al_jubayli_muhaddith_faqih"
-    ]
+    "scholarIds": []
   },
   {
     "id": "qinnasrin",
@@ -6515,9 +6420,7 @@ export const places = [
       "entryId": "s_3315"
     },
     "summary": "قاعدة جند قنسرين وأحد أهم الأجناد العسكرية في صدر الإسلام والخلافة الأموية، انطلقت منها الجيوش لحماية الثغور وتخرج منها علماء أعلام.",
-    "scholarIds": [
-      "al_qinnasrini_faqih"
-    ]
+    "scholarIds": []
   },
   {
     "id": "manbij",
@@ -6588,9 +6491,7 @@ export const places = [
       "entryId": "s_355"
     },
     "summary": "ميناء وفرضة بلاد الشام على نهر الفرات التي كانت تلتقي عندها بضائع العراق والشام ومقر إقطاعات بني أمية.",
-    "scholarIds": [
-      "al_balisi_muhaddith"
-    ]
+    "scholarIds": []
   },
   {
     "id": "qarqisiya",
@@ -6625,9 +6526,7 @@ export const places = [
       "entryId": "s_3210"
     },
     "summary": "مدينة فراتية شهيرة عند نقطة التقاء نهر الخابور بالفرات في الجزيرة السورية، احتضنت وقائع وأياماً مشهورة وخرج منها رواة ومحدثون.",
-    "scholarIds": [
-      "al_qirqisani_mutakallim"
-    ]
+    "scholarIds": []
   },
   {
     "id": "al_hasakah",
@@ -6648,9 +6547,7 @@ export const places = [
     "lng": 40.7486,
     "importance": "ملتقى وادي الجغجغ بنهر الخابور وقصبة الجزيرة العليا",
     "summary": "حاضرة تاريخية على ضفاف نهر الخابور في قلب الجزيرة الفراتية السورية عند التقائه بنهر الجغجغ، اشتهرت بخصوبة أراضيها ومراعيها.",
-    "scholarIds": [
-      "al_hasaki_faqih_jazira"
-    ]
+    "scholarIds": []
   },
   {
     "id": "suruj",
@@ -6788,9 +6685,7 @@ export const places = [
       "entryId": "y_4191"
     },
     "summary": "حاضرة كبرى على الضفة الشمالية الغربية لبحيرة وان، اشتُهرت بمقابرها السلجوقية الشامخة وقبابها المعمارية وبتخريجها للفقهاء الخلاطيين.",
-    "scholarIds": [
-      "al_khilati_faqih_muhaddith"
-    ]
+    "scholarIds": []
   },
   {
     "id": "badlis",
@@ -6855,9 +6750,7 @@ export const places = [
       "entryId": "s_3929"
     },
     "summary": "أم الثغور الجزرية ومركز قيادة حملات الصوائف والشواتي الإسلامية ضد الروم البيزنطيين، اشتهرت بعلمائها ومجاهديها وأسوارها العتيدة.",
-    "scholarIds": [
-      "al_malati_muhaddith_shafii"
-    ]
+    "scholarIds": []
   },
   {
     "id": "marash",
@@ -6892,9 +6785,7 @@ export const places = [
       "entryId": "s_3739"
     },
     "summary": "حصن وقاعدة دفاعية أمامية في جبال طوروس أنشأ المسلمون فيها تحصينات كبرى لرصد تحركات البيزنطيين، وأنجبت عدداً من العلماء.",
-    "scholarIds": [
-      "al_marashi_qadi_faqih"
-    ]
+    "scholarIds": []
   },
   {
     "id": "adana",
@@ -6928,9 +6819,7 @@ export const places = [
       "entryId": "s_84"
     },
     "summary": "حاضرة تاريخية على ضفة نهر سيحان في سهل قيليقية الخصيب، شكلت مع طرسوس والمصيصة المثلث الدفاعي الأول لحماية ديار الإسلام.",
-    "scholarIds": [
-      "al_adani_muqri_muhaddith"
-    ]
+    "scholarIds": []
   },
   {
     "id": "ayn_zarba",
@@ -6965,9 +6854,7 @@ export const places = [
       "entryId": "s_2853"
     },
     "summary": "قلعة أثرية خارقة الحصانة تعلو جرفاً صخرياً شاهقاً في سهل قيليقية، شهدت أمجاد سيف الدولة الحمداني وغزوات العواصم.",
-    "scholarIds": [
-      "al_zarbi_muhaddith_tabib"
-    ]
+    "scholarIds": []
   },
   {
     "id": "killis",
@@ -6989,9 +6876,7 @@ export const places = [
     "lng": 37.115,
     "importance": "بوابة حلب الشمالية وحاضرة الزيتون والكروم التاريخية",
     "summary": "حاضرة ثغرية تاريخية في شمال سهل حلب، اشتُهرت بأشجار الزيتون العتيقة وعلمائها وفقهائها.",
-    "scholarIds": [
-      "al_killisi_faqih_adib"
-    ]
+    "scholarIds": []
   },
   {
     "id": "maarrat_misrin",
@@ -7018,9 +6903,7 @@ export const places = [
       "entryId": "y_10879"
     },
     "summary": "بلدة تاريخية وادعة شمال إدلب على درب حلب وأنطاكية، أنجبت عدداً من أهل العلم والمحدثين واشتهرت بزيتها وزيتونها.",
-    "scholarIds": [
-      "al_misrini_muhaddith_zohid"
-    ]
+    "scholarIds": []
   },
   {
     "id": "kafr_tab",
@@ -7053,9 +6936,7 @@ export const places = [
       "entryId": "s_3455"
     },
     "summary": "حصن وبلدة تاريخية على الطريق السلطاني بين حلب وحماة، أنجبت علماء في اللغة والحديث وكان لها دور عسكري هام في حروب الشام.",
-    "scholarIds": [
-      "al_kafr_tabi_nahwi_lughawi"
-    ]
+    "scholarIds": []
   },
   {
     "id": "hisn_al_akrad",
@@ -7083,9 +6964,7 @@ export const places = [
       "entryId": "y_3585"
     },
     "summary": "القلعة الأكثر إتقاناً ومناعة في العمارة العسكرية الإسلامية والصليبية على الإطلاق، تتحكم بممر حمص إلى الساحل وفتحها الظاهر بيبرس سنة 669هـ.",
-    "scholarIds": [
-      "al_hisni_al_kurdi_faqih"
-    ]
+    "scholarIds": []
   },
   {
     "id": "ariha_idlib",
@@ -7110,10 +6989,7 @@ export const places = [
     "lng": 36.6083,
     "importance": "عروس جبل الزاوية وبستان الشام الفواح بكروم التين والكرز",
     "summary": "مدينة جبلية نضرة في سفح جبل الأربعين وجبل الزاوية اشتهرت بغابات الزيتون وعيون مائها العذبة.",
-    "scholarIds": [
-      "al_arihi_al_idlibi_muhaddith",
-      "al_arihi_al_shami_muallim"
-    ]
+    "scholarIds": []
   },
   {
     "id": "al_rastan",
@@ -7141,9 +7017,7 @@ export const places = [
       "entryId": "y_5129"
     },
     "summary": "حاضرة تاريخية على مجرى نهر العاصي تتوسط الطريق بين حمص وحماة وتضم سداً وجسراً أثرياً عريقاً.",
-    "scholarIds": [
-      "al_rastani_muhaddith_faqih"
-    ]
+    "scholarIds": []
   },
   {
     "id": "khunasira",
@@ -7200,9 +7074,7 @@ export const places = [
     "lng": 37.3714,
     "importance": "قصبة سبخة الجبول وحوض الحبوب الشرقي لحلب",
     "summary": "حاضرة زراعية عريقة جنوب شرق حلب تشرف على سبخة الجبول التاريخية لإنتاج الملح.",
-    "scholarIds": [
-      "al_safiri_muhaddith_faqih"
-    ]
+    "scholarIds": []
   },
   {
     "id": "tadif",
@@ -7260,9 +7132,7 @@ export const places = [
       "entryId": "y_1237"
     },
     "summary": "مدينة تاريخية نشطة شرق حلب، مثلت بوابة التجارة نحو منبج والفرات والجزيرة الفراتية.",
-    "scholarIds": [
-      "al_babi_faqih_adib"
-    ]
+    "scholarIds": []
   },
   {
     "id": "buzaah",
@@ -7292,10 +7162,7 @@ export const places = [
       "entryId": "y_1718"
     },
     "summary": "بلدة تراثية على ضفاف نهر الذهب شرقي حلب، عُرفت بكثرة علمائها وقضاتها وشعرائها في العصر العباسي.",
-    "scholarIds": [
-      "al_buza_i_muqri_muhaddith",
-      "al_buza_i_al_muqri_shami"
-    ]
+    "scholarIds": []
   },
   {
     "id": "al_athareb",
@@ -7330,9 +7197,7 @@ export const places = [
       "entryId": "s_48"
     },
     "summary": "حاضرة وحصن تاريخي غرب حلب شكل نقطة دفاع مركزية إبان الصراع الإسلامي الصليبي في شمال الشام.",
-    "scholarIds": [
-      "al_athiribi_muhaddith_shafii"
-    ]
+    "scholarIds": []
   },
   {
     "id": "tall_afar",
@@ -7401,9 +7266,7 @@ export const places = [
       "entryId": "s_569"
     },
     "summary": "حاضرة تاريخية قديمة على ضفة دجلة شمال غرب الموصل وتعرف اليوم بإسكي موصل، وميناء نهري وسوق حاشد في عهد الحمدانيين والزنكيين.",
-    "scholarIds": [
-      "al_baladi_nahwi_lughawi"
-    ]
+    "scholarIds": []
   },
   {
     "id": "aqrah",
@@ -7432,9 +7295,7 @@ export const places = [
       "entryId": "y_7974"
     },
     "summary": "مدينة جبلية خلابة مبنية على مدرجات صخرية شاهقة شرق دهوك، عدت من أمنع قلاع جبال الهكارية وأنجبت علماء وفقهاء.",
-    "scholarIds": [
-      "al_aqrawi_faqih_shafii"
-    ]
+    "scholarIds": []
   },
   {
     "id": "amadiya",
@@ -7463,9 +7324,7 @@ export const places = [
       "entryId": "y_8042"
     },
     "summary": "قلعة أسطورية تقبع فوق هضبة صخرية بيضاوية مقطوعة الجوانب في أعالي جبال كوردستان بناها القائد البطل عماد الدين زنكي.",
-    "scholarIds": [
-      "al_imadi_mufti_faqih"
-    ]
+    "scholarIds": []
   },
   {
     "id": "zakho",
@@ -7486,9 +7345,7 @@ export const places = [
     "lng": 42.6844,
     "importance": "حاضرة نهر الخابور الشمالي وجسر دلال العباسي التاريخي",
     "summary": "مدينة تاريخية عريقة تقع على جزيرة في نهر الخابور الصغير شمال العراق، اشتُهرت بجسرها العباسي الأثري «جسر دلال».",
-    "scholarIds": [
-      "burhan_al_din_al_zakhawi"
-    ]
+    "scholarIds": []
   },
   {
     "id": "duhok",
@@ -7510,9 +7367,7 @@ export const places = [
     "lng": 42.9886,
     "importance": "قصبة وادي شندوخا وجبال الهكارية الغربية وبساتين الرمان",
     "summary": "قصبة جبلية تاريخية تحتضن بساتين الرمان والكروم عند ملتقى الوديان في شمال العراق.",
-    "scholarIds": [
-      "kamal_al_din_al_dahuki"
-    ]
+    "scholarIds": []
   },
   {
     "id": "daquq",
@@ -7540,9 +7395,7 @@ export const places = [
       "entryId": "y_4669"
     },
     "summary": "مدينة تاريخية عريقة على الطريق بين بغداد وكوردستان وإربل، أنجبت عدداً من العلماء والمحدثين والزهاد.",
-    "scholarIds": [
-      "al_daquqi_zohid_muhaddith"
-    ]
+    "scholarIds": []
   },
   {
     "id": "shahraban",
@@ -7570,9 +7423,7 @@ export const places = [
       "entryId": "y_6858"
     },
     "summary": "مدينة غناء على طريق القوافل التاريخي بين بغداد وبلاد فارس تشتهر بكروم الرمان وبساتين النخيل.",
-    "scholarIds": [
-      "al_shahrabani_muhaddith"
-    ]
+    "scholarIds": []
   },
   {
     "id": "jalula",
@@ -7599,9 +7450,7 @@ export const places = [
       "entryId": "y_3065"
     },
     "summary": "ميدان المعركة التاريخية الحاسمة التي فتحت بلاد الجبال ومهدت لسقوط الإمبراطورية الساسانية في عهد عمر بن الخطاب.",
-    "scholarIds": [
-      "al_jaluli_muqri_muhaddith"
-    ]
+    "scholarIds": []
   },
   {
     "id": "khanaqin",
@@ -7634,9 +7483,7 @@ export const places = [
       "entryId": "s_1302"
     },
     "summary": "حاضرة تاريخية وبوابة جغرافية استراتيجية على نهر الوند تصل سهول العراق بجبال زاغروس وإيران.",
-    "scholarIds": [
-      "al_khanaqini_adib_muhaddith"
-    ]
+    "scholarIds": []
   },
   {
     "id": "qastal_sham",
@@ -7670,9 +7517,7 @@ export const places = [
       "entryId": "s_3242"
     },
     "summary": "محطة وقصر أثري أموي مشهور على تخوم بادية الشام استجم فيه الخلفاء الأمويون.",
-    "scholarIds": [
-      "al_qastali_muhaddith_sham"
-    ]
+    "scholarIds": []
   },
   {
     "id": "qalat_al_madiq",
@@ -7700,9 +7545,7 @@ export const places = [
       "entryId": "y_822"
     },
     "summary": "حصن أثري بارز يشرف على بوابة سهل الغاب ونهر العاصي، شكل معلماً عسكرياً محورياً في الفتوح الإسلامية.",
-    "scholarIds": [
-      "al_madiqi_murabit_faqih"
-    ]
+    "scholarIds": []
   },
   {
     "id": "talkalakh",
@@ -7723,9 +7566,7 @@ export const places = [
     "lng": 36.2575,
     "importance": "بوابة فجوة حمص التاريخية الرابطة بين الداخل والساحل",
     "summary": "حاضرة تاريخية استراتيجية عند ممر فجوة حمص الطبيعية الواصلة بين البحر الأبيض المتوسط وحوض العاصي والداخل السوري.",
-    "scholarIds": [
-      "al_talkalakhi_muhaddith"
-    ]
+    "scholarIds": []
   },
   {
     "id": "kaskar",
@@ -7758,9 +7599,7 @@ export const places = [
       "entryId": "s_3441"
     },
     "summary": "إحدى أقدم كور سواد العراق على ضفة دجلة تقابل واسط، اشتُهرت بأراضيها الزراعية النضرة وتخريج عدد كبير من المحدثين والقراء.",
-    "scholarIds": [
-      "al_kaskari_muhaddith_tabii"
-    ]
+    "scholarIds": []
   },
   {
     "id": "al_numaniyya",
@@ -8012,8 +7851,7 @@ export const places = [
     },
     "summary": "قصبة كورة تاريخية غناء بين إقليمي فارس وخوزستان، تميزت بقناطرها الحجرية ونخيلها وصناعة الصابون والفقهاء الأرجانيين.",
     "scholarIds": [
-      "al_arrajani_qadi_shair",
-      "scholar_arrajan"
+      "al_arrajani_qadi_shair"
     ]
   },
   {
@@ -8158,9 +7996,7 @@ export const places = [
       "entryId": "s_3213"
     },
     "summary": "قصبة تاريخية في جبال زاغروس على الدرب السلطاني بين بغداد والري، اشتُهرت بنقوشها الصخرية العجيبة وأئمتها وزهادها.",
-    "scholarIds": [
-      "al_qirmisini_zohid_sufi"
-    ]
+    "scholarIds": []
   },
   {
     "id": "hulwan_iraq",
@@ -8301,9 +8137,7 @@ export const places = [
       "entryId": "s_465"
     },
     "summary": "حاضرة تاريخية وادعة في جبال زاغروس الوسطى تشتهر بمياهها العذبة وعمارتها التراثية وجامعها السلجوقي القديم.",
-    "scholarIds": [
-      "al_burujirdi_faqih_shafii"
-    ]
+    "scholarIds": []
   },
   {
     "id": "zanjan",
@@ -8516,9 +8350,7 @@ export const places = [
       "entryId": "s_2000"
     },
     "summary": "العاصمة التاريخية لإقليم طبرستان ومازندران بين جبال ألبرز وبحر الخزر، اشتهرت ببساتين النارنج والحمضيات وعلمائها السارويين.",
-    "scholarIds": [
-      "al_sari_faqih_tabaristan"
-    ]
+    "scholarIds": []
   },
   {
     "id": "asadabad",
@@ -8621,9 +8453,7 @@ export const places = [
       "entryId": "s_311"
     },
     "summary": "محطة رئيسية على طريق القوافل التاريخي بين دار الخلافة بغداد وبلاد المشرق، تقع على نهر النهروان وتفيض بالبساتين والنخيل.",
-    "scholarIds": [
-      "al_bajasrawi_muhaddith"
-    ]
+    "scholarIds": []
   },
   {
     "id": "baratha",
@@ -8657,9 +8487,7 @@ export const places = [
       "entryId": "s_414"
     },
     "summary": "موضع تاريخي ومسجد جامع عريق في جانب الكرخ من بغداد صلى فيه الإمام علي بن أبي طالب وخرّج عدداً من المحدثين والزهاد.",
-    "scholarIds": [
-      "al_barathi_zohid_muhaddith"
-    ]
+    "scholarIds": []
   },
   {
     "id": "askar_mukram",
@@ -8822,9 +8650,7 @@ export const places = [
       "entryId": "s_2660"
     },
     "summary": "أول رباط ثغري إسلامي على رأس الخليج العربي عند مصب شط العرب، رابط فيه الأئمة والزهاد لحماية ثغور البصرة البحرية.",
-    "scholarIds": [
-      "al_abbadani_zahid_muhaddith"
-    ]
+    "scholarIds": []
   },
   {
     "id": "bam_citadel",
@@ -8852,9 +8678,7 @@ export const places = [
       "entryId": "y_2020"
     },
     "summary": "حاضرة تاريخية تضم أضخم قلعة من الطوب اللبن في تاريخ الإنسانية (أرج بم)، وكانت مركزاً عالمياً لصناعة النسيج والتجارة على طريق الحرير نحو الهند.",
-    "scholarIds": [
-      "al_bammi_muhaddith_zohid"
-    ]
+    "scholarIds": []
   },
   {
     "id": "jiraft",
@@ -8887,9 +8711,7 @@ export const places = [
       "entryId": "s_1031"
     },
     "summary": "واحة خصبة استثنائية في إقليم كرمان تجتمع فيها نخلات المناطق الحارة وثلوج الجبال الشاهقة، شكلت نقطة عبور حيوية إلى مضيق هرمز والهند.",
-    "scholarIds": [
-      "al_jirafti_faqih_adib"
-    ]
+    "scholarIds": []
   },
   {
     "id": "sirajan",
@@ -8923,9 +8745,7 @@ export const places = [
       "entryId": "s_2236"
     },
     "summary": "القاعدة الإدارية والعسكرية الأولى لإقليم كرمان في صدر الإسلام، تحكمت بطرق القوافل بين شيراز وكرمان ويزد.",
-    "scholarIds": [
-      "al_sirajani_faqih_shafii"
-    ]
+    "scholarIds": []
   },
   {
     "id": "firuzabad_fars",
@@ -9174,9 +8994,7 @@ export const places = [
       "entryId": "s_1623"
     },
     "summary": "مدينة تاريخية رابضة عند سفح جبل دماوند البركاني الشاهق، شكلت حصناً طبيعياً بين الري وطبرستان ومحطة استراحة ومحدثين.",
-    "scholarIds": [
-      "al_damawandi_muhaddith_falaki"
-    ]
+    "scholarIds": []
   },
   {
     "id": "ruyan",
@@ -9239,9 +9057,7 @@ export const places = [
       "entryId": "y_9829"
     },
     "summary": "حصن وقصبة جبلية منيعة في سهول كلاردشت الخضراء، شهدت انطلاق دولة الأئمة الزيديين في طبرستان وحروب الثغور مع الديلم.",
-    "scholarIds": [
-      "al_kalari_muhaddith_faqih"
-    ]
+    "scholarIds": []
   },
   {
     "id": "mamtir_babol",
@@ -9277,9 +9093,7 @@ export const places = [
       "entryId": "s_3610"
     },
     "summary": "حاضرة طبرية هامة في السهل الممتد نحو بحر قزوين، عرفت لاحقاً ببارفروش وبابل، وخرج منها محدثون وفقهاء.",
-    "scholarIds": [
-      "al_mamtiri_muhaddith_adib"
-    ]
+    "scholarIds": []
   },
   {
     "id": "fasa_fars",
@@ -9350,9 +9164,7 @@ export const places = [
       "entryId": "s_1533"
     },
     "summary": "قصبة إحدى كور فارس الخمس التاريخية تميزت بتخطيطها الدائري المحكم وبمنجم المومياء الدوائي النادر الذي كان يحرسه العسكر بأمر الملوك.",
-    "scholarIds": [
-      "al_darabjirdi_muhaddith_faqih"
-    ]
+    "scholarIds": []
   },
   {
     "id": "jannaba",
@@ -9388,9 +9200,7 @@ export const places = [
       "entryId": "s_942"
     },
     "summary": "ميناء تاريخي هام على الساحل الشرقي للخليج العربي اشتهر بالمنسوجات الدقيقة، وانطلق منها آل الجنابي مؤسسو دولة القرامطة بالبحرين.",
-    "scholarIds": [
-      "al_jannabi_muhaddith_adib"
-    ]
+    "scholarIds": []
   },
   {
     "id": "qays_island",
@@ -9459,10 +9269,7 @@ export const places = [
       "entryId": "y_12084"
     },
     "summary": "المدينة البرية الأصلية لمملكة هرمز على نهر ميناب قبل انتقال حاضرتها إلى جزيرة جرون في مضيق هرمز في القرن الثامن الهجري.",
-    "scholarIds": [
-      "al_hurmuzi_al_qadim_muhaddith",
-      "qutb_al_din_al_hurmuzi"
-    ]
+    "scholarIds": []
   },
   {
     "id": "nain_jibal",
@@ -9489,9 +9296,7 @@ export const places = [
       "entryId": "y_11362"
     },
     "summary": "واحة تاريخية متميزة بقنوات القنوات الجوفية وتضم جامع نائين الأثري من أقدم مساجد إيران الزاخر بالزخارف الجصية العباسية.",
-    "scholarIds": [
-      "al_naini_faqih_adib"
-    ]
+    "scholarIds": []
   },
   {
     "id": "natanz",
@@ -9670,9 +9475,7 @@ export const places = [
       "entryId": "s_1597"
     },
     "summary": "محطة سلطانية كبرى على درب خراسان الشهير شرقي دجلة، اقترنت بقصور الساسانيين واستراحة الجيوش العباسية ومحدثيها الأعلام.",
-    "scholarIds": [
-      "al_daskari_muhaddith_iraq"
-    ]
+    "scholarIds": []
   },
   {
     "id": "jisr_al_nahrawan",
@@ -9779,8 +9582,7 @@ export const places = [
     },
     "summary": "مدينة تاريخية عند ملتقى قنوات الفرات بدار الخلافة، مهد الإمام جمال الدين الصرصري الملقب بـ «حسان السنة» لمدائحه النبوية السائرة.",
     "scholarIds": [
-      "al_sarsari_shair_al_sunnah",
-      "scholar_sarsar"
+      "al_sarsari_shair_al_sunnah"
     ]
   },
   {
@@ -9809,9 +9611,7 @@ export const places = [
       "entryId": "y_6248"
     },
     "summary": "حاضرة مائية عريقة على أحد أقدم فروع الفرات في أرض بابل، اشتهرت بجسرها التاريخي وقراها ومحدثيها.",
-    "scholarIds": [
-      "al_suri_muhaddith_iraq"
-    ]
+    "scholarIds": []
   },
   {
     "id": "radhan_iraq",
@@ -9846,9 +9646,7 @@ export const places = [
       "entryId": "s_1711"
     },
     "summary": "إحدى أشهر كور السواد الملتفة حول دار السلام بغداد، ملأت أسواق العاصمة بالثمار والخيرات وتخرج منها فقهاء ورواة.",
-    "scholarIds": [
-      "al_radhani_katib_muhaddith"
-    ]
+    "scholarIds": []
   },
   {
     "id": "nisa_khorasan",
@@ -9991,9 +9789,7 @@ export const places = [
       "entryId": "s_615"
     },
     "summary": "قصبة زاهرة على نهر هاري رود، انحدرت منها سلالة الطاهريين الذين قادوا المشرق الإسلامي في صدر الدولة العباسية، وموطن المحدثين البوشنجيين.",
-    "scholarIds": [
-      "al_bushanji_muhaddith_adib"
-    ]
+    "scholarIds": []
   },
   {
     "id": "badghis",
@@ -10099,9 +9895,7 @@ export const places = [
       "entryId": "s_2552"
     },
     "summary": "حاضرة طخارستان الكبرى في وادي نهر خان آباد، شكلت مركزاً دفاعياً وثقافياً في شمال شرق أفغانستان وحصناً ضد الغزوات الجبلية.",
-    "scholarIds": [
-      "al_talaqani_faqih_adib"
-    ]
+    "scholarIds": []
   },
   {
     "id": "faryab_khorasan",
@@ -10166,9 +9960,7 @@ export const places = [
       "entryId": "y_6493"
     },
     "summary": "قصبة ولاية جوزجان التاريخية التي كُشف في تلالها (طلا تبه) عن أثمن كنوز الذهب البخترية، ومحطة قوافل رئيسية على درب الحرير.",
-    "scholarIds": [
-      "al_shaburqani_muhaddith_hafiz"
-    ]
+    "scholarIds": []
   },
   {
     "id": "khatlan",
@@ -10313,9 +10105,7 @@ export const places = [
       "entryId": "s_172"
     },
     "summary": "حاضرة صغدية مزدهرة في حوض نهر زرافشان شمال سمرقند، عُرفت بجمال طبيعتها وبساتينها وأعلامها المحدثين.",
-    "scholarIds": [
-      "al_ishtikhani_hafiz_muhaddith"
-    ]
+    "scholarIds": []
   },
   {
     "id": "karminiya",
@@ -10353,10 +10143,7 @@ export const places = [
       "entryId": "s_3430"
     },
     "summary": "محطة رئيسية ومرفأ نهري وقصبة في منتصف الطريق الإمبراطوري بين بخارى وسمرقند، اشتهرت بآثارها الصغدية والإسلامية وعلمائها.",
-    "scholarIds": [
-      "al_karmini_muhaddith_faqih",
-      "al_karminaji_zohid_sufi"
-    ]
+    "scholarIds": []
   },
   {
     "id": "tawawis",
@@ -10389,9 +10176,7 @@ export const places = [
       "entryId": "s_2604"
     },
     "summary": "مدينة تاريخية عريقة في واحة الصغد عُرفت بموسم سوقها التجاري الخريفي الضخم وتخريج المحدثين.",
-    "scholarIds": [
-      "al_tawawisi_faqih_adib"
-    ]
+    "scholarIds": []
   },
   {
     "id": "paykend",
@@ -10428,8 +10213,7 @@ export const places = [
     },
     "summary": "«بومبي آسيا الوسطى» ومدينة التجار الصغديين، امتلكت مئات الأبراج الدفاعية وأهدت الإمام البخاري أستاذه وشيخه الأكبر محمد بن سلام البيكندي.",
     "scholarIds": [
-      "al_bikandi_shaikh_al_bukhari",
-      "scholar_baykand"
+      "al_bikandi_shaikh_al_bukhari"
     ]
   },
   {
@@ -10467,8 +10251,7 @@ export const places = [
     },
     "summary": "مركز روحي وثقافي شهير في واحة بخارى، مهد الطريقة النقشبندية (الخواجكان) عبر الشيخ عبد الخالق الغجدواني، وموقع معركة غجدوان التاريخية.",
     "scholarIds": [
-      "abd_al_khaliq_al_ghujduwani",
-      "scholar_ghidjduwan"
+      "abd_al_khaliq_al_ghujduwani"
     ]
   },
   {
@@ -10541,9 +10324,7 @@ export const places = [
       "entryId": "s_5251"
     },
     "summary": "قلعة «الألف جواد» البوابة الدفاعية الجنوبية لإقليم خوارزم، صمدت لقرون كحصن منيع على ضفة نهر جيحون واحتفظت بأسوارها الطينية القديمة.",
-    "scholarIds": [
-      "al_hazaraspani_muhaddith_faqih"
-    ]
+    "scholarIds": []
   },
   {
     "id": "khiva_oasis",
@@ -10646,9 +10427,7 @@ export const places = [
       "entryId": "s_24"
     },
     "summary": "المعبر والميناء النهري الاستراتيجي الذي ربط عواصم خراسان ببلاد ما وراء النهر عبر العصور على ضفة نهر جيحون العظيم.",
-    "scholarIds": [
-      "al_amuli_al_shatti_muhaddith"
-    ]
+    "scholarIds": []
   },
   {
     "id": "zuzan",
@@ -10847,9 +10626,7 @@ export const places = [
     "lng": 49.5831,
     "importance": "قاعدة بلاد الجيلان وحاضرة الحرير والمزارع المطيرة على شاطئ بحر الخزر",
     "summary": "قصبة إقليم جيلان الكبرى في الغابات المطرية الرطبة جنوب بحر قزوين، اشتهرت بصناعة الحرير وتجارة الساحل.",
-    "scholarIds": [
-      "al_rashti_muhaddith_faqih"
-    ]
+    "scholarIds": []
   },
   {
     "id": "lahijan",
@@ -11049,9 +10826,7 @@ export const places = [
       "entryId": "s_73"
     },
     "summary": "العاصمة الأولى الكبرى لإقليم فرغانة على ضفة نهر سير داريا (سيحون)، شكلت مركز السيادة والسلاح وتخريج أئمة الأصول.",
-    "scholarIds": [
-      "asir_al_din_al_akhsikathi"
-    ]
+    "scholarIds": []
   },
   {
     "id": "isbijab",
@@ -11161,9 +10936,7 @@ export const places = [
       "entryId": "s_2573"
     },
     "summary": "أعرق محطات الفتوحات الإسلامية في آسيا الوسطى، شهدت معركة طلاس الكبرى التي غيرت تاريخ الإنسانية بانتزاع تقنية صناعة الورق من الصين ونشرها في العالم الإسلامي.",
-    "scholarIds": [
-      "al_tarazi_muhaddith_faqih"
-    ]
+    "scholarIds": []
   },
   {
     "id": "yangi_kent",
@@ -11185,9 +10958,7 @@ export const places = [
     "lng": 62.1,
     "importance": "عاصمة دولة يابغو الأوغوز القديمة وقصبة مصب نهر سيحون في بحيرة خوارزم (بحر آرال)",
     "summary": "العاصمة الأسطورية لقبائل الأوغوز التركية ومنبت السلاجقة الأول عند ملتقى نهر سير داريا ببحر آرال.",
-    "scholarIds": [
-      "al_yangi_kanti_muhaddith"
-    ]
+    "scholarIds": []
   },
   {
     "id": "ghor_firozkoh",
@@ -11289,9 +11060,7 @@ export const places = [
       "entryId": "y_9413"
     },
     "summary": "المحطة الاستراتيجية الكبرى التي سميت «بوابة الهند» ومفتاح التجارة بين هضبة إيران وشبه القارة الهندية عبر التاريخ.",
-    "scholarIds": [
-      "al_qandahari_muhaddith_faqih"
-    ]
+    "scholarIds": []
   },
   {
     "id": "zaranj_sistan",
@@ -11361,9 +11130,7 @@ export const places = [
       "entryId": "s_587"
     },
     "summary": "الوادي الجبلي الشهير الذي موّل الخزائن العباسية والسامانية بآلاف الأطنان من الفضة المعدنية، وشكل حصناً عصياً على الفاتحين عبر التاريخ.",
-    "scholarIds": [
-      "al_panjshiri_muhaddith_zohid"
-    ]
+    "scholarIds": []
   },
   {
     "id": "qunduz_tokharistan",
@@ -11385,9 +11152,7 @@ export const places = [
     "lng": 68.857,
     "importance": "قصبة حوض طخارستان السفلي وملتقى أنهار جيحون وبلاد البساتين",
     "summary": "قصبة طخارستان المركزية في السهول الخصيبة جنوب نهر آمو داريا، تميزت بحصونها الأثرية وأراضيها الزراعية النضرة.",
-    "scholarIds": [
-      "al_qunduzi_faqih_faradi"
-    ]
+    "scholarIds": []
   },
   {
     "id": "badakhshan",
@@ -11451,9 +11216,7 @@ export const places = [
       "entryId": "y_11833"
     },
     "summary": "الممر الجغرافي المعجز بين سلاسل هيمالايا وبامير وهندوكوش، شكّل الرابط التجاري بين ثغور الإسلام والصين والتبت.",
-    "scholarIds": [
-      "al_wakhani_muhaddith_sayyah"
-    ]
+    "scholarIds": []
   },
   {
     "id": "jand_syrdarya",
@@ -11487,9 +11250,7 @@ export const places = [
       "entryId": "s_954"
     },
     "summary": "المدينة التاريخية التي دخل فيها السلاجقة في الإسلام، وشكلت لقرون كبرى حواضر نهر سير داريا في كازاخستان.",
-    "scholarIds": [
-      "al_jandi_muhaddith_usuli"
-    ]
+    "scholarIds": []
   },
   {
     "id": "signaq",
@@ -11573,9 +11334,7 @@ export const places = [
       "entryId": "s_2399"
     },
     "summary": "حاضرة وادي حصار الاستراتيجية في طاجيكستان، تميزت بقلعتها الحجرية الهائلة وأبراجها المزدوجة التي صمدت لعشرات القرون ومدرستها الإسلامية التراثية.",
-    "scholarIds": [
-      "al_shumani_faqih_adib"
-    ]
+    "scholarIds": []
   },
   {
     "id": "dehestan_jurjan",
@@ -11609,9 +11368,7 @@ export const places = [
       "entryId": "s_1648"
     },
     "summary": "الرباط التاريخي العظيم لثغور الخزر في صحراء ميسريان، لا تزال مآذنه السلجوقية الشاهقة وجدران مسجده الجامع قائمة وسط الرمال.",
-    "scholarIds": [
-      "al_dihistani_muhaddith_thiqah"
-    ]
+    "scholarIds": []
   },
   {
     "id": "juwayn",
@@ -11707,9 +11464,7 @@ export const places = [
       "entryId": "y_9546"
     },
     "summary": "العاصمة الملكية الأولى لخوارزم، مهد الإمام أبي الريحان البيروني رائد علم الفلك والهندسة وحوار الحضارات، سميت بلدتها الحديثة باسمه (بيروني).",
-    "scholarIds": [
-      "scholar_kath_khwarizm"
-    ]
+    "scholarIds": []
   },
   {
     "id": "farabr",
@@ -11778,9 +11533,7 @@ export const places = [
       "entryId": "s_3148"
     },
     "summary": "عاصمة إقليم قهستان الجبلي في جنوب خراسان، اشتهرت بأجود زراعات الزعفران وجامعها السلجوقي ذي الإيوان الشاهق وأعلامها المحدثين.",
-    "scholarIds": [
-      "al_qaini_riyadi_falaki"
-    ]
+    "scholarIds": []
   },
   {
     "id": "tun_quhistan",
@@ -11815,9 +11568,7 @@ export const places = [
       "entryId": "s_760"
     },
     "summary": "مدينة تاريخية عريقة في قلب قهستان تميزت بجامعها السلجوقي ومدارسها الدينية وتراثها المعماري المتقن وسط واحات الصحراء.",
-    "scholarIds": [
-      "al_tuni_faqih_adib"
-    ]
+    "scholarIds": []
   },
   {
     "id": "tabas_gilaki",
@@ -11852,9 +11603,7 @@ export const places = [
       "entryId": "s_2566"
     },
     "summary": "واحة النخيل والعيون العذبة التي تشكل البوابة الكبرى عبر الصحراء بين العراق وخراسان، تميزت ببساتينها التاريخية وبأعلامها.",
-    "scholarIds": [
-      "al_tabasi_muhaddith_zohid"
-    ]
+    "scholarIds": []
   },
   {
     "id": "birjand",
@@ -11955,9 +11704,7 @@ export const places = [
       "entryId": "s_2162"
     },
     "summary": "حاضرة طخارية أثرية مشهورة بمجمعها المعماري المنحوت في الصخر الجيري الشامخ (تخت رستم) على طريق جبال هندوكوش.",
-    "scholarIds": [
-      "al_samangani_muhaddith_faqih"
-    ]
+    "scholarIds": []
   },
   {
     "id": "baghlan",
@@ -11992,9 +11739,7 @@ export const places = [
       "entryId": "s_546"
     },
     "summary": "حاضرة زراعية وتاريخية كبرى في طخارستان الوسطى على نهر قندوز، اشتهرت بآثار سرخ كتل البخترية وعلمائها البغلانيين.",
-    "scholarIds": [
-      "al_baghlani_muhaddith_thiqah"
-    ]
+    "scholarIds": []
   },
   {
     "id": "sangan_khorasan",
@@ -12016,9 +11761,7 @@ export const places = [
     "lng": 60.25,
     "importance": "حاضرة مناجم الحديد العظمى في خراسان ومسقط رأس الحافظ أبي علي السنجاني والإمام رضي الدين السنجاني",
     "summary": "حاضرة تاريخية بخراسان اشتهرت بمناجم الحديد التي صنعت منها الأسلحة والسيوف الخراسانية، وبأئمتها ومحدثيها السنجانيين.",
-    "scholarIds": [
-      "al_sangani_muhaddith_faqih"
-    ]
+    "scholarIds": []
   },
   {
     "id": "shashtamad_bayhaq",
@@ -12071,9 +11814,7 @@ export const places = [
       "entryId": "y_6899"
     },
     "summary": "أعظم المواقع الروحية القديمة في هضبة الجبال الشمالية، المسجل في التراث العالمي (تخت سليمان) ببحيرته البركانية وقلاعه الحجرية الساسانية والإيلخانية.",
-    "scholarIds": [
-      "al_shizi_jughrafi_muhaddith"
-    ]
+    "scholarIds": []
   },
   {
     "id": "mianeh_azerbaijan",
@@ -12144,9 +11885,7 @@ export const places = [
       "entryId": "s_5148"
     },
     "summary": "الوادي النهري الأسطوري المتدفق من ثلوج بامير، ارتبط بطفولة جلال الدين الرومي ووالده بهاء الدين ولد قبل رحلتهم غرباً، وتخرج منه أئمة وزهاد وخشيين.",
-    "scholarIds": [
-      "scholar_khuttalan_hissar"
-    ]
+    "scholarIds": []
   },
   {
     "id": "kuran_badakhshan",
@@ -12168,9 +11907,7 @@ export const places = [
     "lng": 70.75,
     "importance": "أقدم وأعظم منجم لحجر اللازورد الأزرق في تاريخ البشرية منذ 6000 عام ومعدن حلي الملوك والقصور الإسلامية",
     "summary": "المصدر الوحيد عالمياً لأندر وأجود خام اللازورد الأزرق الملكي في أعالي جبال هندوكوش، زود الحضارات القديمة والإسلامية بخامات التذهيب والزخرفة.",
-    "scholarIds": [
-      "al_kurani_badakhshan_muhaddith"
-    ]
+    "scholarIds": []
   },
   {
     "id": "tinnis",
@@ -12204,9 +11941,7 @@ export const places = [
       "entryId": "s_744"
     },
     "summary": "المدينة الجزيرية الأسطورية في بحيرة المنزلة، عاصمة المنسوجات الفاخرة والطراز المذهب ودار حياكة كسوة الكعبة المشرفة لقرون.",
-    "scholarIds": [
-      "al_tinnisi_muhaddith_shafii"
-    ]
+    "scholarIds": []
   },
   {
     "id": "al_farama",
@@ -12241,9 +11976,7 @@ export const places = [
       "entryId": "s_3030"
     },
     "summary": "المعبر التاريخي الحاسم بين آسيا وإفريقيا، شهدت أول معارك الفتح الإسلامي لمصر وأوت جثمان الحكيم جالينوس.",
-    "scholarIds": [
-      "al_farami_muhaddith_masri"
-    ]
+    "scholarIds": []
   },
   {
     "id": "sakha_egypt",
@@ -12315,9 +12048,7 @@ export const places = [
       "entryId": "s_635"
     },
     "summary": "تُلقب بـ «بقيع مصر» لقداسة ثراها الذي ضم جثامين العشرات من شهداء الصحابة الكرام والبدريين إبان فتح صعيد مصر.",
-    "scholarIds": [
-      "al_bahnasawi_faqih_masri"
-    ]
+    "scholarIds": []
   },
   {
     "id": "akhmim",
@@ -12415,9 +12146,7 @@ export const places = [
       "entryId": "s_182"
     },
     "summary": "قصبة تاريخية شهيرة في صعيد مصر الأدنى، حوت آثاراً رخامية ضخمة واشتهرت بصناعاتها الزراعية والنسيجية وعلمائها.",
-    "scholarIds": [
-      "al_ashmunayni_hafiz_masri"
-    ]
+    "scholarIds": []
   },
   {
     "id": "bilbays",
@@ -12444,9 +12173,7 @@ export const places = [
       "entryId": "y_1955"
     },
     "summary": "البوابة الشرقية للدلتا المصرية ومحطة ركب الحج الشامي والمصري، شهدت الصمود الرومي قبل فتح الفسطاط وأنجبت فقهاء وقضاة.",
-    "scholarIds": [
-      "al_bilbaysi_muhaddith_masri"
-    ]
+    "scholarIds": []
   },
   {
     "id": "aydhab",
@@ -12473,9 +12200,7 @@ export const places = [
       "entryId": "y_8173"
     },
     "summary": "الميناء التاريخي الأعظم على البحر الأحمر الذي استقبل تجارة الشرق الأقصى وودّع قوافل الحجيج المغاربة والمصريين المتوجهين إلى الحرمين الشريفين.",
-    "scholarIds": [
-      "al_aydhabi_rawi_al_bahr"
-    ]
+    "scholarIds": []
   },
   {
     "id": "taha_al_amida",
@@ -12581,9 +12306,7 @@ export const places = [
       "entryId": "s_3110"
     },
     "summary": "متحف مفتوح للعمارة الإسلامية على فرع رشيد، تضم عشرات المساجد الأثرية والقباب والرباطات التاريخية وكانت ملتقى التجارة النهرية والبحرية.",
-    "scholarIds": [
-      "al_fuwwi_faqih_nahwi"
-    ]
+    "scholarIds": []
   },
   {
     "id": "rashid_rosetta",
@@ -12618,9 +12341,7 @@ export const places = [
       "entryId": "s_1787"
     },
     "summary": "الحاضرة الساحلية العريقة التي التقى عندها النيل بالبحر الأبيض المتوسط، تميزت بمنازلها المملوكية والعثمانية ذات الطراز المعماري الفريد وقلعتها الحربية الشهيرة.",
-    "scholarIds": [
-      "al_rashidi_hafiz_masri"
-    ]
+    "scholarIds": []
   },
   {
     "id": "sousse",
@@ -12782,9 +12503,7 @@ export const places = [
       "entryId": "y_9337"
     },
     "summary": "أول موقع جزائري أُدرج على قائمة التراث العالمي، عاصمة الحماديين في جبال الحضنة التي عكست إبداع العمارة الإسلامية الصنهاجية بقصورها ومآذنها الباقية.",
-    "scholarIds": [
-      "al_hammadi_muhaddith_katib"
-    ]
+    "scholarIds": []
   },
   {
     "id": "achir",
@@ -12811,9 +12530,7 @@ export const places = [
       "entryId": "y_708"
     },
     "summary": "مهد السلالة الزيرية وحاضرة زيري بن مناد الصنهاجي في قمم جبال التيطري، التي حكم أبناؤها إفريقية والقيروان وأسسوا غرناطة في الأندلس.",
-    "scholarIds": [
-      "al_ashiri_adib_faqih"
-    ]
+    "scholarIds": []
   },
   {
     "id": "asilah",
@@ -12865,9 +12582,7 @@ export const places = [
     "lng": -4.0167,
     "importance": "مفتاح المغرب وقفل فاس الاستراتيجي ومسجدها الأعظم الموحدي وثرياه النحاسية الأضخم في العالم الإسلامي",
     "summary": "المعبر الجغرافي الاستراتيجي الذي يتحكم في مسالك المغرب الفاصل بين جبال الريف والأطلس، تحتضن جامع تازة الأعظم وثرياه الموحدية التاريخية الفريدة.",
-    "scholarIds": [
-      "al_tazi_faqih_adib"
-    ]
+    "scholarIds": []
   },
   {
     "id": "aghmat",
@@ -12901,9 +12616,7 @@ export const places = [
       "entryId": "s_214"
     },
     "summary": "عاصمة الجنوب المغربي القديمة قبل مراكش، اشتهرت بنظامها المائي الصقلي وتحتضن ضريح المعتمد بن عباد سلطان إشبيلية الذي تفيض مرثياته شجناً في منفاه.",
-    "scholarIds": [
-      "al_aghmati_muhaddith_zohid"
-    ]
+    "scholarIds": []
   },
   {
     "id": "taroudant",
@@ -12955,9 +12668,7 @@ export const places = [
       "entryId": "y_609"
     },
     "summary": "المرسى الأطلسي العريق لقوافل مراكش والسوس، اشتهر بقلعة البحر البرتغالية ومسجده الأعظم الموحدي وصناعة الفخار والخزف التراثي.",
-    "scholarIds": [
-      "al_asafi_faqih_adib"
-    ]
+    "scholarIds": []
   },
   {
     "id": "ksar_el_kebir",
@@ -12986,9 +12697,7 @@ export const places = [
       "entryId": "y_9186"
     },
     "summary": "المدينة التاريخية على وادي اللوكوس التي شهدت معركة وادي المخازن الخالدة (الملوك الثلاثة)، التي غيرت خريطة القوى العالمية بانتصار المسلمين وسقوط الإمبراطورية البرتغالية.",
-    "scholarIds": [
-      "al_qasri_muhaddith_zohid"
-    ]
+    "scholarIds": []
   },
   {
     "id": "nakur",
@@ -13111,9 +12820,7 @@ export const places = [
       "entryId": "s_859"
     },
     "summary": "جزيرة التراث العالمي في خليج قابس، تميزت بنظامها المعماري الدفاعي الفريد ومساجدها المحصنة البيضاء المنتشرة بين واحات الزيتون والنخيل.",
-    "scholarIds": [
-      "al_djarbi_faqih_abadi"
-    ]
+    "scholarIds": []
   },
   {
     "id": "m_zab",
@@ -13137,9 +12844,7 @@ export const places = [
     "lng": 3.6667,
     "importance": "القصور الخمسة المعمارية الفريدة في قائمة التراث العالمي لليونسكو ونظام إدارتها المائي والاجتماعي المتقن ومكتباتها التراثية الزاخرة",
     "summary": "تحفة التخطيط العمراني الإسلامي في الصحراء الكبرى (مدن الوادي الخمس)، تميزت بهندسة معمارية وظيفية ألهمت كبار معماريي العالم ومكتبات مخطوطات أصيلة.",
-    "scholarIds": [
-      "al_mizabi_faqih_allamah"
-    ]
+    "scholarIds": []
   },
   {
     "id": "ouargla",
@@ -13232,9 +12937,7 @@ export const places = [
       "entryId": "y_64"
     },
     "summary": "حاضرة أندلسية عريقة في مقاطعة جيان، حوت أسواراً وأبراجاً عربية وتراثاً معمارياً مدجناً مسجلاً في التراث العالمي.",
-    "scholarIds": [
-      "al_ubadi_muhaddith_faqih"
-    ]
+    "scholarIds": []
   },
   {
     "id": "baeza",
@@ -13290,9 +12993,7 @@ export const places = [
       "entryId": "y_9050"
     },
     "summary": "الحصن الأسطوري المنيع المشرف على سهل إشبيلية الخصيب، احتفظت ببواباتها الإسلامية العظيمة (باب إشبيلية وباب قرطبة) وأمجاد ملوك الطوائف.",
-    "scholarIds": [
-      "ibn_said_al_qarmuni"
-    ]
+    "scholarIds": []
   },
   {
     "id": "ronda",
@@ -13349,9 +13050,7 @@ export const places = [
       "entryId": "y_2158"
     },
     "summary": "حاضرة تاريخية منيعة في سهول قرطبة الجنوبية، اشتهرت بزراعة أشجار الزيتون الرومانية والإسلامية وبقلعتها العتيدة.",
-    "scholarIds": [
-      "al_bayyani_faqih_adib"
-    ]
+    "scholarIds": []
   },
   {
     "id": "niebla",
@@ -13466,9 +13165,7 @@ export const places = [
       "entryId": "y_9346"
     },
     "summary": "الثغر الشمالي الأقصى للمسلمين في حوض نهر مونديغو بالبرتغال، حفل بتاريخ الفتوحات المرابطية والعامرية وتخريج المحدثين.",
-    "scholarIds": [
-      "al_qalamri_muqri_muhaddith"
-    ]
+    "scholarIds": []
   },
   {
     "id": "trujillo_andalus",
@@ -13496,9 +13193,7 @@ export const places = [
       "entryId": "y_2343"
     },
     "summary": "القلعة الحجرية الشامخة في سهوب إكستريمادورا، تميزت بحصنها العربي وأبراجها المنيفة التي تصدرت خطوط الدفاع الأندلسية.",
-    "scholarIds": [
-      "al_tarjali_faqih_adib"
-    ]
+    "scholarIds": []
   },
   {
     "id": "merida_andalus",
@@ -13525,9 +13220,7 @@ export const places = [
       "entryId": "y_10230"
     },
     "summary": "القاعدة الأثرية الكبرى على نهر وادي يانة (غواديانا)، أبهرت الفاتح موسى بن نصير بعمارتها وقناطرها الرخامية وأنجبت علماء ومحدثين.",
-    "scholarIds": [
-      "al_maridi_muhaddith_andalusi"
-    ]
+    "scholarIds": []
   },
   {
     "id": "tarragona",
@@ -13555,9 +13248,7 @@ export const places = [
       "entryId": "y_7407"
     },
     "summary": "الثغر الأندلسي الساحلي العتيد على البحر الأبيض المتوسط في إقليم كاتالونيا، تميز بأسواره العملاقة ومينائه الحربي والتجاري.",
-    "scholarIds": [
-      "al_tarraguni_muhaddith_adib"
-    ]
+    "scholarIds": []
   },
   {
     "id": "lleida_larida",
@@ -13586,9 +13277,7 @@ export const places = [
       "entryId": "y_10028"
     },
     "summary": "الحاضرة الأندلسية المنيفة على نهر سغري عند سفوح جبال البرانس، احتفظت بقلعة السودة الإسلامية الحصينة وتاريخ بني هود المجيد.",
-    "scholarIds": [
-      "al_laridi_faqih_adib"
-    ]
+    "scholarIds": []
   },
   {
     "id": "tortosa_turtusha",
@@ -13650,9 +13339,7 @@ export const places = [
       "entryId": "y_9334"
     },
     "summary": "أضخم مجمع حصون عربي في شمال شبه الجزيرة الإيبيرية يتألف من خمس قلاع محكمة على قمم الصخور بناها الفاتح أيوب اللخمي واشتهرت بخزفها المذهب.",
-    "scholarIds": [
-      "al_qali_ayubi_muhaddith"
-    ]
+    "scholarIds": []
   },
   {
     "id": "mayrit_madrid",
@@ -13716,9 +13403,7 @@ export const places = [
       "entryId": "s_1081"
     },
     "summary": "حاضرة تاريخية منيعة شادها العرب على نهر الحجارة (هيناريس)، صدت هجمات الممالك الشمالية لقرون وتخرج منها فقهاء ومحدثون.",
-    "scholarIds": [
-      "al_wadi_al_hijari_muhaddith"
-    ]
+    "scholarIds": []
   },
   {
     "id": "alcala_andalus",
@@ -13740,9 +13425,7 @@ export const places = [
     "lng": -3.3636,
     "importance": "حصن عبد السلام بن عكاشة التاريخي على نهر انارة في قائمة التراث العالمي لليونسكو وموطن الفقهاء والصلحاء",
     "summary": "القلعة الأندلسية التاريخية التي اشتُق منها اسم المدينة العالمي «ألكالا دي إيناريس» مسقط رأس سرفانتس والمسجلة في التراث العالمي.",
-    "scholarIds": [
-      "al_qalai_faqih_adib"
-    ]
+    "scholarIds": []
   },
   {
     "id": "algeciras",
@@ -13777,10 +13460,7 @@ export const places = [
       "entryId": "s_894"
     },
     "summary": "بوابة العبور والفتح الإسلامي لشبه الجزيرة الإيبيرية على مضيق جبل طارق، احتضنت أول مسجد شيد في الأندلس (مسجد الرايات) وأساطيل المرابطين والموحدين.",
-    "scholarIds": [
-      "al_juzayri_faqih_muhaddith",
-      "ibn_al_jazar_al_khadrawi"
-    ]
+    "scholarIds": []
   },
   {
     "id": "al_mahalla",
@@ -13875,9 +13555,7 @@ export const places = [
       "entryId": "y_11125"
     },
     "summary": "أولى عواصم الحضارة المصرية على النيل، احتفظت بتماثيلها وآثارها الخالدة ونزلها الفاتحون المسلمون في صدر الإسلام.",
-    "scholarIds": [
-      "al_manfi_hafiz_masri"
-    ]
+    "scholarIds": []
   },
   {
     "id": "gabes",
@@ -13971,9 +13649,7 @@ export const places = [
       "entryId": "s_3287"
     },
     "summary": "الفرضة المائية التي ارتبط بها البحر الأحمر تاريخياً (بحر القلزم)، شهدت حفر قناة أمير المؤمنين في عهد عمر بن الخطاب لنقل غلال مصر إلى الحجاز.",
-    "scholarIds": [
-      "al_qulzumi_muhaddith_masri"
-    ]
+    "scholarIds": []
   },
   {
     "id": "isna_egypt",
@@ -14030,9 +13706,7 @@ export const places = [
       "entryId": "y_6204"
     },
     "summary": "بلدة ريفية عريقة في شمال الدلتا المصرية، خرّجت سلالة من العلماء والفقهاء السنهوريين الذين تصدروا الإفتاء والتدريس بالأزهر الشريف.",
-    "scholarIds": [
-      "al_sanhuri_faqih_maliki"
-    ]
+    "scholarIds": []
   },
   {
     "id": "khaybar",
@@ -14135,9 +13809,7 @@ export const places = [
       "entryId": "s_1637"
     },
     "summary": "الحصن الشمالي الأسطوري للجزيرة العربية، احتضن قلعة مارد ومسجد عمر بن الخطاب بمئذنته الفريدة المائلة التي تعد من أقدم مآذن الإسلام.",
-    "scholarIds": [
-      "urwah_bin_al_mudiq_dumah"
-    ]
+    "scholarIds": []
   },
   {
     "id": "fadak",
@@ -14171,9 +13843,7 @@ export const places = [
       "entryId": "s_2991"
     },
     "summary": "الواحة الحجازية الشهيرة في التاريخ الإسلامي بجوار خيبر، اشتهرت بوفرة مائها ونخيلها وأسوارها الحجرية الباقية في بلدة الحائط.",
-    "scholarIds": [
-      "al_fadaki_muhaddith"
-    ]
+    "scholarIds": []
   },
   {
     "id": "wadi_al_qura",
@@ -14417,9 +14087,7 @@ export const places = [
       "entryId": "s_3278"
     },
     "summary": "المرفأ والواحة الساحلية التاريخية لإقليم البحرين القديم، اشتهرت بتجارة أندر أنواع اللؤلؤ الطبيعي وبساتين النخيل الممتدة وعلمائها المحدثين.",
-    "scholarIds": [
-      "al_qadiri_al_qateefi"
-    ]
+    "scholarIds": []
   },
   {
     "id": "al_ahsa",
@@ -14481,7 +14149,7 @@ export const places = [
     },
     "summary": "أول موقع في المشرق الإسلامي تصدح فيه خطبة الجمعة النبوية بعد المسجد النبوي الشريف؛ احتضن صمود قبيلة عبد القيس ومسجدهم التراثي الباقي.",
     "scholarIds": [
-      "al_jarud_al_abdi_jawatha"
+      "al_jarud_al_abdi"
     ]
   },
   {
@@ -14553,9 +14221,7 @@ export const places = [
       "entryId": "s_3122"
     },
     "summary": "المركز الإداري والتمويني الأكبر على درب زبيدة الإمبراطوري الرابط بين بغداد والحرمين، احتفظ بحصن خراش الحجري ومصانع البرك والآبار المتطورة.",
-    "scholarIds": [
-      "al_faydi_muhaddith"
-    ]
+    "scholarIds": []
   },
   {
     "id": "al_thalabiyyah",
@@ -14623,9 +14289,7 @@ export const places = [
       "entryId": "s_1885"
     },
     "summary": "محطة مائية عملاقة على درب زبيدة ضمت أعمق الآبار الصخرية والبرك العباسية المحفوظة بالكامل، وشهدت أحداثاً تاريخية كبرى.",
-    "scholarIds": [
-      "al_zubali_muhaddith"
-    ]
+    "scholarIds": []
   },
   {
     "id": "dariyya_hima",
@@ -14799,9 +14463,7 @@ export const places = [
       "entryId": "y_7987"
     },
     "summary": "الميناء البحري التاريخي للأحساء ونجد على الخليج العربي، استقبل تجارة التوابل والحرير لقرون واحتفظ بمباني الجمارك وقصر الإمارة التراثي الفريد.",
-    "scholarIds": [
-      "al_uqayri_muhaddith"
-    ]
+    "scholarIds": []
   },
   {
     "id": "hali",
@@ -14830,9 +14492,7 @@ export const places = [
       "entryId": "y_3707"
     },
     "summary": "حاضرة ساحلية عريقة في سهول تهامة أسفل جبال السروات، شكلت سلطنة مستقلة مزدهرة ومحطة استراحة للقوافل البحرية والبرية بين مكة واليمن.",
-    "scholarIds": [
-      "scholar_hali"
-    ]
+    "scholarIds": []
   },
   {
     "id": "athar_tihama",
@@ -14867,9 +14527,7 @@ export const places = [
       "entryId": "s_2699"
     },
     "summary": "الميناء التاريخي الذي صك أشهر عملة ذهبية في جنوب الجزيرة العربية (الدينار العثري)، وشكل قصبة تجارية بحرية عظمى في تهامة.",
-    "scholarIds": [
-      "scholar_athar_tihama"
-    ]
+    "scholarIds": []
   },
   {
     "id": "dhamar",
@@ -14896,9 +14554,7 @@ export const places = [
       "entryId": "y_4869"
     },
     "summary": "إحدى كبريات حواضر العلم في اليمن الأوسط، اشتهرت بجامعها الكبير العتيق وبحلقاتها العلمية وتخريج أئمة الحديث والقراءات.",
-    "scholarIds": [
-      "scholar_dhamar"
-    ]
+    "scholarIds": []
   },
   {
     "id": "jiblah",
@@ -14956,9 +14612,7 @@ export const places = [
       "entryId": "s_955"
     },
     "summary": "القاعدة الإدارية والروحية لليمن الأسفل؛ أنشأ فيها معاذ بن جبل مسجده الجامع بأمر النبي صلى الله عليه وسلم، وأنجبت مؤرخ اليمن بهاء الدين الجندي.",
-    "scholarIds": [
-      "scholar_al_janad"
-    ]
+    "scholarIds": []
   },
   {
     "id": "taiz",
@@ -14988,9 +14642,7 @@ export const places = [
       "entryId": "y_2398"
     },
     "summary": "العاصمة الذهبية لبني رسول في سفح جبل صبر؛ بلغت في عهدهم ذروة النهضة الفكرية والمعمارية بمساجدها التراثية ذات القباب البيضاء الزاهية والمآذن الرشيقة.",
-    "scholarIds": [
-      "scholar_taiz"
-    ]
+    "scholarIds": []
   },
   {
     "id": "shibam_hadramawt",
@@ -15019,9 +14671,7 @@ export const places = [
       "entryId": "y_6472"
     },
     "summary": "أقدم مدينة ناطحات سحاب في تاريخ العمارة الإنسانية مبنية بالكامل من الطوب اللبن في وادي حضرموت، مسجلة بالكامل في قائمة التراث العالمي لليونسكو.",
-    "scholarIds": [
-      "scholar_shibam_hadramawt"
-    ]
+    "scholarIds": []
   },
   {
     "id": "al_shihr",
@@ -15055,9 +14705,7 @@ export const places = [
       "entryId": "s_2307"
     },
     "summary": "الفرضة التاريخية الكبرى لتجارة اللبان والعنبر على المحيط الهندي، انطلقت منها قوافل وتجار حضرموت الذين نشروا دين الإسلام بأخلاقهم في جنوب شرق آسيا وإفريقيا.",
-    "scholarIds": [
-      "scholar_al_shihr"
-    ]
+    "scholarIds": []
   },
   {
     "id": "sayun",
@@ -15079,9 +14727,7 @@ export const places = [
     "lng": 48.7833,
     "importance": "قصبة وادي حضرموت وعاصمة السلطنة الكثيرية ومقر قصر سيئون الطيني الأضخم في العالم ومجمع أربطة العلم والحديث",
     "summary": "عاصمة وادي حضرموت السياسية، تحتضن قصر الكثيري الأبيض المعلم الطيني الأكبر في شبه الجزيرة العربية ورباطات العلوم الشرعية العريقة.",
-    "scholarIds": [
-      "scholar_sayun"
-    ]
+    "scholarIds": []
   },
   {
     "id": "sur_oman",
@@ -15103,9 +14749,7 @@ export const places = [
     "lng": 59.5289,
     "importance": "أعظم مركز لصناعة السفن الخشبية العربية (الغنجة والسنبوك) في التاريخ العماني ومرفأ أساطيل المحيط الهندي وقلاعها التاريخية",
     "summary": "عاصمة صناعة السفن الشراعية التقليدية في شبه الجزيرة العربية، قادت أساطيلها التجارية عبر المحيط الهندي إلى موانئ كانتون وممباسا.",
-    "scholarIds": [
-      "scholar_sur_oman"
-    ]
+    "scholarIds": []
   },
   {
     "id": "qalhat",
@@ -15133,9 +14777,7 @@ export const places = [
       "entryId": "y_9357"
     },
     "summary": "المدينة البحرية المسجلة في التراث العالمي؛ شكلت العاصمة الصيفية لمملكة هرمز ومحور تجارة تصدير الجياد العربية الأصيلة والتوابل بين الخليج وشبه القارة الهندية.",
-    "scholarIds": [
-      "scholar_qalhat"
-    ]
+    "scholarIds": []
   },
   {
     "id": "rustaq",
@@ -15158,9 +14800,7 @@ export const places = [
     "lng": 57.4244,
     "importance": "عاصمة اليعاربة وأئمة عمان التاريخية وقلعة الكسوة والحزم العظيمة وعين الكسفة الكبريتية الحارة ومسقط رأس كبار أئمة الفقه الإباضي",
     "summary": "القاعدة السياسية والعسكرية لأئمة عمان، احتضنت قلعة الحزم والكسفة وضمت أضرحة الإمام ناصر بن مرشد اليعاربة موحد عمان ومحرر سواحلها من البرتغاليين.",
-    "scholarIds": [
-      "scholar_rustaq"
-    ]
+    "scholarIds": []
   },
   {
     "id": "bahla",
@@ -15188,9 +14828,7 @@ export const places = [
       "entryId": "y_2144"
     },
     "summary": "واحة القلاع التاريخية؛ تضم قلعة بهلا العملاقة المدرجة في التراث العالمي وسورها الدفاعي البالغ 12 كيلومتراً وفلجها المائي المعجز.",
-    "scholarIds": [
-      "scholar_bahla"
-    ]
+    "scholarIds": []
   },
   {
     "id": "kawkaban",
@@ -15218,9 +14856,7 @@ export const places = [
       "entryId": "y_9968"
     },
     "summary": "القلعة الشامخة المعلقة في السحاب فوق جروف صخرية عمودية، حمت سلاطين اليمن وأئمتها من الغزوات وأهدت التراث العربي سلالة الأدباء والعلماء الكوكبانيين.",
-    "scholarIds": [
-      "scholar_kawkaban"
-    ]
+    "scholarIds": []
   },
   {
     "id": "muscat",
@@ -15241,9 +14877,7 @@ export const places = [
     "lng": 58.5922,
     "importance": "أعظم مرفأ طبيعي محمي على بحر عمان وقلعتا الجلالي والميراني الشهيرتان ومرفأ أساطيل الخليج والمحيط الهندي",
     "summary": "الميناء الطبيعي المحصن بين الجبال الصخرية وخليج عمان، حمته قلعتا الجلالي والميراني التاريخيتان وغدا عاصمة الإمبراطورية البحرية العمانية.",
-    "scholarIds": [
-      "scholar_muscat"
-    ]
+    "scholarIds": []
   },
   {
     "id": "al_mukalla",
@@ -15265,9 +14899,7 @@ export const places = [
     "lng": 49.1333,
     "importance": "عروس بحر العرب وقصبة ساحل حضرموت الكبرى وحصن الغويزي التاريخي المعلق ومرفأ تجارة اللبان والتوابل والأسماك",
     "summary": "حاضرة ساحل حضرموت الكبرى الملقبة بـ «عروس بحر العرب»، تميزت بعمارتها البيضاء التراثية وبحصن الغويزي الصخري العتيد ومينائها التجاري التاريخي.",
-    "scholarIds": [
-      "scholar_al_mukalla"
-    ]
+    "scholarIds": []
   },
   {
     "id": "bishah",
@@ -15295,9 +14927,7 @@ export const places = [
       "entryId": "y_2226"
     },
     "summary": "الوادي الخصيب الفسيح المنحدر من جبال عسير، اشتهر بغابات نخيله الكثيفة وحصونه الطينية وموقعه على درب قوافل البخور والحجيج.",
-    "scholarIds": [
-      "scholar_bishah"
-    ]
+    "scholarIds": []
   },
   {
     "id": "turbah",
@@ -15325,9 +14955,7 @@ export const places = [
       "entryId": "y_2339"
     },
     "summary": "الواحة الاستراتيجية الفاصلة بين جبال الحجاز وسهول نجد، عُرفت بنخيلها وقلاعها التاريخية وأمجاد بني هلال.",
-    "scholarIds": [
-      "scholar_turbah"
-    ]
+    "scholarIds": []
   },
   {
     "id": "shaharah",
@@ -15356,9 +14984,7 @@ export const places = [
       "entryId": "y_6852"
     },
     "summary": "القلعة المعلقة في السحاب فوق جبال الأهنوم المنيفة، تشتهر بجسرها الحجري المعلق فوق هوة عميقة لا مثيل لها في الهندسة الجبلية في العالم الإسلامي.",
-    "scholarIds": [
-      "scholar_shaharah"
-    ]
+    "scholarIds": []
   },
   {
     "id": "qana_hadramawt",
@@ -15382,9 +15008,7 @@ export const places = [
     "lng": 48.3333,
     "importance": "الميناء الرئيسي الأقدم لطريق اللبان والبخور التاريخي في مملكة حضرموت وحصن الغراب بنقوشه الصخرية الحميرية الشهيرة",
     "summary": "أهم موانئ اللبان في العالم القديم على خليج بئر علي؛ انطلقت منه قوافل البخور الأسطورية وتضم صخرة حصن الغراب بنقوشها المسندية الخالدة.",
-    "scholarIds": [
-      "scholar_qana_hadramawt"
-    ]
+    "scholarIds": []
   },
   {
     "id": "bayt_al_faqih",
@@ -15406,9 +15030,7 @@ export const places = [
     "lng": 43.3167,
     "importance": "قصبة تهامة العلمية والتجارية التاريخية ودار الشيخ العارف أحمد بن موسى بن عجيل وقبلة تجارة القهوة اليمنية (الموكا) والنسيج ومجمع الأربطة العلمية",
     "summary": "المنارة العلمية والتجارية الشهيرة في سهول تهامة، احتضنت أربطة الفقه المالكي والشافعي وكانت العاصمة الكبرى لتجارة البن اليمني الفاخر.",
-    "scholarIds": [
-      "scholar_bayt_al_faqih"
-    ]
+    "scholarIds": []
   },
   {
     "id": "jizan_tihama",
@@ -15431,9 +15053,7 @@ export const places = [
     "lng": 42.5611,
     "importance": "قاعدة المخلاف السليماني الكبرى وقلعة الدوسرية التاريخية وفرضة جزر فرسان اللؤلؤية وموطن الأئمة الجازانيين",
     "summary": "قصبة المخلاف السليماني العريقة على البحر الأحمر؛ احتفظت بقلعة الدوسرية التاريخية وبأسواقها الزراعية والبحرية وبصلاتها العلمية الوثيقة بمكة واليمن.",
-    "scholarIds": [
-      "scholar_jizan_tihama"
-    ]
+    "scholarIds": []
   },
   {
     "id": "al_lith",
@@ -15461,9 +15081,7 @@ export const places = [
       "entryId": "y_10191"
     },
     "summary": "الميناء والواحة الساحلية التاريخية جنوب مكة المكرمة، استقبلت سفن المؤن وقوافل الحجيج القادمة عبر الدرب التهامي الساحلي.",
-    "scholarIds": [
-      "scholar_al_lith"
-    ]
+    "scholarIds": []
   },
   {
     "id": "al_qunfudhah",
@@ -15485,9 +15103,7 @@ export const places = [
     "lng": 41.0789,
     "importance": "«بندر مكة» الجنوبي التاريخي ومحطة أساطيل البحر الأحمر وطواحين مائها التراثية وميناء التجارة البحرية",
     "summary": "«غادة الجنوب» والميناء الاستراتيجي التاريخي في تهامة الحجاز، شكل نقطة الإنزال والتجارة البحرية بين مكة وجنوب الجزيرة وإفريقيا.",
-    "scholarIds": [
-      "scholar_al_qunfudhah"
-    ]
+    "scholarIds": []
   },
   {
     "id": "al_qadisiyyah",
@@ -15581,9 +15197,7 @@ export const places = [
       "entryId": "y_10926"
     },
     "summary": "محطة متقدمة على درب زبيدة في صحراء العراق، احتفظت ببركتها الحجرية المربعة الضخمة وقصرها المشيد بالحجارة المهندمة لراحة الحجيج.",
-    "scholarIds": [
-      "al_mugheethi_rawi_darb"
-    ]
+    "scholarIds": []
   },
   {
     "id": "al_qaraa",
@@ -15610,9 +15224,7 @@ export const places = [
       "entryId": "y_9026"
     },
     "summary": "محطة تاريخية بارزة على طريق الحج الكوفي اشتهرت ببركتها الدائرية المتقنة وبقباب الاستراحة العباسية لخدمة قوافل الحج.",
-    "scholarIds": [
-      "al_qarawi_muhaddith_darb"
-    ]
+    "scholarIds": []
   },
   {
     "id": "waqisah_darb",
@@ -15640,9 +15252,7 @@ export const places = [
       "entryId": "y_11778"
     },
     "summary": "المنهل الصحراوي الأكبر على تخوم بادية السماوة، وفر المياه العذبة لعشرات الآلاف من الحجاج عبر قنوات وبرك تخزين مياه الأمطار.",
-    "scholarIds": [
-      "al_waqisi_muhaddith_thiqah"
-    ]
+    "scholarIds": []
   },
   {
     "id": "aqabat_kufa",
@@ -15670,9 +15280,7 @@ export const places = [
       "entryId": "y_7969"
     },
     "summary": "الإنجاز الهندسي المعجز على درب زبيدة حيث قطعت الصخور الجيرية الصلدة بالمعاول لتسوية ممر الحجيج وتزويده بالبرك والمصاطب.",
-    "scholarIds": [
-      "scholar_aqabat_kufa"
-    ]
+    "scholarIds": []
   },
   {
     "id": "al_qaa_station",
@@ -15700,9 +15308,7 @@ export const places = [
       "entryId": "y_8865"
     },
     "summary": "محطة مائية في أرض القاع الفسيحة زودت ببرك حجرية مدرجة بنظام هيدروليكي يمنع انجراف الطمي إلى مياه الشرب.",
-    "scholarIds": [
-      "scholar_al_qaa_station"
-    ]
+    "scholarIds": []
   },
   {
     "id": "al_shuquq",
@@ -15730,9 +15336,7 @@ export const places = [
       "entryId": "y_6703"
     },
     "summary": "موقع أثري متكامل يضم بركتين عباستين (دائرية ومستطيلة) وقصراً أثرياً ومصفاة لتنقية المياه قبل دخول البركة الكبرى.",
-    "scholarIds": [
-      "scholar_al_shuquq"
-    ]
+    "scholarIds": []
   },
   {
     "id": "al_bitan",
@@ -15760,9 +15364,7 @@ export const places = [
       "entryId": "y_1827"
     },
     "summary": "محطة حراسة وراحة هامة جنوب الثعلبية، حمت قوافل الركب العراقي واحتفظت ببرك حجرية وآبار جوفية لا تنضب.",
-    "scholarIds": [
-      "scholar_al_bitan"
-    ]
+    "scholarIds": []
   },
   {
     "id": "al_khuzaymiyyah",
@@ -15789,9 +15391,7 @@ export const places = [
       "entryId": "y_4090"
     },
     "summary": "منزل سلطاني فاخر شاده القائد العباسي خزيمة بن خازم، تميز ببركه الحجرية الثلاث ومباني البريد المخصصة لنقل الرسائل السريعة بين بغداد ومكة.",
-    "scholarIds": [
-      "scholar_al_khuzaymiyyah"
-    ]
+    "scholarIds": []
   },
   {
     "id": "zarud",
@@ -15819,9 +15419,7 @@ export const places = [
       "entryId": "y_5508"
     },
     "summary": "الواحة الرملية الشهيرة في قلب النفود، احتضنت اللقاء التاريخي بين الإمام الحسين وزهير بن القين البجلي، وعُرفت بآبارها الغزيرة وعلمائها المحدثين.",
-    "scholarIds": [
-      "scholar_zarud"
-    ]
+    "scholarIds": []
   },
   {
     "id": "al_ajfar",
@@ -15849,9 +15447,7 @@ export const places = [
       "entryId": "y_232"
     },
     "summary": "محطة مائية غنية بالآبار الواسعة المنحوتة في الصخر، احتفظت ببركتها الحجرية الشهيرة ومسجدها العباسي على مشارف ديار طيء.",
-    "scholarIds": [
-      "scholar_al_ajfar"
-    ]
+    "scholarIds": []
   },
   {
     "id": "tuz_station",
@@ -15879,9 +15475,7 @@ export const places = [
       "entryId": "y_2545"
     },
     "summary": "محطة وادعة بين قمم الجبال تميزت بقنواتها الحجرية التي تجمع مياه السيول وتصبها في البركة الكبرى لخدمة قوافل الحرمين.",
-    "scholarIds": [
-      "scholar_tuz_station"
-    ]
+    "scholarIds": []
   },
   {
     "id": "samira_station",
@@ -15908,9 +15502,7 @@ export const places = [
       "entryId": "y_6127"
     },
     "summary": "حاضرة كبرى محصنة بالأسوار والخنادق على طريق الحج الكوفي، اشتملت على مزارع خصبة وسوق تجارية للمقايضة ومحدثين ثقات.",
-    "scholarIds": [
-      "scholar_samira_station"
-    ]
+    "scholarIds": []
   },
   {
     "id": "al_nuqrah",
@@ -15938,9 +15530,7 @@ export const places = [
       "entryId": "y_11590"
     },
     "summary": "نقطة التفرع المحورية في جغرافية الحج الإسلامي؛ عندها يودع زوار المدينة رفقاءهم المتوجهين مباشرة إلى مكة، وتضم مجمعاً ضخماً من البرك وقصور الضيافة العباسية.",
-    "scholarIds": [
-      "scholar_al_nuqrah"
-    ]
+    "scholarIds": []
   },
   {
     "id": "mugheethat_al_mawan",
@@ -15968,9 +15558,7 @@ export const places = [
       "entryId": "y_10276"
     },
     "summary": "محطة مائية حصينة عند مشارف حرة بني سليم، احتفظت بنقوش إسلامية مبكرة وبرك مبنية بالحصى والصخور البازلتية المصقولة.",
-    "scholarIds": [
-      "scholar_mugheethat_al_mawan"
-    ]
+    "scholarIds": []
   },
   {
     "id": "al_salilah",
@@ -15997,9 +15585,7 @@ export const places = [
       "entryId": "y_6066"
     },
     "summary": "منزل استراحة وقوافل متميز ببركته المستطيلة وأبراج الحراسة المشرفة على أودية الحرة.",
-    "scholarIds": [
-      "scholar_al_salilah"
-    ]
+    "scholarIds": []
   },
   {
     "id": "al_umq",
@@ -16027,9 +15613,7 @@ export const places = [
       "entryId": "y_8068"
     },
     "summary": "محطة الذهب والمياه الغزيرة بجوار منجم مهد الذهب التاريخي، حوت مجمع برك هيدروليكياً مزدوجاً ومحطة إمداد كبرى لقوافل الحج.",
-    "scholarIds": [
-      "scholar_al_umq"
-    ]
+    "scholarIds": []
   },
   {
     "id": "al_maslah",
@@ -16050,9 +15634,7 @@ export const places = [
     "lng": 41,
     "importance": "الحصن العسكري ومسلحة الحراسة لحماية الحجيج على مشارف تهامة ومشارف الحرم المكي",
     "summary": "نقطة المراقبة والمسلحة العسكرية التي أقامها العباسيون لحماية ركب الحجيج وضمان أمن الدروب المؤدية إلى مكة المكرمة.",
-    "scholarIds": [
-      "scholar_al_maslah"
-    ]
+    "scholarIds": []
   },
   {
     "id": "ghamrah",
@@ -16080,9 +15662,7 @@ export const places = [
       "entryId": "y_8403"
     },
     "summary": "محطة وادعة بين بساتين السدر والأراك، احتفظت ببركة دائرية حجرية تعد من أروع نماذج هندسة المياه العباسية في الحجاز.",
-    "scholarIds": [
-      "scholar_ghamrah"
-    ]
+    "scholarIds": []
   },
   {
     "id": "dhat_irq",
@@ -16111,9 +15691,7 @@ export const places = [
       "entryId": "y_7819"
     },
     "summary": "الميقات الزماني والمكاني المقدس لأهل المشرق؛ على ثراه يتعالى صوت التلبية النبوية «لبيك اللهم لبيك»، ويضم منشآت الإحرام التاريخية والبرك الحجرية.",
-    "scholarIds": [
-      "scholar_dhat_irq"
-    ]
+    "scholarIds": []
   },
   {
     "id": "bustan_bani_amir",
@@ -16141,9 +15719,7 @@ export const places = [
       "entryId": "y_1755"
     },
     "summary": "الواحة الغناء النضرة في وادي نخلة؛ آخر استراحة لقوافل درب زبيدة قبل الطواف بالبيت العتيق، وشهدت حادثة استماع الجن للقرآن الكريم.",
-    "scholarIds": [
-      "scholar_bustan_bani_amir"
-    ]
+    "scholarIds": []
   },
   {
     "id": "al_kiswa",
@@ -16170,9 +15746,7 @@ export const places = [
       "entryId": "y_9759"
     },
     "summary": "المحطة الأولى لخروج موكب الحج الشامي من دمشق على ضفاف نهر الأعوج، حيث تجتمع القوافل وتُودّع المحامل المتوجهة إلى مكة.",
-    "scholarIds": [
-      "al_kaswani_muhaddith_dimashqi"
-    ]
+    "scholarIds": []
   },
   {
     "id": "ghabaghib",
@@ -16199,9 +15773,7 @@ export const places = [
       "entryId": "y_8246"
     },
     "summary": "محطة استراحة هامة في سهل حوران اشتهرت بوفرة مياهها وينابيعها وبركها الحجرية المخصصة لسقاية قوافل الحج.",
-    "scholarIds": [
-      "al_ghabaghibi_muhaddith_darb"
-    ]
+    "scholarIds": []
   },
   {
     "id": "al_sanamayn",
@@ -16228,9 +15800,7 @@ export const places = [
       "entryId": "y_7141"
     },
     "summary": "بلدة تاريخية من الحجر البازلتي الأسود في حوران، احتفظت بآثارها المعمارية وببركتها المائية التي سقت قوافل الحج عبر العصور.",
-    "scholarIds": [
-      "al_sanamayni_faqih_adib"
-    ]
+    "scholarIds": []
   },
   {
     "id": "al_muzayrib",
@@ -16253,9 +15823,7 @@ export const places = [
     "lng": 36.0333,
     "importance": "سوق الحج الشامي الأعظم وبحيرتها العذبة وقلعتها السلطانية التي كانت تقام بها أضخم أسواق المقايضة بين الشام والحجاز ومصر",
     "summary": "ملتقى قوافل الحج الأكبر في بلاد الشام؛ حول بحيرتها الطبيعية كانت تقام مدينة من الخيام وسوق ضخمة يتبادل فيها الحجاج المؤن والجمال والخيول.",
-    "scholarIds": [
-      "al_muzayribi_musnid_al_hajj"
-    ]
+    "scholarIds": []
   },
   {
     "id": "al_fudayn",
@@ -16315,9 +15883,7 @@ export const places = [
       "entryId": "y_5488"
     },
     "summary": "الواحة النهرية الخصبة على ضفاف سيل الزرقاء؛ احتضنت قصر شبيب العثماني والمملوكي ووفرت المياه العذبة والمراعي لركب الحجيج.",
-    "scholarIds": [
-      "al_zarqawi_muhaddith_shami"
-    ]
+    "scholarIds": []
   },
   {
     "id": "ziza_balqa",
@@ -16346,9 +15912,7 @@ export const places = [
       "entryId": "y_5647"
     },
     "summary": "المحطة المائية العملاقة في البلقاء، احتفظت ببركة زيزاء التاريخية التي كانت تكفي مياهها قوافل الحجاج وجيوش الشام طوال أشهر الصيف الجافة.",
-    "scholarIds": [
-      "al_zizawi_muhaddith_al_balqa"
-    ]
+    "scholarIds": []
   },
   {
     "id": "al_qatrana",
@@ -16370,9 +15934,7 @@ export const places = [
     "lng": 36.0333,
     "importance": "القلعة المملوكية والعثمانية المحصنة وبركتها الحجرية العميقة التي وفرت الأمان لقوافل الصحراء الشامية",
     "summary": "محطة الحراسة الصحراوية الحصينة على الطريق السلطاني؛ تضم قلعة القطرانة وبركتها الضخمة المزودة بسدود وقنوات لجلب مياه السيول من الوادي.",
-    "scholarIds": [
-      "al_qatrani_muhaddith_darb"
-    ]
+    "scholarIds": []
   },
   {
     "id": "al_hasa_jordan",
@@ -16395,9 +15957,7 @@ export const places = [
     "lng": 35.9667,
     "importance": "أعمق وأخطر أودية طريق الحج الشامي وحصنه المملوكي وبركته المائية المشرفة على سيل الوادي الدائم",
     "summary": "المعبر الطبيعي الوعر الفاصل بين أرض مؤاب وجبال الشراة، تميز بقلعته التراثية وبمياهه المتدفقة على مدار العام في وسط الصحراء.",
-    "scholarIds": [
-      "al_hasawi_al_shami_muhaddith"
-    ]
+    "scholarIds": []
   },
   {
     "id": "maan_jordan",
@@ -16425,9 +15985,7 @@ export const places = [
       "entryId": "y_10859"
     },
     "summary": "«بوابة الحجاز» وعاصمة استراحة الحجاج في جنوب بلاد الشام؛ احتفظت بأسواقها وقصورها الحجرية وبساتين الرمان التاريخية.",
-    "scholarIds": [
-      "al_maani_faqih_al_darb"
-    ]
+    "scholarIds": []
   },
   {
     "id": "dhat_hajj",
@@ -16456,9 +16014,7 @@ export const places = [
       "entryId": "y_3297"
     },
     "summary": "الحصن الحجازي الشمالي الأول لركب الحج الشامي، احتفظ بقلعته التاريخية وبركته المربعة ونخيله الوارفة على بوابة تبوك الشمالية.",
-    "scholarIds": [
-      "scholar_dhat_hajj"
-    ]
+    "scholarIds": []
   },
   {
     "id": "al_muazzam",
@@ -16481,9 +16037,7 @@ export const places = [
     "lng": 37.15,
     "importance": "أضخم بركة مائية أثرية في شمال الحجاز بناها السلطان الأيوبي المعظم عيسى سنة 611هـ وقلعتها العثمانية الهائلة",
     "summary": "التحفة المعمارية الأيوبية في قلب صحراء الحجاز، تضم بركة المعظم العملاقة المبنية من الحجر المهندم وقلعتها التاريخية التي سقت قوافل الحرمين لثمانية قرون.",
-    "scholarIds": [
-      "scholar_al_muazzam"
-    ]
+    "scholarIds": []
   },
   {
     "id": "qurh_wadicities",
@@ -16512,9 +16066,7 @@ export const places = [
       "entryId": "y_9001"
     },
     "summary": "«مابيات العلا» أضخم موقع استيطاني إسلامي مبكر في شمال الحجاز؛ شكلت قصبة وادي القرى وعاصمة التجارة الحجازية في القرنين الثالث والرابع الهجريين.",
-    "scholarIds": [
-      "scholar_qurh_wadicities"
-    ]
+    "scholarIds": []
   },
   {
     "id": "ajrud_suez",
@@ -16536,9 +16088,7 @@ export const places = [
     "lng": 32.3833,
     "importance": "المحطة الأولى الحصينة لقافلة الحج المصري والمغربي بعد القاهرة وبئرها العميقة وقلعتها الأيوبية والمملوكية",
     "summary": "المنطلق الرسمي لركب المحمل المصري والمغربي نحو الأراضي المقدسة؛ احتضنت قلعة عجرود وبئرها الجوفية العذبة التي أروى منها الحجيج عطشهم قبل خوض صحراء سيناء.",
-    "scholarIds": [
-      "al_ajrudi_rawi_al_hajj"
-    ]
+    "scholarIds": []
   },
   {
     "id": "nakhl_sinai",
@@ -16567,9 +16117,7 @@ export const places = [
       "entryId": "y_11457"
     },
     "summary": "العاصمة التاريخية لوسط سيناء على درب الحاج؛ تضم قلعة نخل المملوكية وبركها الفسيحة التي جمعت مياه وادي العريش لخدمة القوافل.",
-    "scholarIds": [
-      "al_nakhli_hafiz_al_darb"
-    ]
+    "scholarIds": []
   },
   {
     "id": "ayla_aqaba",
@@ -16635,9 +16183,7 @@ export const places = [
       "entryId": "y_10495"
     },
     "summary": "الأرض القرآنية الخالدة موطن نبي الله شعيب ومأوى موسى عليهما السلام؛ احتفظت بواجهاتها الصخرية النبطية المهيبة وعيونها وبئرها التاريخية على درب الحج المصري.",
-    "scholarIds": [
-      "scholar_madyan_shuaib"
-    ]
+    "scholarIds": []
   },
   {
     "id": "al_muwaylih",
@@ -16659,9 +16205,7 @@ export const places = [
     "lng": 35.4833,
     "importance": "أضخم قلاع طريق الحج المصري الساحلي قاطبة بأسوارها وأبراجها المربعة الأربعة وآبارها العذبة الباطنية ومينائها التاريخي",
     "summary": "القلعة الساحلية الضخمة الشاهدة على تأمين طريق الحج المصري؛ ضمت مجمعاً دفاعياً متكاملاً وآباراً نقية عذبة وميناءً لتفريغ قوافل الغلال القادمة من مصر.",
-    "scholarIds": [
-      "scholar_al_muwaylih"
-    ]
+    "scholarIds": []
   },
   {
     "id": "al_wajh",
@@ -16684,9 +16228,7 @@ export const places = [
     "lng": 36.4528,
     "importance": "الميناء الطبيعي الهلالي المحمي وقلاعه البحرية التاريخية ومصانع تكرير المياه الأقدم في الساحل وقوافل الحجاج والتجار",
     "summary": "المرسى الطبيعي الاستراتيجي على البحر الأحمر؛ تميز ببلدته التراثية ذات الرواشين الخشبية البديعة وبقلعته التاريخية التي أمنت طريق الحجاج.",
-    "scholarIds": [
-      "scholar_al_wajh"
-    ]
+    "scholarIds": []
   },
   {
     "id": "al_hawra_umluj",
@@ -16715,9 +16257,7 @@ export const places = [
       "entryId": "y_3817"
     },
     "summary": "«مالديف العرب» التاريخية برمالها البيضاء الناصعة؛ شكلت الميناء البحري الرئيسي لقبائل قضاعة وبلي ومحطة رئيسية لقوافل الحج المصري.",
-    "scholarIds": [
-      "scholar_al_hawra_umluj"
-    ]
+    "scholarIds": []
   },
   {
     "id": "al_juhfah_rabigh",
@@ -16747,9 +16287,7 @@ export const places = [
       "entryId": "y_2820"
     },
     "summary": "الميقات النبوي الشريف الذي أحرم منه ملايين الحجاج القادمين من بلاد الشام ومصر والمغرب العربي عبر القرون، وتضم مسجد الميقات التاريخي بعد تجديده.",
-    "scholarIds": [
-      "scholar_al_juhfah_rabigh"
-    ]
+    "scholarIds": []
   },
   {
     "id": "qudayd",
@@ -16784,9 +16322,7 @@ export const places = [
       "entryId": "s_3180"
     },
     "summary": "الوادي الحجازي الخالد الشاهد على معجزة الهجرة النبوية في خيمة أم معبد الخزاعية التي وصفت رسول الله صلى الله عليه وسلم بأبلغ وأدق الأوصاف النبوية في التراث.",
-    "scholarIds": [
-      "scholar_qudayd"
-    ]
+    "scholarIds": []
   },
   {
     "id": "usfan",
@@ -16815,9 +16351,7 @@ export const places = [
       "entryId": "y_7889"
     },
     "summary": "وادي مرور الأنبياء والمرسلين المحرمين بالحج؛ شرعت على ثراه صلاة الخوف النبوية ويحتضن قلعة عسفان البازلتية وبئر التفلة النبوية الشريفة.",
-    "scholarIds": [
-      "scholar_usfan"
-    ]
+    "scholarIds": []
   },
   {
     "id": "batn_marr",
@@ -16847,9 +16381,7 @@ export const places = [
       "entryId": "y_1859"
     },
     "summary": "معسكر إشراقة فتح مكة الأعظم في وادي فاطمة الخصيب؛ أوقدت فيه نيران الفتح وأعلن فيه أمان الرسول الخالد «من دخل دار أبي سفيان فهو آمن ومن ألقى السلاح فهو آمن».",
-    "scholarIds": [
-      "scholar_batn_marr"
-    ]
+    "scholarIds": []
   },
   {
     "id": "yarim_yemen",
@@ -16871,9 +16403,7 @@ export const places = [
     "lng": 44.38,
     "importance": "حاضرة الحقل الزراعي الفسيح في سفوح قصر ريدان وجبال حمير ومحطة طريق الحج اليمني الجبلي الصنعاني",
     "summary": "قصبة حقل يريم الزراعي الخصيب عند أقدام عاصمة حمير التاريخية، شكلت المحطة الكبرى لقوافل الحج اليمني الصاعد نحو صنعاء ومكة.",
-    "scholarIds": [
-      "scholar_yarim_yemen"
-    ]
+    "scholarIds": []
   },
   {
     "id": "zafar_himyar",
@@ -16902,9 +16432,7 @@ export const places = [
       "entryId": "y_7558"
     },
     "summary": "العاصمة السياسية والحضارية للتبابعة وملوك حمير في اليمن؛ حوت قصر ريدان الشاهق ونقوش المسند التي خلدت فتوحات ملوك سبأ وذي ريدان.",
-    "scholarIds": [
-      "scholar_zafar_himyar"
-    ]
+    "scholarIds": []
   },
   {
     "id": "thula_yemen",
@@ -16933,9 +16461,7 @@ export const places = [
       "entryId": "y_2681"
     },
     "summary": "تحفة العمارة الحجرية اليمنية المحصنة بالأسوار والبوابات التسع، احتفظت بمسجدها العتيق وأبراج حصن الغراب الشامخة وبرك توزيع المياه الأثرية.",
-    "scholarIds": [
-      "scholar_thula_yemen"
-    ]
+    "scholarIds": []
   },
   {
     "id": "rada_amiriya",
@@ -16965,9 +16491,7 @@ export const places = [
       "entryId": "y_5096"
     },
     "summary": "قصبة وسط اليمن التاريخية الحاضنة لأروع صروح الفن المعماري الإسلامي (المدرسة العامرية)، بفرائد رسوماتها الجدارية الملونة وقبابها الجصية التي رممت ونالت جوائز عالمية.",
-    "scholarIds": [
-      "scholar_rada_amiriya"
-    ]
+    "scholarIds": []
   },
   {
     "id": "santaver",
@@ -16994,9 +16518,7 @@ export const places = [
       "entryId": "y_6787"
     },
     "summary": "كورة تاريخية ومدينة حصينة بالثغر الأوسط الأندلسي شرقي طليطلة، حطت بها قبائل الهوارة والبربر وأنجبت عدداً من المحدثين والفقهاء المبرزين.",
-    "scholarIds": [
-      "al_shantabari_hafiz_andalusi"
-    ]
+    "scholarIds": []
   },
   {
     "id": "calatrava",
@@ -17029,9 +16551,7 @@ export const places = [
       "entryId": "s_1743"
     },
     "summary": "حصن عسكري استراتيجي منيع في وسط الأندلس بين قرطبة وطليطلة، بناه الأمويون وشهد فصولاً بطولية من جهاد الأندلس وحروب الموحدين.",
-    "scholarIds": [
-      "al_rabahi_muhaddith_faris"
-    ]
+    "scholarIds": []
   },
   {
     "id": "denia",
@@ -17088,9 +16608,7 @@ export const places = [
       "entryId": "y_8844"
     },
     "summary": "ثغر أندلسي أزلي على المحيط الأطلسي قبالة كورة شذونة، ارتبط تاريخه بالأساطيل والمغازي البحرية وصنمه الهرمي العجيب الذي ذكره الجغرافيون المسلمون.",
-    "scholarIds": [
-      "al_qadisi_faqih_adib"
-    ]
+    "scholarIds": []
   },
   {
     "id": "orihuela",
@@ -17117,9 +16635,7 @@ export const places = [
       "entryId": "y_1121"
     },
     "summary": "المدينة العريقة التي عُقدت فيها وثيقة فتح جنوب شرق الأندلس الشهيرة بين المسلمين وتيوديمير القوطي عام 94هـ، وقاعدة إقليم تدمير قبل تأسيس مرسية.",
-    "scholarIds": [
-      "al_uryuli_muhaddith_faqih"
-    ]
+    "scholarIds": []
   },
   {
     "id": "mertola",
@@ -17170,9 +16686,7 @@ export const places = [
     "lng": -8.51,
     "importance": "ثغر بحري أندلسي أقصى ودار صناعة سفن وموقع مواجهات بحرية مشهورة مع النورمان",
     "summary": "أحد أقاصي ثغور الإسلام البحرية على المحيط الأطلسي غرب البرتغال، تميز بقلعته العالية وصناعة الأملاح ومرافئ الأساطيل الغازية.",
-    "scholarIds": [
-      "al_qasri_abi_danis_muhaddith"
-    ]
+    "scholarIds": []
   },
   {
     "id": "faro",
@@ -17224,9 +16738,7 @@ export const places = [
       "entryId": "y_7346"
     },
     "summary": "ثغر بحري قديم على الساحل الشمالي لتونس، تميز بقلعته الجزيرية العالية وصيد المرجان الفاخر الذي كانت تصدره إفريقية للعالم الإسلامي.",
-    "scholarIds": [
-      "al_tabarqi_muhaddith_maghribi"
-    ]
+    "scholarIds": []
   },
   {
     "id": "bizerte",
@@ -17253,9 +16765,7 @@ export const places = [
       "entryId": "y_2048"
     },
     "summary": "المدينة التاريخية الفريدة على بوغاز بحيرة بنزرت المتصلة بالمتوسط، فتحها حسان بن النعمان بعد هدم قرطاجنة وشكلت درع تونس الشمالي وقاعدتها البحرية.",
-    "scholarIds": [
-      "al_banzarti_muhaddith_faqih"
-    ]
+    "scholarIds": []
   },
   {
     "id": "miliana",
@@ -17282,9 +16792,7 @@ export const places = [
       "entryId": "y_11034"
     },
     "summary": "مدينة جبلية خضراء في سفح جبل زكار بالجزائر، أعاد إعمارها الأمير الصنهاجي بلكين بن زيري في القرن الرابع الهجري لتكون معقلاً منيعاً ومركز علم وثقافة.",
-    "scholarIds": [
-      "al_milyani_faqih_adib"
-    ]
+    "scholarIds": []
   },
   {
     "id": "medea_dz",
@@ -17306,9 +16814,7 @@ export const places = [
     "lng": 2.75,
     "importance": "قاعدة إقليم التيطري التاريخية وإحدى الحواضر الزيرية الصنهاجية الحصينة",
     "summary": "عاصمة التيطري ومفتاح الصحراء بالجزائر، مدينة أندلسية الطابع غنية بينابيعها وبساتينها، ارتبطت بالحكم الزيري والحمادي ثم أضحت عاصمة بايلك التيطري.",
-    "scholarIds": [
-      "al_lamdiyyi_faqih_maghribi"
-    ]
+    "scholarIds": []
   },
   {
     "id": "biskra",
@@ -17341,9 +16847,7 @@ export const places = [
       "entryId": "s_505"
     },
     "summary": "قصبة بلاد الزاب ومستودع تموره وثماره، حاضرة واحات المغرب الأوسط التاريخية التي ربطت الصحراء الكبرى بإفريقية وحاضنة كوكبة من العلماء المالكية والقضاة.",
-    "scholarIds": [
-      "al_biskri_faqih_muhaddith"
-    ]
+    "scholarIds": []
   },
   {
     "id": "sidi_okba",
@@ -17449,9 +16953,7 @@ export const places = [
     "lng": 35.98,
     "importance": "درة العمارة الأموية وبديع الزخارف الهندسية والحجرية من عهد الوليد بن يزيد",
     "summary": "أعظم القصور الأموية الصحراوية زخرفةً وهندسةً جنوب عمان، اشتهرت واجهته الحجرية المحفورة بزخارف نباتية وحيوانية تمثل أوج الفن الإسلامي المبكر.",
-    "scholarIds": [
-      "al_mushatta_adib_al_qasr"
-    ]
+    "scholarIds": []
   },
   {
     "id": "idhaj",
@@ -17487,9 +16989,7 @@ export const places = [
       "entryId": "s_288"
     },
     "summary": "مدينة جبلية خضراء بين خوزستان وأصفهان اشتهرت بقنطرتها المعمارية الضخمة المشيدة بالرصاص والحديد، وغدت قاعدة تاريخية لدولة أتابكة اللور الكبرى.",
-    "scholarIds": [
-      "al_idhaji_faqih_shafii"
-    ]
+    "scholarIds": []
   },
   {
     "id": "irbid",
@@ -17517,9 +17017,7 @@ export const places = [
       "entryId": "y_391"
     },
     "summary": "حاضرة شمال الأردن الكبرى وبوابة وادي اليرموك وسهول حوران، ارتبطت بالفتوح الإسلامية الكبرى وطريق دمشق إلى القدس والديار المصرية.",
-    "scholarIds": [
-      "al_irbidi_faqih"
-    ]
+    "scholarIds": []
   },
   {
     "id": "darayya",
@@ -17627,9 +17125,7 @@ export const places = [
       "entryId": "s_1120"
     },
     "summary": "قرية وبستان واسع في شمال شرق دمشق، تميزت بجامعها التاريخي ومزارع الزيتون والرمان، وأنجبت القاضي الحرستاني أحد أعدل قضاة العصر الأيوبي.",
-    "scholarIds": [
-      "scholar_harasta"
-    ]
+    "scholarIds": []
   },
   {
     "id": "douma",
@@ -17657,9 +17153,7 @@ export const places = [
       "entryId": "y_4763"
     },
     "summary": "عاصمة الغوطة الشرقية وقريتها الجامعة الكبرى، تميزت بمياهها وبساتين الكروم وعلمائها المحدثين عبر العصور.",
-    "scholarIds": [
-      "al_dumani_faqih_al_ghuta"
-    ]
+    "scholarIds": []
   },
   {
     "id": "kafr_batna",
@@ -17693,9 +17187,7 @@ export const places = [
       "entryId": "s_3451"
     },
     "summary": "قرية دمشقية غناء وسط بساتين الغوطة الشرقية على فروع نهر بردى، اشتهرت بعيونها وخضرتها ورواة الحديث منها.",
-    "scholarIds": [
-      "al_kafrbatni_muhaddith_ghuta"
-    ]
+    "scholarIds": []
   },
   {
     "id": "saqba",
@@ -17723,9 +17215,7 @@ export const places = [
       "entryId": "y_5969"
     },
     "summary": "من قرى الغوطة الشرقية النضرة الشهيرة بأشجار الجوز والمشمش وصناعات الخشب التقليدية والمدارس القرآنية.",
-    "scholarIds": [
-      "al_saqbawi_muhaddith_zahid"
-    ]
+    "scholarIds": []
   },
   {
     "id": "qutrabbul",
@@ -17855,9 +17345,7 @@ export const places = [
       "entryId": "s_865"
     },
     "summary": "حاضرة تاريخية نضرة على نهر دجلة توسطت المسافة بين بغداد وواسط، برز منها عدد من وزراء الدولة والفقهاء والمحدثين الثقات.",
-    "scholarIds": [
-      "scholar_jarjaraya"
-    ]
+    "scholarIds": []
   },
   {
     "id": "fam_al_silh",
@@ -17891,9 +17379,7 @@ export const places = [
       "entryId": "s_2491"
     },
     "summary": "موضع تاريخي خالد شهد أسطورة الكرم العربي والعباسي في عرس المأمون وبوران، حيث نُثر اللؤلؤ على الحضور وخلعت الخلع، وكان مركزاً للمحدثين.",
-    "scholarIds": [
-      "al_sulhi_muhaddith_adib"
-    ]
+    "scholarIds": []
   },
   {
     "id": "al_ubullah",
@@ -17927,9 +17413,7 @@ export const places = [
       "entryId": "s_41"
     },
     "summary": "الميناء التاريخي الأعظم عند العرب على شط العرب وإحدى الجنان الأربع، انطلقت منها أساطيل التجارة الإسلامية إلى أقاصي آسيا ونسب إليها كبار الأئمة.",
-    "scholarIds": [
-      "scholar_al_ubullah"
-    ]
+    "scholarIds": []
   },
   {
     "id": "kushmayhan",
@@ -17962,9 +17446,7 @@ export const places = [
       "text": "الكشميهنى: بضم الكاف وسكون الشين المعجمة وكسر الميم وسكون الياء المنقوطة من تحتها باثنتين وفتح الهاء وفي آخرها النون، هذه النسبة إلى قرية من قرى مرو على خمسة فراسخ منها في الرمل إذا خرجت إلى ما وراء النهر، وكانت قرية قديمة، استولى الخراب عليها ، خرج منها جماعة كثيرة من العلماء قديما وحديثا، منهم أبو محمد حبان ابن موسى بن سوار الكشميهني السلمي، كان ثقة صدوقا، راوية كتب ابن المبارك، رحل إليه الناس وسمعوا منه في قريته، وآخر أمره أنه ترك وطنه وسكن الثغر بفربر مرابطا، وتوفى بها في سنة إحدى أو اثنتين أو ثلاث وثلاثين ومائتين، روى عن عبد الله بن المبارك ونوح بن أبى مريم الجامعي وأبى غانم يونس بن نافع والنضر بن محمد العامري وغيرهم، روى عنه عبد الله بن محمود السغدى والحسن بن سفيان النسوي وجماعة كثيرة من أهل ما وراء النهر، وكان على بن حجر يقول: لم يسمعوا علم عبد الله من أحد أثبت اليوم فيه غير حبان، وقال أبو حاتم بن حبان: حبان بن موسى يروى عن ابن المبارك وداود العطار، وروى عنه محمد بن إسماعيل البخاري والحسن بن سفيان وعبد الله بن محمود، مات سنة ثلاث وثلاثين ومائتين وأبو الهيثم محمد بن مكي بن محمد بن زراع بن هارون ابن زراع الكشميهني الأديب، اشتهر في الشرق والغرب بروايته كتاب الجامع، لأنه آخر من حدث بهذا الكتاب غالبا بخراسان، كان فقيها أديبا زاهدا ورعا، رحل إلى العراق والحجاز، وأدرك الشيوخ، سمع بفربر أبا عبد الله محمد بن يوسف بن مطر الفربري، وبمرو عمر بن أحمد ابن على الجوهري، وبسرخس أبا العباس محمد بن عبد الرحمن الدغولى، وبنيسابور أبا العباس محمد بن يعقوب الأصم، وبالري أبا حاتم الوسقندي وببغداد أبا [محمد-] جعفر [بن-] محمد بن نصير الخلدى، وبالكوفة أبا الحسن على بن محمد بن محمد بن عقبة الشيباني، وبمكة أبا سعيد أحمد ابن محمد بن زياد الأعرابي وجماعة كثيرة سواهم، روى عنه القاضي المحسن ابن أحمد الخالدي وأبو عبد الله محمد بن أحمد النجار البخاري وأبو العباس جعفر بن محمد بن المعتز المستغفري الحافظ وجماعة كثيرة، وآخر من روى عنه في الدنيا- فيما نعلم- أبو الخير محمد بن موسى بن عبد الله الصفار المروزي، وتوفى بقريته يوم عيد الأضحى من سنة تسع وثمانين وثلاثمائة ، وزرت قبره بها غير مرة بمقابل قتيبة في الرمل وأبو حامد أحمد ابن على الكشميهني، كان فقيها فاضلا عارفا باللغة، يروى عن على بن حجر وغيره …"
     },
     "summary": "قرية خراسانية مباركة قرب مرو الشاهجان ارتبط اسمها بأوثق أسانيد صحيح الإمام البخاري عبر راويته الشهير أبي الهيثم الكشميهني.",
-    "scholarIds": [
-      "scholar_kushmayhan"
-    ]
+    "scholarIds": []
   },
   {
     "id": "khusrawjird",
@@ -18036,9 +17518,7 @@ export const places = [
       "entryId": "s_1624"
     },
     "summary": "موقع الموقعة العسكرية الفاصلة في التاريخ الإسلامي التي أسفرت عن قيام الدولة السلجوقية الكبرى وتغير الخريطة السياسية للمشرق الإسلامي.",
-    "scholarIds": [
-      "al_dandanqani_muhaddith_hafiz"
-    ]
+    "scholarIds": []
   },
   {
     "id": "azadwar",
@@ -18073,9 +17553,7 @@ export const places = [
       "entryId": "s_16"
     },
     "summary": "قصبة إقليم جوين بنيسابور، مهد بيت العلم والفقه والأصول الذي أنجب شيخ الشافعية وإمام الحرمين أبا المعالي الجويني أستاذ حجة الإسلام الغزالي.",
-    "scholarIds": [
-      "scholar_azadwar"
-    ]
+    "scholarIds": []
   },
   {
     "id": "fushanj",
@@ -18112,9 +17590,7 @@ export const places = [
       "entryId": "s_615"
     },
     "summary": "بلدة نزهة حافلة بالجنان والأنهار غربي هراة الأفغانية، أنجبت الإمام أبا العباس البوشنجي الإمام المحدث والفقيه الفصيح.",
-    "scholarIds": [
-      "scholar_fushanj"
-    ]
+    "scholarIds": []
   },
   {
     "id": "turthith",
@@ -18151,9 +17627,7 @@ export const places = [
       "entryId": "s_2585"
     },
     "summary": "قصبة إقليم بشت بنيسابور اشتهرت ببساتين العنب والزبيب الفاخر وبقلعتها وتجارتها، وأخرجت محدثين وفقهاء كبار.",
-    "scholarIds": [
-      "al_turthithi_zohid_muhaddith"
-    ]
+    "scholarIds": []
   },
   {
     "id": "malin",
@@ -18187,9 +17661,7 @@ export const places = [
       "entryId": "s_3608"
     },
     "summary": "بلدة نضرة قريبة من هراة اشتهرت بنزهتها وينابيعها، ونسب إليها الإمام الجوال أبو سعد الماليني الحافظ الزاهد.",
-    "scholarIds": [
-      "scholar_malin"
-    ]
+    "scholarIds": []
   },
   {
     "id": "ustawa",
@@ -18226,9 +17698,7 @@ export const places = [
       "entryId": "s_133"
     },
     "summary": "كورة خصبة بين نيسابور وجبال طبرستان، أنجبت الإمام نجم الدين الخبوشاني شيخ الشافعية بمصر ومؤسس المدرسة الصلاحية عند مرقد الإمام الشافعي.",
-    "scholarIds": [
-      "scholar_ustawa"
-    ]
+    "scholarIds": []
   },
   {
     "id": "zandana",
@@ -18263,9 +17733,7 @@ export const places = [
       "entryId": "s_1965"
     },
     "summary": "قرية المنسوجات الحريرية والقطنية الأشهر في آسيا الوسطى خلال العصر الإسلامي الوسيط، غدت أقمشتها علامة تجارية عالمية على طريق الحرير.",
-    "scholarIds": [
-      "al_zandani_muhaddith_faqih"
-    ]
+    "scholarIds": []
   },
   {
     "id": "qatwan",
@@ -18299,9 +17767,7 @@ export const places = [
       "entryId": "s_3273"
     },
     "summary": "موقع الموقعة الملحمية التي هزت المشرق الإسلامي في القرن السادس الهجري، وأحد مراعي وسهول سمرقند الحافلة بالمحدثين والرواة.",
-    "scholarIds": [
-      "al_qatwani_muhaddith_hafiz"
-    ]
+    "scholarIds": []
   },
   {
     "id": "jayy_isfahan",
@@ -18330,9 +17796,7 @@ export const places = [
       "entryId": "y_3293"
     },
     "summary": "الحاضرة الساسانية والإسلامية الأولى لأصفهان على نهر زاينده روذ، مهد الصحابي الجليل سلمان الفارسي الباحث عن الحقيقة ومركز محدثي المشرق الإسلامي.",
-    "scholarIds": [
-      "scholar_jayy_isfahan"
-    ]
+    "scholarIds": []
   },
   {
     "id": "linjan",
@@ -18354,9 +17818,7 @@ export const places = [
     "minZoom": 7,
     "importance": "ناحية نزهة ملتفة الأشجار والقصور على زاينده روذ وموطن العلماء اللنجانيين",
     "summary": "واحة خضراء وبساتين أصفهانية خلابة تمد الحاضرة بالفواكه والمياه العذبة، وتخرج منها نخبة من رواة الحديث.",
-    "scholarIds": [
-      "al_linjani_zohid_muhaddith"
-    ]
+    "scholarIds": []
   },
   {
     "id": "tahta",
@@ -18434,9 +17896,7 @@ export const places = [
       "entryId": "y_1968"
     },
     "summary": "عاصمة صقلية الإسلامية العظمى ودرة البحر المتوسط لأكثر من قرنين ونصف، أنجبت كبار العلماء والشعراء كابن حمديس الصقلي وضمت أروع قصور وعمائر الحضارة الإسلامية.",
-    "scholarIds": [
-      "scholar_balarm"
-    ]
+    "scholarIds": []
   },
   {
     "id": "mazara",
@@ -18464,9 +17924,7 @@ export const places = [
       "entryId": "y_10238"
     },
     "summary": "بوابة الفتح الإسلامي لصقلية والميناء العتيد قبالة المهدية وتونس، خرج منها الإمام المازري أحد أعظم شراّح الحديث والأصوليين في الغرب الإسلامي.",
-    "scholarIds": [
-      "scholar_mazara"
-    ]
+    "scholarIds": []
   },
   {
     "id": "qasr_yanna",
@@ -18496,9 +17954,7 @@ export const places = [
       "entryId": "y_9211"
     },
     "summary": "القلعة الصخرية الشاهقة المعلقة في كبد سماء صقلية، شكلت أصعب حلقات الفتح الإسلامي للجزيرة وشهدت فصولاً من البطولة والإقدام.",
-    "scholarIds": [
-      "al_qasriyanni_adib_siqilli"
-    ]
+    "scholarIds": []
   },
   {
     "id": "tarabanash",
@@ -18527,9 +17983,7 @@ export const places = [
       "entryId": "y_7378"
     },
     "summary": "حاضرة صقلية البحرية المشرفة على أرخبيل إيغادي وملاحات الملح وصيد المرجان، شكلت معبراً حيوياً للأساطيل بين إفريقية والأندلس.",
-    "scholarIds": [
-      "al_tarabanshy_faqih_nahwi"
-    ]
+    "scholarIds": []
   },
   {
     "id": "saraqusa",
@@ -18622,9 +18076,7 @@ export const places = [
       "entryId": "y_11143"
     },
     "summary": "الجزيرة الأندلسية الوادعة المجاورة لمايوركا، ظلت إمارة إسلامية معاهدة حتى أواخر القرن السابع الهجري، وعُرفت بخصوبة أراضيها ومراعيها.",
-    "scholarIds": [
-      "al_manurqi_faqih_adib"
-    ]
+    "scholarIds": []
   },
   {
     "id": "yabisa",
@@ -18653,9 +18105,7 @@ export const places = [
       "entryId": "y_12199"
     },
     "summary": "الجزيرة المتوسطية العريقة المشهورة بغابات الصنوبر وإنتاج الملح الأبيض الفاخر، شكلت قاعدة أسطول مجاهد العامري حاكم طائفة دانية.",
-    "scholarIds": [
-      "al_yabisi_muhaddith_andalusi"
-    ]
+    "scholarIds": []
   },
   {
     "id": "iqritish",
@@ -18693,9 +18143,7 @@ export const places = [
       "entryId": "s_223"
     },
     "summary": "إمارة المهاجرين الأندلسيين المجاهدين الذين أسسوا عاصمة الخندق (هيراكليون الحالية)، وحكموا جزيرة كريت ونشروا فيها الإسلام وعمارته الفائقة.",
-    "scholarIds": [
-      "scholar_iqritish"
-    ]
+    "scholarIds": []
   },
   {
     "id": "qubrus",
@@ -18731,9 +18179,7 @@ export const places = [
       "entryId": "s_3158"
     },
     "summary": "الجزيرة التي شهدت أول ميلاد للأسطول البحري الإسلامي في البحر المتوسط وتحقيق نبوءة النبي ﷺ لشهيدة البحر أم حرام بنت ملحان التي يرقد جثمانها بمسجد لارنكا الشهير.",
-    "scholarIds": [
-      "scholar_qubrus"
-    ]
+    "scholarIds": []
   },
   {
     "id": "malita",
@@ -18763,9 +18209,7 @@ export const places = [
       "entryId": "y_10266"
     },
     "summary": "الجزيرة الإستراتيجية الحصينة في مضيق صقلية، ظلت دار إسلام لأكثر من قرنين وأورثت أهلها اللغة المالطية ذات الأصول العربية السامية العريقة.",
-    "scholarIds": [
-      "al_maliti_muhaddith_siqilli"
-    ]
+    "scholarIds": []
   },
   {
     "id": "qaliqala",
@@ -18833,9 +18277,7 @@ export const places = [
       "entryId": "y_4534"
     },
     "summary": "عاصمة أرمينية الإسلامية التاريخية في وادي نهر أراس، حطت فيها قبائل الروادية الأكراد التي خرج منها القائد العظيم صلاح الدين الأيوبي.",
-    "scholarIds": [
-      "scholar_dabil"
-    ]
+    "scholarIds": []
   },
   {
     "id": "bardhaa",
@@ -18871,9 +18313,7 @@ export const places = [
       "entryId": "s_437"
     },
     "summary": "حاضرة إقليم أران والقوقاز الكبرى، تميزت بمزارع الحرير الطبيعي والتجارة القوقازية وأنجبت كبار الحفاظ والفقهاء في القرون الهجرية الأولى.",
-    "scholarIds": [
-      "scholar_bardhaa"
-    ]
+    "scholarIds": []
   },
   {
     "id": "baylaqan",
@@ -18908,9 +18348,7 @@ export const places = [
       "entryId": "s_663"
     },
     "summary": "إحدى حواضر القوقاز المشيدة بالآجر الأحمر والأسوار المنيعة في سهل موغان، اشتهرت بمدارسها وخرج منها شعراء ومحدثون مبرزون.",
-    "scholarIds": [
-      "scholar_baylaqan"
-    ]
+    "scholarIds": []
   },
   {
     "id": "nakhjawan",
@@ -18939,9 +18377,7 @@ export const places = [
       "entryId": "y_11449"
     },
     "summary": "المدينة التاريخية الفاتنة على ضفاف نهر أراس، حظيت برعاية أتابكة أذربيجان السلاجقة وتضم ضريح مؤمنة خاتون أعظم تحف الهندسة القوقازية.",
-    "scholarIds": [
-      "scholar_nakhjawan"
-    ]
+    "scholarIds": []
   },
   {
     "id": "shamakhi",
@@ -19038,9 +18474,7 @@ export const places = [
       "entryId": "y_434"
     },
     "summary": "الحاضرة الأناضولية العريقة على الطريق التجاري التاريخي بين تبريز والأناضول، عاصمة إمارة المنجوجيين السلاجقة ومركز مدارس الفقه والحديث.",
-    "scholarIds": [
-      "fakhr_al_din_al_arzinjani"
-    ]
+    "scholarIds": []
   },
   {
     "id": "amasya",
@@ -19062,9 +18496,7 @@ export const places = [
     "minZoom": 6,
     "importance": "مدينة الأمراء والسلاطين المحفورة في الصخور الجبلية ومسقط رأس شيخ الخطاطين ياقوت المستعصمي وياقوت الأماسي",
     "summary": "مدينة سلاطين السلاجقة والعثمانيين المحفورة بين صخور الوادي العظيم على النهر الأخضر، مهد كبار خطاطي المصحف الشريف وأعلام الفكر.",
-    "scholarIds": [
-      "scholar_amasya"
-    ]
+    "scholarIds": []
   },
   {
     "id": "suqutra",
@@ -19093,9 +18525,7 @@ export const places = [
       "entryId": "y_5974"
     },
     "summary": "الجزيرة الأسطورية العذراء في المحيط الهندي، مستودع أنفس العقاقير كالصبر السقطري وشجرة دم الأخوين الفريدة، ومحطة أساطيل الملاحة القديمة.",
-    "scholarIds": [
-      "scholar_suqutra"
-    ]
+    "scholarIds": []
   },
   {
     "id": "kashmir",
@@ -19161,9 +18591,7 @@ export const places = [
       "entryId": "s_3554"
     },
     "summary": "حاضرة أندلسية عريقة تفيض بالمياه والزيتون في إقليم تدمير، عُرفت بقلعة الشمس الحصينة وخرّجت أئمة في القراءات والحديث.",
-    "scholarIds": [
-      "al_lurqi_hafiz_adib"
-    ]
+    "scholarIds": []
   },
   {
     "id": "guadix",
@@ -19191,9 +18619,7 @@ export const places = [
       "entryId": "y_669"
     },
     "summary": "المدينة التاريخية الفريدة قرب غرناطة التي تميزت بكهوفها السكنية وقلاعها الحمراء وبساتين الجوز، وأخرجت فقهاء ومحدثين مبرزين.",
-    "scholarIds": [
-      "al_busti_al_waqshi_guadix"
-    ]
+    "scholarIds": []
   },
   {
     "id": "tinmel",
@@ -19222,9 +18648,7 @@ export const places = [
       "entryId": "y_2612"
     },
     "summary": "القلعة المعلقة في أحضان الأطلس الكبير التي انطلقت منها أعظم إمبراطورية في تاريخ الغرب الإسلامي (دولة الموحدين)، ومقر مسجدها الأثري الشامخ.",
-    "scholarIds": [
-      "scholar_tinmel"
-    ]
+    "scholarIds": []
   },
   {
     "id": "zuwayla",
@@ -19253,9 +18677,7 @@ export const places = [
       "entryId": "y_5618"
     },
     "summary": "قصبة واحات فزان التاريخية في عمق الصحراء الليبية، فتحها عقبة بن نافع وكانت ممر الذهب والتجارة الإفريقية الخالد وأصل تسمية باب زويلة بمصر.",
-    "scholarIds": [
-      "scholar_zuwayla"
-    ]
+    "scholarIds": []
   },
   {
     "id": "sirte",
@@ -19284,9 +18706,7 @@ export const places = [
       "entryId": "y_5850"
     },
     "summary": "المحطة البحرية والبرية الفاصلة بين إقليمي برقة وطرابلس، اشتهرت بأسوارها الفاطمية ورسو الأساطيل ومزارع النخيل.",
-    "scholarIds": [
-      "al_surti_muhaddith_libya"
-    ]
+    "scholarIds": []
   },
   {
     "id": "tarifa",
@@ -19309,9 +18729,7 @@ export const places = [
     "minZoom": 6,
     "importance": "أقصى نقطة جغرافية في جنوب القارة الأوروبية وموضع أول سرية استطلاعية لفتح الأندلس بقيادة طريف بن مالك سنة 91هـ",
     "summary": "الموقع التاريخي الذي هبطت فيه أول خطوة استطلاعية لجيش المسلمين في إسبانيا عام 91هـ، ورأس القارة الأوروبية الجنوبي المشرف على جبال الريف المغربية.",
-    "scholarIds": [
-      "scholar_tarifa"
-    ]
+    "scholarIds": []
   },
   {
     "id": "samandar",
@@ -19341,9 +18759,7 @@ export const places = [
       "entryId": "y_6109"
     },
     "summary": "عاصمة الخزر التاريخية على الساحل الغربي لبحر قزوين في داغستان، اشتهرت باتساع كرومها وتسامحها مع الجاليات الإسلامية ومساجدها.",
-    "scholarIds": [
-      "al_samandari_muhaddith_khazari"
-    ]
+    "scholarIds": []
   },
   {
     "id": "sinop",
@@ -19367,9 +18783,7 @@ export const places = [
     "minZoom": 6,
     "importance": "أعظم ثغور سلاجقة الروم البحرية على البحر الأسود ودار صناعة الأساطيل الشمالية ومسقط رأس الإمام المفسر المحقق علاء الدين علي بن إبراهيم السينوبي",
     "summary": "ثغر السلاجقة الأعظم وميناؤهم الرئيس على البحر الأسود، تحكم في حركة التجارة مع القرم والقسطنطينية وخرج منه أئمة في التفسير والحديث.",
-    "scholarIds": [
-      "badr_al_din_al_sinopi"
-    ]
+    "scholarIds": []
   },
   {
     "id": "timbuktu",
@@ -19423,9 +18837,7 @@ export const places = [
       "entryId": "y_8239"
     },
     "summary": "عاصمة إمبراطورية غانا التاريخية وأولى الممالك الكبرى في غرب إفريقيا، اشتهرت في كتب التراث ببلاد التبر والذهب وكانت محطة القوافل الرئيسة الرابطة بين المغرب الأقصى وبلاد السودان.",
-    "scholarIds": [
-      "al_ghani_faqih_al_sahra"
-    ]
+    "scholarIds": []
   },
   {
     "id": "djenne",
@@ -19510,9 +18922,7 @@ export const places = [
       "entryId": "y_2423"
     },
     "summary": "أول مملكة أعلنت إسلامها رسمياً في حوض نهر السنغال في القرن الخامس الهجري، وكان حجاجها وعلماؤها يُعرفون في الحجاز والأزهر بـ«التكاررة»، ولهم أوقاف ومدارس علمية شهيرة بمكة والمدينة والقاهرة.",
-    "scholarIds": [
-      "al_takruri_faqih_al_maghrib"
-    ]
+    "scholarIds": []
   },
   {
     "id": "kanem_njimi",
@@ -19596,9 +19006,7 @@ export const places = [
       "entryId": "y_1109"
     },
     "summary": "حاضرة المرابطين الأولى وعاصمة قبائل صنهاجة اللثام في الصحراء الموريتانية، شكلت المحطة المفصلية لتجارة القوافل بين سجلماسة وغانا قبل ازدهار ولاتة وشنقيط.",
-    "scholarIds": [
-      "al_awdaghusti_muhaddith_tajar"
-    ]
+    "scholarIds": []
   },
   {
     "id": "walata",
@@ -19621,9 +19029,7 @@ export const places = [
     "lng": -7.0264,
     "importance": "بوابة الصحراء الكبرى وحاضرة العلماء والمخطوطات",
     "summary": "إحدى عواصم التراث العالمي الأربع في موريتانيا، اشتهرت بزخارف منازلها الطينية البديعة وخزائن مخطوطاتها العلمية الثمينة، وكانت المحطة الأولى لقوافل الحج والتجارة القادمة من الساحل إلى الحجاز.",
-    "scholarIds": [
-      "ahmad_al_walati_faqih"
-    ]
+    "scholarIds": []
   },
   {
     "id": "tadmakka",
@@ -19646,9 +19052,7 @@ export const places = [
     "lng": 0.9833,
     "importance": "عاصمة تجارة الصحراء الكبرى الملقبة بشبيهة مكة",
     "summary": "محطة القوافل العظمى في جبال إيفوغاس بشمال مالي، اشتهرت بكتاباتها ونقوشها الصخرية بالكوفية والعربية وتجارتها الرابطة بين بلاد القيروان ووارجلان وحوض النيجر.",
-    "scholarIds": [
-      "al_tadmakki_muhaddith_al_sahra"
-    ]
+    "scholarIds": []
   },
   {
     "id": "niani",
@@ -19670,9 +19074,7 @@ export const places = [
     "lng": -8.6667,
     "importance": "العاصمة الإمبراطورية لسلاطين مالي في عصر منسا موسى",
     "summary": "مقر البلاط الإمبراطوري لسلطنة مالي في أوج مجدها خلال القرن الثامن الهجري، ومنها انطلقت رحلة الحج الأسطورية للإمبراطور منسا موسى عام 724هـ التي بهرت القاهرة والحجاز بعطايا الذهب ورسوخ الإيمان.",
-    "scholarIds": [
-      "al_niani_qadi_mali"
-    ]
+    "scholarIds": []
   },
   {
     "id": "dongola",
@@ -19701,9 +19103,7 @@ export const places = [
       "entryId": "y_4703"
     },
     "summary": "حاضرة بلاد النوبة التاريخية على منحنى النيل الشمالي، شهدت معاهدة البقط الشهيرة في عهد الصحابي عبد الله بن أبي السرح، وتحول جامعها التاريخي الكبير لرمز السيادة الإسلامية بالسودان.",
-    "scholarIds": [
-      "al_dunqulawi_faqih_al_nuba"
-    ]
+    "scholarIds": []
   },
   {
     "id": "soba_alwa",
@@ -19726,9 +19126,7 @@ export const places = [
     "lng": 32.6167,
     "importance": "عاصمة مملكة علوة النوبية جنوب ملتقى النيلين الأزرق والأبيض",
     "summary": "الحاضرة التاريخية الكبرى لبلاد علوة جنوب الخرطوم الحالية، كانت مركزاً حضارياً عظيماً على ضفة النيل الأزرق قبل قيام حلف الفونج والعبدلاب وتأسيس سلطنة سنار الإسلامية.",
-    "scholarIds": [
-      "al_subawi_al_alawi_muhaddith"
-    ]
+    "scholarIds": []
   },
   {
     "id": "suakin",
@@ -19757,9 +19155,7 @@ export const places = [
       "entryId": "y_6229"
     },
     "summary": "الثغر الإفريقي الأهم على البحر الأحمر عبر التاريخ الإسلامي، شُيدت مبانيه الفاخرة من حجر المرجان البحري وخشب القنا، وكانت الميناء الرئيس لقوافل الحج السودانية والإفريقية المتجهة إلى جدة ومكة.",
-    "scholarIds": [
-      "al_sawākini_muhaddith_al_bahr"
-    ]
+    "scholarIds": []
   },
   {
     "id": "badi_island",
@@ -19788,9 +19184,7 @@ export const places = [
       "entryId": "y_1356"
     },
     "summary": "إحدى أقدم المحطات الإسلامية البحرية على الساحل الغربي للبحر الأحمر، نزلها الصحابة وتجار الحجاز في وقت مبكر جداً وشكلت قاعدة للتبادل التجاري مع ممالك الحبشة والبجة.",
-    "scholarIds": [
-      "al_badi_i_muhaddith_rawi"
-    ]
+    "scholarIds": []
   },
   {
     "id": "sennar",
@@ -19812,9 +19206,7 @@ export const places = [
     "lng": 33.5672,
     "importance": "عاصمة السلطنة الزرقاء (سلطنة الفونج) الإسلامية الأولى بالسودان",
     "summary": "الحاضرة التي تأسست فيها أول دولة إسلامية موحدة في السودان عام 910هـ (سلطنة الفونج)، اشتهرت بنشر خلاوي القرآن وتدريس الفقه والتصوف وجذب العلماء من الحجاز ومصر والمغرب.",
-    "scholarIds": [
-      "farah_wad_taktuk_sennar"
-    ]
+    "scholarIds": []
   },
   {
     "id": "zeila",
@@ -19922,9 +19314,7 @@ export const places = [
     "lng": 44.0306,
     "importance": "ثغر ساحل بنادر التاريخي وحاضرة التجارة والملاحة",
     "summary": "إحدى أهم مدن حلف بنادر التجاري على المحيط الهندي، تميزت بمبانيها الحجرية البيضاء وتجارتها مع الخليج العربي وعمان والهند، ومكتباتها العلمية الفقهية.",
-    "scholarIds": [
-      "al_barawi_faqih_adib"
-    ]
+    "scholarIds": []
   },
   {
     "id": "najashi_wuqro",

@@ -59,19 +59,21 @@ export function createDrawer({ onClose, onDrawRihla, onGenerateCard, onFlyToPlac
               </div>
               <div class="scholar-honorific">${s.honorific}</div>
             </div>
-            <div class="scholar-dates">${s.birthYearAH ? s.birthYearAH + 'هـ - ' : ''}${s.deathYearAH}هـ (${s.deathYearCE}م)</div>
+            <div class="scholar-dates">${s.birthYearAH ? s.birthYearAH + 'هـ - ' : ''}${s.deathYearAH ? `${s.deathYearAH}هـ (${s.deathYearCE}م)` : ''}</div>
           </div>
           
           <div style="margin-top: 8px; font-size: 0.8rem; color: var(--text-secondary); line-height: 1.5;">
             ${s.bio}
           </div>
 
+          ${s.famousWorks?.length ? `
           <div style="margin-top: 8px;">
             <div style="font-size: 0.72rem; color: var(--gold-primary); font-weight: 600;">أشهر التصانيف:</div>
             <div style="font-size: 0.76rem; color: var(--text-muted); margin-top: 2px;">
               ${s.famousWorks.join(' • ')}
             </div>
           </div>
+          ` : ''}
 
           <div class="scholar-fields-row">
             ${s.fields.map((f) => `<span class="field-pill">${f}</span>`).join('')}
@@ -243,7 +245,7 @@ export function createDrawer({ onClose, onDrawRihla, onGenerateCard, onFlyToPlac
             <div class="scholar-honorific">${s.honorific}</div>
           </div>
           <div class="scholar-dates">
-            ${s.birthYearAH ? s.birthYearAH + 'هـ (' + s.birthYearCE + 'م) - ' : ''}${s.deathYearAH}هـ (${s.deathYearCE}م)
+            ${s.birthYearAH ? s.birthYearAH + 'هـ (' + s.birthYearCE + 'م) - ' : ''}${s.deathYearAH ? `${s.deathYearAH}هـ (${s.deathYearCE}م)` : ''}
           </div>
         </div>
 
@@ -256,12 +258,14 @@ export function createDrawer({ onClose, onDrawRihla, onGenerateCard, onFlyToPlac
           ${s.bio}
         </div>
 
+        ${s.famousWorks?.length ? `
         <div style="margin-top: 8px;">
           <div style="font-size: 0.72rem; color: var(--gold-primary); font-weight: 600;">أشهر مؤلفاته وآثاره:</div>
           <div style="font-size: 0.76rem; color: var(--text-muted); margin-top: 2px;">
             ${s.famousWorks.join(' • ')}
           </div>
         </div>
+        ` : ''}
 
         <div style="margin-top: 6px; font-size: 0.68rem; color: var(--text-muted); font-style: italic;">
           المصدر التراثي: ${s.sourceReference}
