@@ -160,7 +160,7 @@ export function createDrawer({ onClose, onDrawRihla, onGenerateCard, onFlyToPlac
               <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>
               ${place.samaniQuote.source}
             </span>
-            <span class="source-citation">ج ${place.samaniQuote.volume}، ص ${place.samaniQuote.page}</span>
+            ${place.samaniQuote.entryId ? `<a class="source-citation" href="?entry=${place.samaniQuote.entryId}">المادة كاملة</a>` : ''}
           </div>
           <div class="quote-body-text">
             «${place.samaniQuote.text}»
@@ -176,7 +176,7 @@ export function createDrawer({ onClose, onDrawRihla, onGenerateCard, onFlyToPlac
               <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
               ${place.yaqutQuote.source}
             </span>
-            <span class="source-citation">ج ${place.yaqutQuote.volume}، ص ${place.yaqutQuote.page}</span>
+            ${place.yaqutQuote.entryId ? `<a class="source-citation" href="?entry=${place.yaqutQuote.entryId}">المادة كاملة</a>` : ''}
           </div>
           <div class="quote-body-text">
             «${place.yaqutQuote.text}»
@@ -317,7 +317,7 @@ export function createDrawer({ onClose, onDrawRihla, onGenerateCard, onFlyToPlac
               <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>
               ${nonGeoItem.samaniQuote.source}
             </span>
-            <span class="source-citation">ج ${nonGeoItem.samaniQuote.volume}، ص ${nonGeoItem.samaniQuote.page}</span>
+            ${nonGeoItem.samaniQuote.entryId ? `<a class="source-citation" href="?entry=${nonGeoItem.samaniQuote.entryId}">المادة كاملة</a>` : ''}
           </div>
           <div class="quote-body-text">
             «${nonGeoItem.samaniQuote.text}»
