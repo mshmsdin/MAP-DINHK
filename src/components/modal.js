@@ -122,6 +122,7 @@ export function createModals() {
   function showScholarCard(scholar, place) {
     modalTitle.textContent = `بطاقة المعرفة: ${scholar.name}`;
 
+    const deathLabel = scholar.deathYearAH ? `${scholar.deathYearAH}هـ (${scholar.deathYearCE}م)` : 'غير محققة';
     modalBody.innerHTML = `
       <div class="infographic-preview-card" id="exportable-card">
         <div style="font-size: 0.76rem; color: var(--gold-primary); letter-spacing: 1px; font-weight: 600;">
@@ -151,7 +152,7 @@ export function createModals() {
           </div>
           <div>
             <div style="font-size: 0.7rem; color: var(--text-muted);">تاريخ الوفاة:</div>
-            <div style="font-size: 0.85rem; color: var(--gold-primary); font-weight: 600;">${scholar.deathYearAH}هـ (${scholar.deathYearCE}م)</div>
+            <div style="font-size: 0.85rem; color: var(--gold-primary); font-weight: 600;">${deathLabel}</div>
           </div>
           <div>
             <div style="font-size: 0.7rem; color: var(--text-muted);">الإقليم التاريخي:</div>
@@ -160,7 +161,7 @@ export function createModals() {
         </div>
 
         <div style="font-family: var(--font-amiri); font-size: 1.05rem; line-height: 1.7; color: #cbd5e1; margin-top: 10px; font-style: italic;">
-          ${scholar.quote}
+          ${scholar.quote || ''}
         </div>
 
         <div style="margin-top: 14px; padding-top: 10px; border-top: 1px solid rgba(255,255,255,0.1); font-size: 0.72rem; color: var(--text-muted);">
@@ -208,11 +209,11 @@ export function createModals() {
 العالم: ${scholar.name}
 النسبة: ${scholar.nisba} إلى بلد (${place.name})
 الموقع المعاصر: ${place.modernName} - ${place.modernCountry}
-تاريخ الوفاة: ${scholar.deathYearAH}هـ (${scholar.deathYearCE}م)
+تاريخ الوفاة: ${deathLabel}
 الإقليم التاريخي: ${place.regionName}
-أشهر مؤلفاته: ${scholar.famousWorks.join('، ')}
+أشهر مؤلفاته: ${(scholar.famousWorks || []).join('، ') || '—'}
 توثيق المصادر:
-${scholar.quote}
+${scholar.quote || ''}
 [معجم الأنساب والبلدان الجغرافي]
       `.trim();
 

@@ -138,9 +138,9 @@ function updatePlaceJsonLd(place, placeScholars, placeUrl) {
         '@type': 'Person',
         name: s.name,
         alternateName: s.fullName,
-        jobTitle: s.honorific,
+        jobTitle: s.honorific || undefined,
         birthDate: s.birthYearAH ? `${s.birthYearAH} AH` : undefined,
-        deathDate: `${s.deathYearAH} AH (${s.deathYearCE} CE)`
+        deathDate: s.deathYearAH ? `${s.deathYearAH} AH (${s.deathYearCE} CE)` : undefined
       }))
     }
   };

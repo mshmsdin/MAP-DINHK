@@ -474,7 +474,7 @@ async function performSearch(query, dropdown, onSelectPlace, onSelectScholar, on
           <div>
             <div class="result-main-text">${scholar.name}</div>
             <div class="result-sub-text">
-              ${scholar.matchedWorkSnippet ? `<span style="color: var(--gold-600); font-weight: 600;">📖 مؤلَف: «${scholar.matchedWorkSnippet}»</span> • ` : ''}توفي ${scholar.deathYearAH}هـ (${scholar.deathYearCE}م) • ${scholar.honorific}
+              ${scholar.matchedWorkSnippet ? `<span style="color: var(--gold-600); font-weight: 600;">📖 مؤلَف: «${scholar.matchedWorkSnippet}»</span> • ` : ''}${[scholar.deathYearAH ? `توفي ${scholar.deathYearAH}هـ (${scholar.deathYearCE}م)` : '', scholar.honorific].filter(Boolean).join(' • ')}
             </div>
           </div>
           <span class="result-tag" style="background: rgba(56, 189, 248, 0.15); color: var(--lapis-light);">ترجمة موثقة</span>
